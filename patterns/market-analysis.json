@@ -1,0 +1,18 @@
+{
+  "status": "observed_reference",
+  "steps": [
+    "cover",
+    "context",
+    "market_driver",
+    "comparison",
+    "closing"
+  ],
+  "layoutSequence": [
+    "breaking-news",
+    "editorial-content",
+    "image-overlay",
+    "scenario-comparison",
+    "closing-warning"
+  ],
+  "rule": "Use conditional comparison; never promise price direction."
+}

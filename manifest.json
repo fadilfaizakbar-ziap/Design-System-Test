@@ -1,0 +1,31 @@
+{
+  "title": "Design System",
+  "version": "1.1-draft",
+  "scope": [
+    "instagram",
+    "powerpoint (pending)"
+  ],
+  "language": "id-ID",
+  "statusDefinitions": {
+    "confirmed": "ditentukan pengguna atau dimensi terkonfirmasi",
+    "observed": "terbaca dari Canva",
+    "historical": "snapshot lama, ID tidak aktif",
+    "proposed": "usulan belum disetujui",
+    "pending": "belum tersedia/diuji"
+  },
+  "sources": {
+    "canvaDesignId": "DAHcB7uLF8Y",
+    "canvaEditUrl": "https://www.canva.com/design/DAHcB7uLF8Y/bCa51JsNkP64Lg9WGxtiCQ/edit",
+    "basis": "Live Canva structured element read; historical cover geometry retained from earlier snapshots.",
+    "updatedAt": 1795974767
+  },
+  "entrypoint": "AGENTS.md",
+  "pending": [
+    "official logo and approved asset files",
+    "verify Canva font name references",
+    "copy/rebind/populate and visual QA end-to-end",
+    "media licenses and filled frames",
+    "PowerPoint layouts",
+    "editorial policy approval"
+  ]
+}

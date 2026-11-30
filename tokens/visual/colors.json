@@ -1,0 +1,19 @@
+{
+  "brand": {
+    "primary": "#085057",
+    "accent": "#FA5903",
+    "neutral": "#FFFFFF"
+  },
+  "functional": {
+    "bodyText": {
+      "value": "#000000",
+      "status": "observed",
+      "note": "Warna yang benar-benar terlihat di Canva, bukan warna brand utama; jangan diganti tanpa persetujuan."
+    }
+  },
+  "semantic": {
+    "headlineOnTeal": "brand.neutral",
+    "bodyOnWhite": "functional.bodyText",
+    "emphasis": "brand.accent"
+  }
+}

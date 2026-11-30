@@ -1,0 +1,30 @@
+{
+  "id": "floating-panel",
+  "type": "cover",
+  "name": "Floating Panel",
+  "status": "historical",
+  "page": 4,
+  "pageId": "PBh93KTM3PKflD1l",
+  "use": "Fotografi dominan",
+  "regions": [
+    {
+      "id": "content",
+      "x": 108,
+      "y": 863,
+      "width": 864,
+      "height": 379,
+      "visual": "orange"
+    },
+    {
+      "id": "category",
+      "x": 108,
+      "y": 760,
+      "width": 231,
+      "height": 103,
+      "visual": "teal"
+    }
+  ],
+  "implementationStatus": "reference_only_not_live",
+  "platform": "instagram",
+  "canvas": "instagram.portrait"
+}

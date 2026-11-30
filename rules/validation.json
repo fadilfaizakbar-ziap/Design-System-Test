@@ -1,0 +1,32 @@
+{
+  "status": "proposed",
+  "checks": [
+    {
+      "id": "schema",
+      "method": "Validate payload schemas; unique slide IDs; registered layout and required slots."
+    },
+    {
+      "id": "sources",
+      "method": "Verify claims, data sourceIds and periods; confirm asset provenance."
+    },
+    {
+      "id": "layout",
+      "method": "Compare copy's geometry, layer order, and native element types; respect intentional overlaps and off-canvas decoration."
+    },
+    {
+      "id": "text",
+      "method": "Inspect rendered text; shorten before size changes; preserve rich text, contrast and intended alignment."
+    },
+    {
+      "id": "images",
+      "method": "Check crop, relevance, attribution and empty frames."
+    },
+    {
+      "id": "canva",
+      "method": "Check original unchanged, copy editable, correct page count and actual edit link."
+    }
+  ],
+  "onFailure": "Attempt text or content correction; if geometry, license, font or locator unresolved report blocker. Never call unverified output final.",
+  "maximumRetries": 2,
+  "automatedVisualValidation": false
+}

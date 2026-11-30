@@ -1,0 +1,117 @@
+{
+  "fontFamily": "Trebuchet MS",
+  "fontFamilyStatus": "confirmed",
+  "canvaFontRefs": [
+    "YAFcfrglpVA,0",
+    "YAFdJt8dAY0,0",
+    "YACgEcnJpjs,0"
+  ],
+  "canvaFontNameVerified": false,
+  "styles": {
+    "breakingNews": {
+      "size": 68.61,
+      "weight": "bold",
+      "style": "italic",
+      "lineHeight": 1.4,
+      "color": "#FFFFFF",
+      "status": "observed"
+    },
+    "coverHeadline": {
+      "size": 66.67,
+      "weight": "bold",
+      "style": "normal",
+      "lineHeight": 1.01,
+      "color": "#FFFFFF",
+      "status": "observed"
+    },
+    "coverSubheadline": {
+      "size": 38.15,
+      "weight": "bold",
+      "style": "normal",
+      "lineHeight": 1.01,
+      "color": "#FFFFFF",
+      "status": "observed"
+    },
+    "sectionHeadline": {
+      "size": 41.33,
+      "weight": "bold",
+      "style": "normal",
+      "lineHeight": 1.01,
+      "color": "#FA5903",
+      "status": "observed"
+    },
+    "bodyText": {
+      "size": 30.64,
+      "weight": "regular",
+      "style": "normal",
+      "lineHeight": 1.4,
+      "color": "#000000",
+      "status": "observed"
+    },
+    "bodyTextAlt": {
+      "size": 32.23,
+      "weight": "regular",
+      "style": "normal",
+      "lineHeight": 1.4,
+      "color": "#000000",
+      "status": "observed"
+    },
+    "textHighlight": {
+      "size": 32.23,
+      "weight": "bold",
+      "style": "normal",
+      "lineHeight": 1.4,
+      "color": "#FA5903",
+      "status": "observed"
+    },
+    "callout": {
+      "size": 29.31,
+      "weight": "regular",
+      "style": "normal",
+      "lineHeight": 1.4,
+      "color": "#FFFFFF",
+      "status": "observed"
+    },
+    "closingHeadline": {
+      "size": 56.96,
+      "weight": "regular",
+      "style": "normal",
+      "lineHeight": 1.01,
+      "color": "#FA5903",
+      "status": "observed"
+    },
+    "source": {
+      "size": 26.67,
+      "weight": "regular",
+      "style": "normal",
+      "lineHeight": 1.4,
+      "color": "#FFFFFF",
+      "status": "observed"
+    },
+    "logoPlaceholder": {
+      "size": 48.81,
+      "weight": "bold",
+      "style": "normal",
+      "lineHeight": 1.4,
+      "color": "#085057",
+      "status": "observed"
+    },
+    "closingCallout": {
+      "fontSize": 27.9364,
+      "fontWeight": "bold",
+      "fontStyle": "normal",
+      "color": "#ffffff",
+      "textAlign": "center",
+      "decoration": "none",
+      "strikethrough": "none",
+      "link": "",
+      "listMarker": "none",
+      "listLevel": 0,
+      "lineHeight": 1.4,
+      "letterSpacing": 0,
+      "fontRef": "YAFcfrglpVA,0",
+      "status": "observed"
+    }
+  },
+  "note": "Trebuchet MS adalah ketentuan pengguna. Pertahankan referensi font elemen saat menyalin; nama font Canva belum terverifikasi."
+}

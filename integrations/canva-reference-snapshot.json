@@ -1,0 +1,2038 @@
+{
+  "designId": "DAHcB7uLF8Y",
+  "updatedAt": 1795974767,
+  "notes": "Native elements in original order, including geometry, formatting, image crop, and original example text. Not a verified live news source.",
+  "pages": [
+    {
+      "id": "PBst5XxHb568nGK3",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "background": {
+        "color": {
+          "type": "solid",
+          "color": "#ffffff"
+        },
+        "isMediaReplaceable": true
+      },
+      "elements": [
+        {
+          "id": "LBFdJ081JzC2d7Z5",
+          "top": 865.6151004426608,
+          "left": 0,
+          "width": 1080,
+          "height": 484.3848995573393,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "shape",
+          "viewBox": {
+            "top": 0,
+            "left": 0,
+            "width": 64,
+            "height": 64
+          },
+          "paths": [
+            {
+              "d": "M0 0H64V64H0z",
+              "fill": {
+                "color": {
+                  "type": "solid",
+                  "color": "#085057"
+                },
+                "isMediaReplaceable": false
+              },
+              "stroke": {
+                "weight": 0,
+                "color": {
+                  "type": "solid",
+                  "color": "#000000"
+                }
+              },
+              "cornerRounding": 0
+            }
+          ],
+          "textContents": [
+            {
+              "textRegions": []
+            }
+          ],
+          "nineSlice": {
+            "sliceBox": {
+              "top": 0,
+              "left": 0,
+              "width": 64,
+              "height": 64
+            },
+            "resizeCenter": {
+              "width": 213.33333333333337,
+              "height": 95.6809678137954
+            }
+          },
+          "locator_id": "PBst5XxHb568nGK3-LBFdJ081JzC2d7Z5"
+        },
+        {
+          "id": "LB7R3J7L2NtCJdSb",
+          "top": -29.94644065537591,
+          "left": 0,
+          "width": 1080,
+          "height": 895.5615410980369,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "shape",
+          "viewBox": {
+            "top": 0,
+            "left": 0,
+            "width": 64,
+            "height": 64
+          },
+          "paths": [
+            {
+              "d": "M0 0H64V64H0z",
+              "fill": {
+                "media": {
+                  "type": "image",
+                  "mediaId": "MAHcN5T8dRo",
+                  "imageBox": {
+                    "top": 0,
+                    "left": -255.23907337940386,
+                    "width": 1590.478146758808,
+                    "height": 895.5615410980365,
+                    "rotation": 0
+                  }
+                },
+                "isMediaReplaceable": true,
+                "flipX": false,
+                "flipY": false
+              },
+              "stroke": {
+                "weight": 0,
+                "color": {
+                  "type": "solid",
+                  "color": "#000000"
+                }
+              },
+              "cornerRounding": 0
+            }
+          ],
+          "textContents": [],
+          "nineSlice": {
+            "sliceBox": {
+              "top": 0,
+              "left": 0,
+              "width": 64,
+              "height": 64
+            },
+            "resizeCenter": {
+              "width": 125.49019607843138,
+              "height": 104.05943832656928
+            }
+          },
+          "locator_id": "PBst5XxHb568nGK3-LB7R3J7L2NtCJdSb"
+        },
+        {
+          "id": "LBj6gv3gQ6W1wc0d",
+          "top": 798.3075498378887,
+          "left": 82.34474722312979,
+          "width": 585.1820264189278,
+          "height": 97.25399126014791,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "shape",
+          "viewBox": {
+            "top": 0,
+            "left": 0,
+            "width": 64,
+            "height": 64
+          },
+          "paths": [
+            {
+              "d": "M0 0H64V64H0z",
+              "fill": {
+                "color": {
+                  "type": "solid",
+                  "color": "#fa5903"
+                },
+                "isMediaReplaceable": false
+              },
+              "stroke": {
+                "weight": 0,
+                "color": {
+                  "type": "solid",
+                  "color": "#000000"
+                }
+              },
+              "cornerRounding": 0
+            }
+          ],
+          "textContents": [
+            {
+              "textRegions": []
+            }
+          ],
+          "nineSlice": {
+            "sliceBox": {
+              "top": 0,
+              "left": 0,
+              "width": 64,
+              "height": 64
+            },
+            "resizeCenter": {
+              "width": 115.59151139139308,
+              "height": 19.210664940276146
+            }
+          },
+          "locator_id": "PBst5XxHb568nGK3-LBj6gv3gQ6W1wc0d"
+        },
+        {
+          "id": "LBgc97T0dDCQvnQv",
+          "top": 806.0371778823732,
+          "left": 108,
+          "width": 526.0256686247716,
+          "height": 81.79473517117894,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "BREAKING NEWS",
+              "formatting": {
+                "fontSize": 68.60769255337013,
+                "fontWeight": "bold",
+                "fontStyle": "italic",
+                "color": "#ffffff",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            }
+          ],
+          "locator_id": "PBst5XxHb568nGK3-LBgc97T0dDCQvnQv"
+        },
+        {
+          "id": "LBRjCPGcmS5Fc4yv",
+          "top": 943.9584313122192,
+          "left": 82.34474722312979,
+          "width": 807.3408835050076,
+          "height": 146.666673,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "The Fed Umumkan Suku Bunga Dini Hari Nanti.",
+              "formatting": {
+                "fontSize": 66.6667,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#ffffff",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.01,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            }
+          ],
+          "locator_id": "PBst5XxHb568nGK3-LBRjCPGcmS5Fc4yv"
+        },
+        {
+          "id": "LBgVg2nC58fVfP8h",
+          "top": 1253.6251043122193,
+          "left": 82.34474722312979,
+          "width": 618.638916015625,
+          "height": 31.66666,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "Sumber : Detik.com",
+              "formatting": {
+                "fontSize": 26.6667,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#ffffff",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            }
+          ],
+          "locator_id": "PBst5XxHb568nGK3-LBgVg2nC58fVfP8h"
+        },
+        {
+          "id": "LBKkVRZ0RfNLZgHk",
+          "top": 1107.8075502213305,
+          "left": 82.34474722312979,
+          "width": 663.7696520828315,
+          "height": 45.5867205687337,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "Sinyal Hijau atau Merah untuk Gold?",
+              "formatting": {
+                "fontSize": 38.14789936237954,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#ffffff",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.01,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            }
+          ],
+          "locator_id": "PBst5XxHb568nGK3-LBKkVRZ0RfNLZgHk"
+        }
+      ]
+    },
+    {
+      "id": "PBDlgSQkGScPH5jl",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "background": {
+        "color": {
+          "type": "solid",
+          "color": "#ffffff"
+        },
+        "isMediaReplaceable": true
+      },
+      "elements": [
+        {
+          "id": "LBKLPj8R8ld9lRRy",
+          "top": -848.3542293601953,
+          "left": 0,
+          "width": 1080,
+          "height": 1080,
+          "rotation": 0,
+          "opacity": 0.37,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAFJrBxYj88",
+              "imageBox": {
+                "top": 0,
+                "left": 0,
+                "width": 1080,
+                "height": 1080,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": false,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBDlgSQkGScPH5jl-LBKLPj8R8ld9lRRy"
+        },
+        {
+          "id": "LBF7Bpmr02xFGGbK",
+          "top": 143.44334181243335,
+          "left": 43.38520865411647,
+          "width": 993.2295826917671,
+          "height": 1098.5566581875667,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "shape",
+          "viewBox": {
+            "top": 0,
+            "left": 0,
+            "width": 64,
+            "height": 64
+          },
+          "paths": [
+            {
+              "d": "M0 0H64V64H0z",
+              "fill": {
+                "color": {
+                  "type": "solid",
+                  "color": "#ffffff"
+                },
+                "isMediaReplaceable": false
+              },
+              "stroke": {
+                "weight": 0,
+                "color": {
+                  "type": "solid",
+                  "color": "#000000"
+                }
+              },
+              "cornerRounding": 51
+            }
+          ],
+          "textContents": [
+            {
+              "textRegions": []
+            }
+          ],
+          "nineSlice": {
+            "sliceBox": {
+              "top": 0,
+              "left": 0,
+              "width": 64,
+              "height": 64
+            },
+            "resizeCenter": {
+              "width": 196.19349781565768,
+              "height": 216.99884606174157
+            }
+          },
+          "locator_id": "PBDlgSQkGScPH5jl-LBF7Bpmr02xFGGbK"
+        },
+        {
+          "id": "LBVnjplNCDxlfl2t",
+          "top": 284.2969551731736,
+          "left": -5.084520351183713,
+          "width": 187.5341905790521,
+          "height": 4,
+          "rotation": -90.00000000000001,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "line",
+          "stroke": {
+            "weight": 4,
+            "color": {
+              "type": "solid",
+              "color": "#085057"
+            }
+          },
+          "geometry": "straight",
+          "textContents": [],
+          "start": {
+            "marker": "NONE",
+            "top": 380.06405046269964,
+            "left": 88.68257493834236,
+            "isConnected": false
+          },
+          "end": {
+            "marker": "NONE",
+            "top": 192.52985988364753,
+            "left": 88.68257493834233,
+            "isConnected": false
+          },
+          "locator_id": "PBDlgSQkGScPH5jl-LBVnjplNCDxlfl2t"
+        },
+        {
+          "id": "LBMHMMC5jScrNxPF",
+          "top": 403.579740581374,
+          "left": 120.01966188315748,
+          "width": 863.9999999999998,
+          "height": 292.30340069328656,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "shape",
+          "viewBox": {
+            "top": 0,
+            "left": 0,
+            "width": 64,
+            "height": 64
+          },
+          "paths": [
+            {
+              "d": "M0 0H64V64H0z",
+              "fill": {
+                "isMediaReplaceable": true
+              },
+              "stroke": {
+                "weight": 0,
+                "color": {
+                  "type": "solid",
+                  "color": "#000000"
+                }
+              },
+              "cornerRounding": 23
+            }
+          ],
+          "textContents": [],
+          "nineSlice": {
+            "sliceBox": {
+              "top": 0,
+              "left": 0,
+              "width": 64,
+              "height": 64
+            },
+            "resizeCenter": {
+              "width": 100.39215686274508,
+              "height": 33.964084321660025
+            }
+          },
+          "locator_id": "PBDlgSQkGScPH5jl-LBMHMMC5jScrNxPF"
+        },
+        {
+          "id": "LB523C36vyWJb3Yt",
+          "top": 192.52985988364765,
+          "left": 108.00000000000006,
+          "width": 888.0393237663146,
+          "height": 48.853289000000004,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "Dini hari nanti, 29 Oktober pukul 01.00 WIB,",
+              "formatting": {
+                "fontSize": 41.3331,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#fa5903",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.01,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            }
+          ],
+          "locator_id": "PBDlgSQkGScPH5jl-LB523C36vyWJb3Yt"
+        },
+        {
+          "id": "LB1y9n4X4Xz8ppzG",
+          "top": 257.70800058137394,
+          "left": 108,
+          "width": 864,
+          "height": 119.87174,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "The Fed akan mengunmumkan keputusan suku bunga AS.\nSetelah bulan lalu menaikan bunga ke ",
+              "formatting": {
+                "fontSize": 30.6413,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            },
+            {
+              "characters": "3,75-4,00%",
+              "formatting": {
+                "fontSize": 30.6413,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            },
+            {
+              "characters": ". kali ini market memperkirakan The Fed akan mempertahankannya.",
+              "formatting": {
+                "fontSize": 30.6413,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            }
+          ],
+          "locator_id": "PBDlgSQkGScPH5jl-LB1y9n4X4Xz8ppzG"
+        },
+        {
+          "id": "LBwlPSY7kP2HWL07",
+          "top": 721.8831412746606,
+          "left": 108,
+          "width": 864,
+          "height": 119.87174,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "Bahkan peluang suku bunga tetap mencapai 92,8%.\nTapi, meskipun bunga tidak berubah, Gold belum tentu bergerak tenang.",
+              "formatting": {
+                "fontSize": 30.6413,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            }
+          ],
+          "locator_id": "PBDlgSQkGScPH5jl-LBwlPSY7kP2HWL07"
+        },
+        {
+          "id": "LBHXHFgQcqXdJsDL",
+          "top": 874.9549964817763,
+          "left": 108,
+          "width": 863.9999999999998,
+          "height": 292.30340069328656,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "shape",
+          "viewBox": {
+            "top": 0,
+            "left": 0,
+            "width": 64,
+            "height": 64
+          },
+          "paths": [
+            {
+              "d": "M0 0H64V64H0z",
+              "fill": {
+                "isMediaReplaceable": true
+              },
+              "stroke": {
+                "weight": 0,
+                "color": {
+                  "type": "solid",
+                  "color": "#000000"
+                }
+              },
+              "cornerRounding": 23
+            }
+          ],
+          "textContents": [],
+          "nineSlice": {
+            "sliceBox": {
+              "top": 0,
+              "left": 0,
+              "width": 64,
+              "height": 64
+            },
+            "resizeCenter": {
+              "width": 100.39215686274508,
+              "height": 33.964084321660025
+            }
+          },
+          "locator_id": "PBDlgSQkGScPH5jl-LBHXHFgQcqXdJsDL"
+        },
+        {
+          "id": "LBR0WdmzlLdMKqf9",
+          "top": 26.54574525817895,
+          "left": 43.385208654116475,
+          "width": 115.60823631598113,
+          "height": 58.46512803025937,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "Logo",
+              "formatting": {
+                "fontSize": 48.81342199291694,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#085057",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFdJt8dAY0,0"
+              }
+            }
+          ],
+          "locator_id": "PBDlgSQkGScPH5jl-LBR0WdmzlLdMKqf9"
+        }
+      ]
+    },
+    {
+      "id": "PBCh0Yvjmr11PMnC",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "background": {
+        "color": {
+          "type": "solid",
+          "color": "#ffffff"
+        },
+        "isMediaReplaceable": true
+      },
+      "elements": [
+        {
+          "id": "LBx80l7qzGTdFr2K",
+          "top": -201.72597228430982,
+          "left": -55.54492624050067,
+          "width": 1191.0898524810013,
+          "height": 333.43269732029455,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "shape",
+          "viewBox": {
+            "top": 0,
+            "left": 0,
+            "width": 64,
+            "height": 64
+          },
+          "paths": [
+            {
+              "d": "M0 0H64V64H0z",
+              "fill": {
+                "color": {
+                  "type": "solid",
+                  "color": "#ffffff"
+                },
+                "isMediaReplaceable": false
+              },
+              "stroke": {
+                "weight": 0,
+                "color": {
+                  "type": "solid",
+                  "color": "#000000"
+                }
+              },
+              "cornerRounding": 0
+            }
+          ],
+          "textContents": [
+            {
+              "textRegions": []
+            }
+          ],
+          "nineSlice": {
+            "sliceBox": {
+              "top": 0,
+              "left": 0,
+              "width": 64,
+              "height": 64
+            },
+            "resizeCenter": {
+              "width": 235.27700789748172,
+              "height": 65.86324885339153
+            }
+          },
+          "locator_id": "PBCh0Yvjmr11PMnC-LBx80l7qzGTdFr2K"
+        },
+        {
+          "id": "LBgBbrBCq96lDJz8",
+          "top": -808.7342677433608,
+          "left": -11.070283392939132,
+          "width": 1102.1405667858783,
+          "height": 1102.1405667858783,
+          "rotation": 0,
+          "opacity": 0.37,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAFJrBxYj88",
+              "imageBox": {
+                "top": 0,
+                "left": 0,
+                "width": 1102.1405667858783,
+                "height": 1102.1405667858783,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": false,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBCh0Yvjmr11PMnC-LBgBbrBCq96lDJz8"
+        },
+        {
+          "id": "LBWrQ0FJ1WctTZjf",
+          "top": 358.482963839225,
+          "left": 0,
+          "width": 1080,
+          "height": 1023.2469903889537,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "shape",
+          "viewBox": {
+            "top": 0,
+            "left": 0,
+            "width": 64,
+            "height": 64
+          },
+          "paths": [
+            {
+              "d": "M0 0H64V64H0z",
+              "fill": {
+                "media": {
+                  "type": "image",
+                  "mediaId": "MAHcT0Qhdjs",
+                  "imageBox": {
+                    "top": -6.252776074688882e-13,
+                    "left": -498.34671976011975,
+                    "width": 1635.95738581083,
+                    "height": 1023.2469903684382,
+                    "rotation": 0
+                  }
+                },
+                "isMediaReplaceable": true,
+                "flipX": false,
+                "flipY": false
+              },
+              "stroke": {
+                "weight": 0,
+                "color": {
+                  "type": "solid",
+                  "color": "#000000"
+                }
+              },
+              "cornerRounding": 23
+            }
+          ],
+          "textContents": [],
+          "nineSlice": {
+            "sliceBox": {
+              "top": 0,
+              "left": 0,
+              "width": 64,
+              "height": 64
+            },
+            "resizeCenter": {
+              "width": 125.49019607843135,
+              "height": 118.8958013523839
+            }
+          },
+          "locator_id": "PBCh0Yvjmr11PMnC-LBWrQ0FJ1WctTZjf"
+        },
+        {
+          "id": "LBzrb73Tf8fxHcpm",
+          "top": 197.046819294033,
+          "left": 36.011622138221696,
+          "width": 1009.8201523525306,
+          "height": 296.3448860129631,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "shape",
+          "viewBox": {
+            "top": 0,
+            "left": 0,
+            "width": 64,
+            "height": 64
+          },
+          "paths": [
+            {
+              "d": "M0 0H64V64H0z",
+              "fill": {
+                "color": {
+                  "type": "solid",
+                  "color": "#ffffff"
+                },
+                "isMediaReplaceable": false
+              },
+              "stroke": {
+                "weight": 0,
+                "color": {
+                  "type": "solid",
+                  "color": "#000000"
+                }
+              },
+              "cornerRounding": 51
+            }
+          ],
+          "textContents": [
+            {
+              "textRegions": []
+            }
+          ],
+          "nineSlice": {
+            "sliceBox": {
+              "top": 0,
+              "left": 0,
+              "width": 64,
+              "height": 64
+            },
+            "resizeCenter": {
+              "width": 199.47064737827765,
+              "height": 58.537261434659385
+            }
+          },
+          "locator_id": "PBCh0Yvjmr11PMnC-LBzrb73Tf8fxHcpm"
+        },
+        {
+          "id": "LBmY7lSdv2Kz0LLv",
+          "top": 473.32942064205236,
+          "left": 93.25282696821012,
+          "width": 908.8497596445452,
+          "height": 55.751320531972766,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "shape",
+          "viewBox": {
+            "top": 0,
+            "left": 0,
+            "width": 64,
+            "height": 64
+          },
+          "paths": [
+            {
+              "d": "M0 0H64V64H0z",
+              "fill": {
+                "color": {
+                  "type": "solid",
+                  "color": "#fa5903"
+                },
+                "isMediaReplaceable": false
+              },
+              "stroke": {
+                "weight": 0,
+                "color": {
+                  "type": "solid",
+                  "color": "#000000"
+                }
+              },
+              "cornerRounding": 0
+            }
+          ],
+          "textContents": [
+            {
+              "textRegions": []
+            }
+          ],
+          "nineSlice": {
+            "sliceBox": {
+              "top": 0,
+              "left": 0,
+              "width": 64,
+              "height": 64
+            },
+            "resizeCenter": {
+              "width": 179.5258784483052,
+              "height": 11.012606524834126
+            }
+          },
+          "locator_id": "PBCh0Yvjmr11PMnC-LBmY7lSdv2Kz0LLv"
+        },
+        {
+          "id": "LBjqpCbrWVvQrgYx",
+          "top": 235.94245230051456,
+          "left": 61.725364994144854,
+          "width": 965.2673231770833,
+          "height": 218.55362,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "Karena market bukan cuma menunggu keputusan suku bunganya, tapi juga mencari petunjuk ",
+              "formatting": {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            },
+            {
+              "characters": "apakah The Fed masih akan menaikkan bunga pada desember nanti.",
+              "formatting": {
+                "fontSize": 32.2319,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#fa5903",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            },
+            {
+              "characters": " Petunjuk ini bisa muncul dari pernyataan The Fed dan konferensi pers pukul \n",
+              "formatting": {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            },
+            {
+              "characters": "01.30 WIB!",
+              "formatting": {
+                "fontSize": 32.2319,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#fa5903",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            }
+          ],
+          "locator_id": "PBCh0Yvjmr11PMnC-LBjqpCbrWVvQrgYx"
+        },
+        {
+          "id": "LB2m5nqqzQcy07CR",
+          "top": 483.63588090803876,
+          "left": 115.6777067904826,
+          "width": 864,
+          "height": 35.1384,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "Nah, dari sinilah arah USD dan Gold bisa mulai berubah",
+              "formatting": {
+                "fontSize": 29.308,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#ffffff",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YACgEcnJpjs,0"
+              }
+            }
+          ],
+          "locator_id": "PBCh0Yvjmr11PMnC-LB2m5nqqzQcy07CR"
+        },
+        {
+          "id": "LBsgdC8mR59zYYxX",
+          "top": 26.54574525817895,
+          "left": 43.385208654116475,
+          "width": 115.60823631598113,
+          "height": 58.46512803025937,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "Logo",
+              "formatting": {
+                "fontSize": 48.81342199291694,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#085057",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFdJt8dAY0,0"
+              }
+            }
+          ],
+          "locator_id": "PBCh0Yvjmr11PMnC-LBsgdC8mR59zYYxX"
+        }
+      ]
+    },
+    {
+      "id": "PBDMz1z7CzB004c2",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "background": {
+        "color": {
+          "type": "solid",
+          "color": "#ffffff"
+        },
+        "isMediaReplaceable": true
+      },
+      "elements": [
+        {
+          "id": "LBYVSfCk0Q7L9CSC",
+          "top": -201.72597228430982,
+          "left": -55.54492624050067,
+          "width": 1191.0898524810013,
+          "height": 333.43269732029455,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "shape",
+          "viewBox": {
+            "top": 0,
+            "left": 0,
+            "width": 64,
+            "height": 64
+          },
+          "paths": [
+            {
+              "d": "M0 0H64V64H0z",
+              "fill": {
+                "color": {
+                  "type": "solid",
+                  "color": "#ffffff"
+                },
+                "isMediaReplaceable": false
+              },
+              "stroke": {
+                "weight": 0,
+                "color": {
+                  "type": "solid",
+                  "color": "#000000"
+                }
+              },
+              "cornerRounding": 0
+            }
+          ],
+          "textContents": [
+            {
+              "textRegions": []
+            }
+          ],
+          "nineSlice": {
+            "sliceBox": {
+              "top": 0,
+              "left": 0,
+              "width": 64,
+              "height": 64
+            },
+            "resizeCenter": {
+              "width": 235.27700789748172,
+              "height": 65.86324885339153
+            }
+          },
+          "locator_id": "PBDMz1z7CzB004c2-LBYVSfCk0Q7L9CSC"
+        },
+        {
+          "id": "LBKcdGWbdmHRNsRz",
+          "top": -848.3542293601953,
+          "left": 0,
+          "width": 1080,
+          "height": 1080,
+          "rotation": 0,
+          "opacity": 0.37,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAFJrBxYj88",
+              "imageBox": {
+                "top": 0,
+                "left": 0,
+                "width": 1080,
+                "height": 1080,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": false,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBDMz1z7CzB004c2-LBKcdGWbdmHRNsRz"
+        },
+        {
+          "id": "LBScmzwNXkRcNcty",
+          "top": 143.44334181243335,
+          "left": 43.38520865411647,
+          "width": 993.2295826917671,
+          "height": 1098.5566581875667,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "shape",
+          "viewBox": {
+            "top": 0,
+            "left": 0,
+            "width": 64,
+            "height": 64
+          },
+          "paths": [
+            {
+              "d": "M0 0H64V64H0z",
+              "fill": {
+                "color": {
+                  "type": "solid",
+                  "color": "#ffffff"
+                },
+                "isMediaReplaceable": false
+              },
+              "stroke": {
+                "weight": 0,
+                "color": {
+                  "type": "solid",
+                  "color": "#000000"
+                }
+              },
+              "cornerRounding": 51
+            }
+          ],
+          "textContents": [
+            {
+              "textRegions": []
+            }
+          ],
+          "nineSlice": {
+            "sliceBox": {
+              "top": 0,
+              "left": 0,
+              "width": 64,
+              "height": 64
+            },
+            "resizeCenter": {
+              "width": 196.19349781565768,
+              "height": 216.99884606174157
+            }
+          },
+          "locator_id": "PBDMz1z7CzB004c2-LBScmzwNXkRcNcty"
+        },
+        {
+          "id": "LBTYvcDb3cZ0VzT6",
+          "top": 194.64917372951405,
+          "left": 91.7704486327178,
+          "width": 462.45761165446396,
+          "height": 464.23737063485584,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "shape",
+          "viewBox": {
+            "top": 0,
+            "left": 0,
+            "width": 64,
+            "height": 64
+          },
+          "paths": [
+            {
+              "d": "M0 0H64V64H0z",
+              "fill": {
+                "isMediaReplaceable": true
+              },
+              "stroke": {
+                "weight": 2,
+                "color": {
+                  "type": "solid",
+                  "color": "#fa5903"
+                }
+              },
+              "cornerRounding": 23
+            }
+          ],
+          "textContents": [],
+          "nineSlice": {
+            "sliceBox": {
+              "top": 0,
+              "left": 0,
+              "width": 64,
+              "height": 64
+            },
+            "resizeCenter": {
+              "width": 53.735089226372,
+              "height": 53.94188765546619
+            }
+          },
+          "locator_id": "PBDMz1z7CzB004c2-LBTYvcDb3cZ0VzT6"
+        },
+        {
+          "id": "LBV0RWkzBy1l4RVY",
+          "top": 721.8865443643699,
+          "left": 91.77044863271792,
+          "width": 462.45761165446396,
+          "height": 464.23737063485584,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "shape",
+          "viewBox": {
+            "top": 0,
+            "left": 0,
+            "width": 64,
+            "height": 64
+          },
+          "paths": [
+            {
+              "d": "M0 0H64V64H0z",
+              "fill": {
+                "isMediaReplaceable": true
+              },
+              "stroke": {
+                "weight": 2,
+                "color": {
+                  "type": "solid",
+                  "color": "#fa5903"
+                }
+              },
+              "cornerRounding": 23
+            }
+          ],
+          "textContents": [],
+          "nineSlice": {
+            "sliceBox": {
+              "top": 0,
+              "left": 0,
+              "width": 64,
+              "height": 64
+            },
+            "resizeCenter": {
+              "width": 53.735089226372,
+              "height": 53.94188765546619
+            }
+          },
+          "locator_id": "PBDMz1z7CzB004c2-LBV0RWkzBy1l4RVY"
+        },
+        {
+          "id": "LBZvJxdPRtY1nWsg",
+          "top": 207.69323905007496,
+          "left": 576.2646063414393,
+          "width": 430.5500723651892,
+          "height": 308.55362,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "Kalau The Fed memberi sinyal suku bunga masih berpeluang naik lagi, DXY dan Yield AS bisa menguat. Efeknya, ",
+              "formatting": {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            },
+            {
+              "characters": "Gold berpotensi tertekan atau melanjutkan koreksi!",
+              "formatting": {
+                "fontSize": 32.2319,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#fa5903",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            }
+          ],
+          "locator_id": "PBDMz1z7CzB004c2-LBZvJxdPRtY1nWsg"
+        },
+        {
+          "id": "LBNLnlYSpXtpXgtx",
+          "top": 542.3896102699846,
+          "left": 576.2646063414394,
+          "width": 290.4490479432484,
+          "height": 6,
+          "rotation": -180,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "line",
+          "stroke": {
+            "weight": 6,
+            "color": {
+              "type": "solid",
+              "color": "#085057"
+            }
+          },
+          "geometry": "straight",
+          "textContents": [],
+          "start": {
+            "marker": "NONE",
+            "top": 545.3896102699846,
+            "left": 866.7136542846878,
+            "isConnected": false
+          },
+          "end": {
+            "marker": "NONE",
+            "top": 545.3896102699846,
+            "left": 576.2646063414394,
+            "isConnected": false
+          },
+          "locator_id": "PBDMz1z7CzB004c2-LBNLnlYSpXtpXgtx"
+        },
+        {
+          "id": "LBPsJgg5S0SSJLLQ",
+          "top": 721.8865443643699,
+          "left": 576.2646063414394,
+          "width": 430.5500723651892,
+          "height": 353.55362,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "Sebaliknya, kalau The Fed memberi sinyal kenaikan suku bunga berikutnya belum diperlukan, DXY dan yield bisa melemah.\nEfeknya, ",
+              "formatting": {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            },
+            {
+              "characters": "Gold berpeluang rebound atau melanjutkan kenaikkan!",
+              "formatting": {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#fa5903",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            }
+          ],
+          "locator_id": "PBDMz1z7CzB004c2-LBPsJgg5S0SSJLLQ"
+        },
+        {
+          "id": "LBscTNy4FHbPr3Vm",
+          "top": 1101.44016436437,
+          "left": 576.2646063414393,
+          "width": 290.4490479432484,
+          "height": 6,
+          "rotation": -180,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "line",
+          "stroke": {
+            "weight": 6,
+            "color": {
+              "type": "solid",
+              "color": "#085057"
+            }
+          },
+          "geometry": "straight",
+          "textContents": [],
+          "start": {
+            "marker": "NONE",
+            "top": 1104.44016436437,
+            "left": 866.7136542846877,
+            "isConnected": false
+          },
+          "end": {
+            "marker": "NONE",
+            "top": 1104.44016436437,
+            "left": 576.2646063414393,
+            "isConnected": false
+          },
+          "locator_id": "PBDMz1z7CzB004c2-LBscTNy4FHbPr3Vm"
+        },
+        {
+          "id": "LB7zBjwJ85YRfsYb",
+          "top": 26.54574525817895,
+          "left": 43.385208654116475,
+          "width": 115.60823631598113,
+          "height": 58.46512803025937,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "Logo",
+              "formatting": {
+                "fontSize": 48.81342199291694,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#085057",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFdJt8dAY0,0"
+              }
+            }
+          ],
+          "locator_id": "PBDMz1z7CzB004c2-LB7zBjwJ85YRfsYb"
+        }
+      ]
+    },
+    {
+      "id": "PBTS9lwv0Z9ZjmGK",
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "background": {
+        "color": {
+          "type": "solid",
+          "color": "#ffffff"
+        },
+        "isMediaReplaceable": true
+      },
+      "elements": [
+        {
+          "id": "LBsVT1skKskWgd1D",
+          "top": 1122.301238018838,
+          "left": -11.07028339293936,
+          "width": 1102.1405667858783,
+          "height": 1102.1405667858783,
+          "rotation": 0,
+          "opacity": 0.37,
+          "isLocked": false,
+          "type": "rect",
+          "fill": {
+            "media": {
+              "type": "image",
+              "mediaId": "MAFJrBxYj88",
+              "imageBox": {
+                "top": 0,
+                "left": 0,
+                "width": 1102.1405667858783,
+                "height": 1102.1405667858783,
+                "rotation": 0
+              }
+            },
+            "isMediaReplaceable": false,
+            "flipX": false,
+            "flipY": false
+          },
+          "stroke": {
+            "weight": 0,
+            "color": {
+              "type": "solid",
+              "color": "#000000"
+            }
+          },
+          "locator_id": "PBTS9lwv0Z9ZjmGK-LBsVT1skKskWgd1D"
+        },
+        {
+          "id": "LBSHRNPf2SbRzTRc",
+          "top": 0,
+          "left": -11.070283392939245,
+          "width": 1102.1405667858783,
+          "height": 1007.6934974649901,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "shape",
+          "viewBox": {
+            "top": 0,
+            "left": 0,
+            "width": 64,
+            "height": 64
+          },
+          "paths": [
+            {
+              "d": "M0 0H64V64H0z",
+              "fill": {
+                "isMediaReplaceable": true
+              },
+              "stroke": {
+                "weight": 0,
+                "color": {
+                  "type": "solid",
+                  "color": "#000000"
+                }
+              },
+              "cornerRounding": 23
+            }
+          ],
+          "textContents": [],
+          "nineSlice": {
+            "sliceBox": {
+              "top": 0,
+              "left": 0,
+              "width": 64,
+              "height": 64
+            },
+            "resizeCenter": {
+              "width": 128.06281095551236,
+              "height": 117.08856905911287
+            }
+          },
+          "locator_id": "PBTS9lwv0Z9ZjmGK-LBSHRNPf2SbRzTRc"
+        },
+        {
+          "id": "LBfxNtML2516fWjx",
+          "top": 789.0137461320653,
+          "left": 38.527252091933974,
+          "width": 1009.8201523525306,
+          "height": 452.9862538679347,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "shape",
+          "viewBox": {
+            "top": 0,
+            "left": 0,
+            "width": 64,
+            "height": 64
+          },
+          "paths": [
+            {
+              "d": "M0 0H64V64H0z",
+              "fill": {
+                "color": {
+                  "type": "solid",
+                  "color": "#ffffff"
+                },
+                "isMediaReplaceable": false
+              },
+              "stroke": {
+                "weight": 0,
+                "color": {
+                  "type": "solid",
+                  "color": "#000000"
+                }
+              },
+              "cornerRounding": 51
+            }
+          ],
+          "textContents": [
+            {
+              "textRegions": []
+            }
+          ],
+          "nineSlice": {
+            "sliceBox": {
+              "top": 0,
+              "left": 0,
+              "width": 64,
+              "height": 64
+            },
+            "resizeCenter": {
+              "width": 199.47064737827765,
+              "height": 89.47876619613521
+            }
+          },
+          "locator_id": "PBTS9lwv0Z9ZjmGK-LBfxNtML2516fWjx"
+        },
+        {
+          "id": "LBxbCPYNpF2P41W8",
+          "top": 1191.1064053419507,
+          "left": 92.4497767141263,
+          "width": 908.8497596445452,
+          "height": 101.7871893160988,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "shape",
+          "viewBox": {
+            "top": 0,
+            "left": 0,
+            "width": 64,
+            "height": 64
+          },
+          "paths": [
+            {
+              "d": "M0 0H64V64H0z",
+              "fill": {
+                "color": {
+                  "type": "solid",
+                  "color": "#fa5903"
+                },
+                "isMediaReplaceable": false
+              },
+              "stroke": {
+                "weight": 0,
+                "color": {
+                  "type": "solid",
+                  "color": "#000000"
+                }
+              },
+              "cornerRounding": 0
+            }
+          ],
+          "textContents": [
+            {
+              "textRegions": []
+            }
+          ],
+          "nineSlice": {
+            "sliceBox": {
+              "top": 0,
+              "left": 0,
+              "width": 64,
+              "height": 64
+            },
+            "resizeCenter": {
+              "width": 179.5258784483052,
+              "height": 20.106111469846667
+            }
+          },
+          "locator_id": "PBTS9lwv0Z9ZjmGK-LBxbCPYNpF2P41W8"
+        },
+        {
+          "id": "LBLyc3jG57NrqlLz",
+          "top": 981.2622510695052,
+          "left": 60.803666679657624,
+          "width": 965.2673231770833,
+          "height": 173.55362,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "Pukul ",
+              "formatting": {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            },
+            {
+              "characters": "01.00 WIB",
+              "formatting": {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#fa5903",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            },
+            {
+              "characters": ", cek dulu keputusan suku bunganya dan bandingkan dengan perkiraan market. Lalu pukul ",
+              "formatting": {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            },
+            {
+              "characters": "01.30 WIB",
+              "formatting": {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#fa5903",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            },
+            {
+              "characters": ", perhatikan pernyataan Ketua The Fed sambil memantu reaksi DXY, Yield AS, dan price action Gold!",
+              "formatting": {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            }
+          ],
+          "locator_id": "PBTS9lwv0Z9ZjmGK-LBLyc3jG57NrqlLz"
+        },
+        {
+          "id": "LBHzmRSVxWJK414k",
+          "top": 948.3842416049054,
+          "left": 60.80366667965768,
+          "width": 965.2673231770834,
+          "height": 19.4,
+          "rotation": -180,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "line",
+          "stroke": {
+            "weight": 2,
+            "color": {
+              "type": "solid",
+              "color": "#085057"
+            }
+          },
+          "geometry": "straight",
+          "textContents": [],
+          "start": {
+            "marker": "NONE",
+            "top": 958.0842416049054,
+            "left": 1026.070989856741,
+            "isConnected": false
+          },
+          "end": {
+            "marker": "NONE",
+            "top": 958.0842416049054,
+            "left": 60.80366667965768,
+            "isConnected": false
+          },
+          "locator_id": "PBTS9lwv0Z9ZjmGK-LBHzmRSVxWJK414k"
+        },
+        {
+          "id": "LBDXQ5ZN5BsdVsTg",
+          "top": 817.028820644338,
+          "left": 24.866691643359218,
+          "width": 1030.2666167132813,
+          "height": 124.02272957411486,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "JANGAN BURU-BURU \nENTRY SAAT THE FED RILIS!",
+              "formatting": {
+                "fontSize": 56.956834824576426,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#fa5903",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.01,
+                "letterSpacing": 0,
+                "fontRef": "YACgEcnJpjs,0"
+              }
+            }
+          ],
+          "locator_id": "PBTS9lwv0Z9ZjmGK-LBDXQ5ZN5BsdVsTg"
+        },
+        {
+          "id": "LBwklmnYBCJGxdkD",
+          "top": 26.54574525817895,
+          "left": 43.385208654116475,
+          "width": 115.60823631598113,
+          "height": 58.46512803025937,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "Logo",
+              "formatting": {
+                "fontSize": 48.81342199291694,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#085057",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFdJt8dAY0,0"
+              }
+            }
+          ],
+          "locator_id": "PBTS9lwv0Z9ZjmGK-LBwklmnYBCJGxdkD"
+        },
+        {
+          "id": "LBLf0Vr54mr3TNxk",
+          "top": 1205.7906772620534,
+          "left": 121.68567641577891,
+          "width": 836.6286471684422,
+          "height": 72.41272000000001,
+          "rotation": 0,
+          "opacity": 1,
+          "isLocked": false,
+          "type": "text",
+          "textRegions": [
+            {
+              "characters": "Jangan langsung mengejar candle pertama. Tunggu arah harga lebih jelas dan tetap gunakan stoploss sesuai trading plan.",
+              "formatting": {
+                "fontSize": 27.9364,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#ffffff",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            }
+          ],
+          "locator_id": "PBTS9lwv0Z9ZjmGK-LBLf0Vr54mr3TNxk"
+        }
+      ]
+    }
+  ]
+}

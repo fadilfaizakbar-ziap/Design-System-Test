@@ -1,36 +1,12 @@
 # Design System
 
-Visual & editorial guidelines for human and AI. **Version 1.0-draft.**
+**1.1-draft** · Instagram-first visual & editorial guidelines. Berdasarkan pembacaan langsung contoh carousel Canva pengguna.
 
-Buka `design-system.html` langsung di browser untuk membaca buku panduan. Untuk AI agent, mulai dari `AGENTS.md` dan `manifest.json`.
+- `design-system.html`: panduan manusia, scroll tanpa navbar/sidebar.
+- `AGENTS.md`: instruksi AI.
+- `tokens/`, `layouts/`, `components/`, `patterns/`: standar dan referensi.
+- `integrations/`: registry, mapping locator dan snapshot asli.
+- `rules/`, `schemas/`, `examples/`: kebijakan, kontrak JSON dan contoh lima slide.
+- `assets/`: referensi media, status hak pakai dan placeholder.
 
-## Struktur
-```text
-design-system/
-├── tokens/ (visual, brand-voice)
-├── layouts/ (instagram, powerpoint)
-├── components/
-├── patterns/
-├── assets/
-├── integrations/
-├── schemas/
-├── rules/
-├── examples/
-├── AGENTS.md
-├── DESIGN_SYSTEM.md
-├── manifest.json
-└── design-system.html
-```
-
-## Penggunaan
-1. Beri AI akses ke repository dan instruksikan membaca AGENTS.md.
-2. Berikan berita/data serta format output.
-3. AI menyusun content JSON dan design JSON sesuai schema.
-4. AI menggunakan master Canva yang telah disetujui melalui integrasi yang tersedia.
-5. Review desain editable sebelum publikasi.
-
-## Status
-Paket ini tidak membutuhkan runtime atau framework. Schema dan contoh telah diperiksa secara struktural saat paket dibuat; validasi visual, fakta, hak aset, dan pemetaan Canva belum otomatis. Master permanen, logo, font aktual Canva, persetujuan editorial dan PowerPoint masih pending. Lihat manifest.json.
-
-## GitHub
-Repository disarankan private karena berisi aturan brand dan referensi desain Canva. Jangan mempublikasikan file sebelum memeriksa izin dan hak aset.
+Buka HTML secara lokal. Mulai dari AGENTS.md untuk AI. Tidak membutuhkan runtime. Logo, font Canva aktual, pengujian copy/populate dan PowerPoint masih pending. Contoh berita tidak terverifikasi; jangan publikasikan apa adanya.

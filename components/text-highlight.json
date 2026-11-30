@@ -1,0 +1,8 @@
+{
+  "id": "text-highlight",
+  "status": "observed_reference_proposed_rules",
+  "styles": [
+    "textHighlight"
+  ],
+  "rule": "Use native rich text. Orange emphasis for implications; bold black for key numbers as on slide 2; preserve regular orange variant on slide 4. Never highlight entire body unnecessarily."
+}

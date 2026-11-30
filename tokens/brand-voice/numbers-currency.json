@@ -1,0 +1,39 @@
+{
+  "status": "proposed_based_on_example",
+  "locale": "id-ID",
+  "decimalSeparator": ",",
+  "thousandsSeparator": ".",
+  "percentage": "{value}%",
+  "IDR": "Rp{value}",
+  "USD": "US${value}",
+  "largeNumbers": [
+    "juta",
+    "miliar",
+    "triliun"
+  ],
+  "comparison": [
+    "YoY",
+    "MoM",
+    "QoQ",
+    "YTD"
+  ],
+  "basisPoints": "bps",
+  "percentagePoints": "poin persentase",
+  "requirePeriodAndSource": true,
+  "preserveMaterialPrecision": true,
+  "examples": {
+    "percentage": "92,8%",
+    "rateRange": "3,75–4,00%",
+    "time": "01.30 WIB",
+    "currency": "Rp16.250",
+    "largeValue": "US$4,5 juta",
+    "basisPoints": "25 bps",
+    "percentagePoint": "0,25 poin persentase"
+  },
+  "rules": [
+    "Jangan membulatkan hingga makna berubah.",
+    "Cantumkan periode, satuan, sumber dan status actual/forecast.",
+    "Bedakan perubahan persen, poin persentase, dan bps.",
+    "Gunakan tanggal absolut untuk berita yang akan dipublikasikan; konfirmasi zona waktu."
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Content payload",
+  "type": "object",
+  "properties": {
+    "topic": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contentType": {
+      "enum": [
+        "breaking_news",
+        "economic_news",
+        "market_analysis",
+        "educational"
+      ]
+    },
+    "language": {
+      "enum": [
+        "id-ID",
+        "en-US"
+      ]
+    },
+    "headline": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subheadline": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "role": {
+            "enum": [
+              "context",
+              "key_data",
+              "market_driver",
+              "scenario",
+              "takeaway",
+              "warning"
+            ]
+          },
+          "body": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0
+          },
+          "highlights": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0
+          }
+        },
+        "required": [
+          "role",
+          "body"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "keyData": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "metric": {
+            "type": "string",
+            "minLength": 1
+          },
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": "string",
+            "minLength": 1
+          },
+          "period": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "actual",
+              "forecast",
+              "previous"
+            ]
+          }
+        },
+        "required": [
+          "metric",
+          "value",
+          "unit",
+          "period",
+          "sourceId",
+          "status"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "publisher": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "publishedAt": {
+            "type": "string",
+            "format": "date"
+          },
+          "verificationStatus": {
+            "enum": [
+              "verified",
+              "unverified_reference",
+              "user_supplied"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "publisher",
+          "verificationStatus"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "publicationStatus": {
+      "enum": [
+        "draft",
+        "verified"
+      ]
+    }
+  },
+  "required": [
+    "topic",
+    "category",
+    "contentType",
+    "language",
+    "headline",
+    "sections",
+    "sources",
+    "publicationStatus"
+  ],
+  "additionalProperties": false
+}

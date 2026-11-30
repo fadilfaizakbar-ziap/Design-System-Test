@@ -1,0 +1,8 @@
+{
+  "id": "subheadline",
+  "status": "observed_reference_proposed_rules",
+  "styles": [
+    "coverSubheadline"
+  ],
+  "rule": "One question or contextual line; avoid repeating headline."
+}

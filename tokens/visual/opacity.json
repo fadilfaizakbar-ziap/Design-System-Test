@@ -1,0 +1,11 @@
+{
+  "observed": [
+    1,
+    0.37
+  ],
+  "proposed": [
+    0.75,
+    0.5
+  ],
+  "rule": "Pertahankan opacity elemen asli (termasuk dekorasi 0,37). Nilai usulan bukan kewajiban."
+}

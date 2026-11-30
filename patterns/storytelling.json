@@ -1,0 +1,31 @@
+{
+  "status": "observed",
+  "steps": [
+    {
+      "role": "cover",
+      "layout": "breaking-news",
+      "purpose": "Hook dan pertanyaan"
+    },
+    {
+      "role": "context",
+      "layout": "editorial-content",
+      "purpose": "Konteks dan ekspektasi"
+    },
+    {
+      "role": "market_driver",
+      "layout": "image-overlay",
+      "purpose": "Faktor penggerak pasar"
+    },
+    {
+      "role": "comparison",
+      "layout": "scenario-comparison",
+      "purpose": "Dua skenario bersyarat"
+    },
+    {
+      "role": "closing",
+      "layout": "closing-warning",
+      "purpose": "Takeaway dan risiko"
+    }
+  ],
+  "flexibility": "Five-slide reference; adapt length to story, preserve cover/closing; no forced five slides for every topic."
+}

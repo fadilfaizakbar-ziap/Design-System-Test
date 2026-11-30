@@ -1,0 +1,5 @@
+{
+  "id": "divider",
+  "status": "observed_reference_proposed_rules",
+  "rule": "Retain native line, position and styling from reference. No replacement with new shapes."
+}

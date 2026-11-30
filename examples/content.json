@@ -1,0 +1,38 @@
+{
+  "topic": "Federal Reserve Interest Rate",
+  "category": "BREAKING NEWS",
+  "contentType": "market_analysis",
+  "language": "id-ID",
+  "headline": "The Fed Umumkan Suku Bunga Dini Hari Nanti.",
+  "subheadline": "Sinyal Hijau atau Merah untuk Gold?",
+  "publicationStatus": "draft",
+  "sections": [
+    {
+      "role": "context",
+      "body": "Dini hari nanti, 29 Oktober pukul 01.00 WIB,\nThe Fed akan mengunmumkan keputusan suku bunga AS.\nSetelah bulan lalu menaikan bunga ke 3,75-4,00%. kali ini market memperkirakan The Fed akan mempertahankannya.\nBahkan peluang suku bunga tetap mencapai 92,8%.\nTapi, meskipun bunga tidak berubah, Gold belum tentu bergerak tenang."
+    },
+    {
+      "role": "market_driver",
+      "body": "Karena market bukan cuma menunggu keputusan suku bunganya, tapi juga mencari petunjuk apakah The Fed masih akan menaikkan bunga pada desember nanti. Petunjuk ini bisa muncul dari pernyataan The Fed dan konferensi pers pukul \n01.30 WIB!"
+    },
+    {
+      "role": "scenario",
+      "body": "Kalau The Fed memberi sinyal suku bunga masih berpeluang naik lagi, DXY dan Yield AS bisa menguat. Efeknya, Gold berpotensi tertekan atau melanjutkan koreksi!"
+    },
+    {
+      "role": "scenario",
+      "body": "Sebaliknya, kalau The Fed memberi sinyal kenaikan suku bunga berikutnya belum diperlukan, DXY dan yield bisa melemah.\nEfeknya, Gold berpeluang rebound atau melanjutkan kenaikkan!"
+    },
+    {
+      "role": "warning",
+      "body": "JANGAN BURU-BURU \nENTRY SAAT THE FED RILIS!\nPukul 01.00 WIB, cek dulu keputusan suku bunganya dan bandingkan dengan perkiraan market. Lalu pukul 01.30 WIB, perhatikan pernyataan Ketua The Fed sambil memantu reaksi DXY, Yield AS, dan price action Gold!\nJangan langsung mengejar candle pertama. Tunggu arah harga lebih jelas dan tetap gunakan stoploss sesuai trading plan."
+    }
+  ],
+  "sources": [
+    {
+      "id": "source-01",
+      "publisher": "Detik.com",
+      "verificationStatus": "unverified_reference"
+    }
+  ]
+}

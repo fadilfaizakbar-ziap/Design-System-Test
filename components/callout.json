@@ -1,0 +1,9 @@
+{
+  "id": "callout",
+  "status": "observed_reference_proposed_rules",
+  "styles": [
+    "callout",
+    "closingCallout"
+  ],
+  "rule": "White text on orange panel; use exact per-slot formatting (slide 3 vs slide 5)."
+}

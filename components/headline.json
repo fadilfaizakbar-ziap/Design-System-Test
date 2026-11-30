@@ -1,0 +1,10 @@
+{
+  "id": "headline",
+  "status": "observed_reference_proposed_rules",
+  "styles": [
+    "coverHeadline",
+    "sectionHeadline",
+    "closingHeadline"
+  ],
+  "rule": "Use reference font and text box. Shorten before changing font; inspect overflow. Cover 2 lines observed, closing 2 lines observed."
+}

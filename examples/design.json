@@ -1,0 +1,320 @@
+{
+  "platform": "instagram",
+  "canvas": "instagram.portrait",
+  "designSystemVersion": "1.1-draft",
+  "publicationStatus": "draft",
+  "slides": [
+    {
+      "id": "slide-01",
+      "role": "cover",
+      "layout": "breaking-news",
+      "slots": {
+        "hero_image": {
+          "type": "image",
+          "value": "breaking-news-hero_image"
+        },
+        "category": {
+          "type": "text",
+          "value": "BREAKING NEWS"
+        },
+        "headline": {
+          "type": "text",
+          "value": "The Fed Umumkan Suku Bunga Dini Hari Nanti."
+        },
+        "source": {
+          "type": "text",
+          "value": "Sumber : Detik.com"
+        },
+        "subheadline": {
+          "type": "text",
+          "value": "Sinyal Hijau atau Merah untuk Gold?"
+        }
+      }
+    },
+    {
+      "id": "slide-02",
+      "role": "context",
+      "layout": "editorial-content",
+      "slots": {
+        "image_1": {
+          "type": "image",
+          "value": "editorial-content-image_1"
+        },
+        "section_headline": {
+          "type": "text",
+          "value": "Dini hari nanti, 29 Oktober pukul 01.00 WIB,"
+        },
+        "body_1": {
+          "type": "rich-text",
+          "value": [
+            {
+              "text": "The Fed akan mengunmumkan keputusan suku bunga AS.\nSetelah bulan lalu menaikan bunga ke ",
+              "style": {
+                "color": "#000000",
+                "weight": "normal",
+                "style": "normal"
+              }
+            },
+            {
+              "text": "3,75-4,00%",
+              "style": {
+                "color": "#000000",
+                "weight": "bold",
+                "style": "normal"
+              }
+            },
+            {
+              "text": ". kali ini market memperkirakan The Fed akan mempertahankannya.",
+              "style": {
+                "color": "#000000",
+                "weight": "normal",
+                "style": "normal"
+              }
+            }
+          ]
+        },
+        "body_2": {
+          "type": "rich-text",
+          "value": [
+            {
+              "text": "Bahkan peluang suku bunga tetap mencapai 92,8%.\nTapi, meskipun bunga tidak berubah, Gold belum tentu bergerak tenang.",
+              "style": {
+                "color": "#000000",
+                "weight": "normal",
+                "style": "normal"
+              }
+            }
+          ]
+        },
+        "image_2": {
+          "type": "image",
+          "value": "editorial-content-image_2"
+        }
+      }
+    },
+    {
+      "id": "slide-03",
+      "role": "market_driver",
+      "layout": "image-overlay",
+      "slots": {
+        "image": {
+          "type": "image",
+          "value": "image-overlay-image"
+        },
+        "body": {
+          "type": "rich-text",
+          "value": [
+            {
+              "text": "Karena market bukan cuma menunggu keputusan suku bunganya, tapi juga mencari petunjuk ",
+              "style": {
+                "color": "#000000",
+                "weight": "normal",
+                "style": "normal"
+              }
+            },
+            {
+              "text": "apakah The Fed masih akan menaikkan bunga pada desember nanti.",
+              "style": {
+                "color": "#fa5903",
+                "weight": "bold",
+                "style": "normal"
+              }
+            },
+            {
+              "text": " Petunjuk ini bisa muncul dari pernyataan The Fed dan konferensi pers pukul \n",
+              "style": {
+                "color": "#000000",
+                "weight": "normal",
+                "style": "normal"
+              }
+            },
+            {
+              "text": "01.30 WIB!",
+              "style": {
+                "color": "#fa5903",
+                "weight": "bold",
+                "style": "normal"
+              }
+            }
+          ]
+        },
+        "callout": {
+          "type": "text",
+          "value": "Nah, dari sinilah arah USD dan Gold bisa mulai berubah"
+        }
+      }
+    },
+    {
+      "id": "slide-04",
+      "role": "comparison",
+      "layout": "scenario-comparison",
+      "slots": {
+        "image_1": {
+          "type": "image",
+          "value": "scenario-comparison-image_1"
+        },
+        "image_2": {
+          "type": "image",
+          "value": "scenario-comparison-image_2"
+        },
+        "body_1": {
+          "type": "rich-text",
+          "value": [
+            {
+              "text": "Kalau The Fed memberi sinyal suku bunga masih berpeluang naik lagi, DXY dan Yield AS bisa menguat. Efeknya, ",
+              "style": {
+                "color": "#000000",
+                "weight": "normal",
+                "style": "normal"
+              }
+            },
+            {
+              "text": "Gold berpotensi tertekan atau melanjutkan koreksi!",
+              "style": {
+                "color": "#fa5903",
+                "weight": "bold",
+                "style": "normal"
+              }
+            }
+          ]
+        },
+        "body_2": {
+          "type": "rich-text",
+          "value": [
+            {
+              "text": "Sebaliknya, kalau The Fed memberi sinyal kenaikan suku bunga berikutnya belum diperlukan, DXY dan yield bisa melemah.\nEfeknya, ",
+              "style": {
+                "color": "#000000",
+                "weight": "normal",
+                "style": "normal"
+              }
+            },
+            {
+              "text": "Gold berpeluang rebound atau melanjutkan kenaikkan!",
+              "style": {
+                "color": "#fa5903",
+                "weight": "normal",
+                "style": "normal"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "slide-05",
+      "role": "closing",
+      "layout": "closing-warning",
+      "slots": {
+        "image": {
+          "type": "image",
+          "value": "closing-warning-image"
+        },
+        "body": {
+          "type": "rich-text",
+          "value": [
+            {
+              "text": "Pukul ",
+              "style": {
+                "color": "#000000",
+                "weight": "normal",
+                "style": "normal"
+              }
+            },
+            {
+              "text": "01.00 WIB",
+              "style": {
+                "color": "#fa5903",
+                "weight": "normal",
+                "style": "normal"
+              }
+            },
+            {
+              "text": ", cek dulu keputusan suku bunganya dan bandingkan dengan perkiraan market. Lalu pukul ",
+              "style": {
+                "color": "#000000",
+                "weight": "normal",
+                "style": "normal"
+              }
+            },
+            {
+              "text": "01.30 WIB",
+              "style": {
+                "color": "#fa5903",
+                "weight": "normal",
+                "style": "normal"
+              }
+            },
+            {
+              "text": ", perhatikan pernyataan Ketua The Fed sambil memantu reaksi DXY, Yield AS, dan price action Gold!",
+              "style": {
+                "color": "#000000",
+                "weight": "normal",
+                "style": "normal"
+              }
+            }
+          ]
+        },
+        "headline": {
+          "type": "text",
+          "value": "JANGAN BURU-BURU \nENTRY SAAT THE FED RILIS!"
+        },
+        "callout": {
+          "type": "text",
+          "value": "Jangan langsung mengejar candle pertama. Tunggu arah harga lebih jelas dan tetap gunakan stoploss sesuai trading plan."
+        }
+      }
+    }
+  ],
+  "assets": {
+    "breaking-news-hero_image": {
+      "kind": "canva-reference",
+      "mediaId": "MAHcN5T8dRo",
+      "sourceLocator": "PBst5XxHb568nGK3-LB7R3J7L2NtCJdSb",
+      "licenseStatus": "not_verified",
+      "publishable": false
+    },
+    "editorial-content-image_1": {
+      "kind": "empty-frame",
+      "mediaId": null,
+      "sourceLocator": "PBDlgSQkGScPH5jl-LBMHMMC5jScrNxPF",
+      "licenseStatus": "not_verified",
+      "publishable": false
+    },
+    "editorial-content-image_2": {
+      "kind": "empty-frame",
+      "mediaId": null,
+      "sourceLocator": "PBDlgSQkGScPH5jl-LBHXHFgQcqXdJsDL",
+      "licenseStatus": "not_verified",
+      "publishable": false
+    },
+    "image-overlay-image": {
+      "kind": "canva-reference",
+      "mediaId": "MAHcT0Qhdjs",
+      "sourceLocator": "PBCh0Yvjmr11PMnC-LBWrQ0FJ1WctTZjf",
+      "licenseStatus": "not_verified",
+      "publishable": false
+    },
+    "scenario-comparison-image_1": {
+      "kind": "empty-frame",
+      "mediaId": null,
+      "sourceLocator": "PBDMz1z7CzB004c2-LBTYvcDb3cZ0VzT6",
+      "licenseStatus": "not_verified",
+      "publishable": false
+    },
+    "scenario-comparison-image_2": {
+      "kind": "empty-frame",
+      "mediaId": null,
+      "sourceLocator": "PBDMz1z7CzB004c2-LBV0RWkzBy1l4RVY",
+      "licenseStatus": "not_verified",
+      "publishable": false
+    },
+    "closing-warning-image": {
+      "kind": "empty-frame",
+      "mediaId": null,
+      "sourceLocator": "PBTS9lwv0Z9ZjmGK-LBSHRNPf2SbRzTRc",
+      "licenseStatus": "not_verified",
+      "publishable": false
+    }
+  }
+}

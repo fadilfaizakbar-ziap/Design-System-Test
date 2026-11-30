@@ -1,0 +1,59 @@
+{
+  "logo": {
+    "status": "pending",
+    "reference": "native Logo text placeholder"
+  },
+  "referenceMedia": {
+    "breaking-news-hero_image": {
+      "kind": "canva-reference",
+      "mediaId": "MAHcN5T8dRo",
+      "sourceLocator": "PBst5XxHb568nGK3-LB7R3J7L2NtCJdSb",
+      "licenseStatus": "not_verified",
+      "publishable": false
+    },
+    "editorial-content-image_1": {
+      "kind": "empty-frame",
+      "mediaId": null,
+      "sourceLocator": "PBDlgSQkGScPH5jl-LBMHMMC5jScrNxPF",
+      "licenseStatus": "not_verified",
+      "publishable": false
+    },
+    "editorial-content-image_2": {
+      "kind": "empty-frame",
+      "mediaId": null,
+      "sourceLocator": "PBDlgSQkGScPH5jl-LBHXHFgQcqXdJsDL",
+      "licenseStatus": "not_verified",
+      "publishable": false
+    },
+    "image-overlay-image": {
+      "kind": "canva-reference",
+      "mediaId": "MAHcT0Qhdjs",
+      "sourceLocator": "PBCh0Yvjmr11PMnC-LBWrQ0FJ1WctTZjf",
+      "licenseStatus": "not_verified",
+      "publishable": false
+    },
+    "scenario-comparison-image_1": {
+      "kind": "empty-frame",
+      "mediaId": null,
+      "sourceLocator": "PBDMz1z7CzB004c2-LBTYvcDb3cZ0VzT6",
+      "licenseStatus": "not_verified",
+      "publishable": false
+    },
+    "scenario-comparison-image_2": {
+      "kind": "empty-frame",
+      "mediaId": null,
+      "sourceLocator": "PBDMz1z7CzB004c2-LBV0RWkzBy1l4RVY",
+      "licenseStatus": "not_verified",
+      "publishable": false
+    },
+    "closing-warning-image": {
+      "kind": "empty-frame",
+      "mediaId": null,
+      "sourceLocator": "PBTS9lwv0Z9ZjmGK-LBSHRNPf2SbRzTRc",
+      "licenseStatus": "not_verified",
+      "publishable": false
+    }
+  },
+  "permanentAssets": "Preserve source Canva elements",
+  "editorialPhoto": "License and source verification required"
+}

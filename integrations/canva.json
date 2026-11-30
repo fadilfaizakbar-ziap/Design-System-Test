@@ -1,0 +1,26 @@
+{
+  "designId": "DAHcB7uLF8Y",
+  "designTitle": "Template",
+  "referenceUpdatedAt": 1795974767,
+  "referenceType": "existing_user_carousel",
+  "registryStatus": "reference_mapped",
+  "duplicateBeforeEditing": true,
+  "preserveOriginal": true,
+  "keepTextEditable": true,
+  "flattenDesign": false,
+  "autofillVerified": false,
+  "pageIds": {
+    "breaking-news": "PBst5XxHb568nGK3",
+    "editorial-content": "PBDlgSQkGScPH5jl",
+    "image-overlay": "PBCh0Yvjmr11PMnC",
+    "scenario-comparison": "PBDMz1z7CzB004c2",
+    "closing-warning": "PBTS9lwv0Z9ZjmGK"
+  },
+  "workflow": [
+    "Read current source; ensure page and element signatures match.",
+    "Copy design; re-read copy and rebind by page order, type, geometry and layer; never assume IDs survive copy.",
+    "Replace content in native text/media elements; preserve static layers, rich-text and typography.",
+    "Inspect and verify all pages; return editable link only after actual success."
+  ],
+  "historicalLayouts": "reference-only; never edit stale page IDs"
+}

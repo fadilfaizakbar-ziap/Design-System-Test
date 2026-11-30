@@ -1,0 +1,46 @@
+{
+  "id": "split-editorial",
+  "type": "cover",
+  "name": "Split Editorial",
+  "status": "historical",
+  "page": 2,
+  "pageId": "PBZly51rNgw6vgNt",
+  "use": "Foto portrait, headline relatif panjang",
+  "regions": [
+    {
+      "id": "header",
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 132,
+      "visual": "white"
+    },
+    {
+      "id": "content",
+      "x": 0,
+      "y": 132,
+      "width": 598,
+      "height": 1088,
+      "visual": "teal"
+    },
+    {
+      "id": "image",
+      "x": 598,
+      "y": 132,
+      "width": 482,
+      "height": 1088,
+      "visual": "photo"
+    },
+    {
+      "id": "footer",
+      "x": 0,
+      "y": 1220,
+      "width": 1080,
+      "height": 130,
+      "visual": "orange"
+    }
+  ],
+  "implementationStatus": "reference_only_not_live",
+  "platform": "instagram",
+  "canvas": "instagram.portrait"
+}

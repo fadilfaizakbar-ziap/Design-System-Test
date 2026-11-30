@@ -1,0 +1,3490 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Design system visual dan editorial untuk manusia dan AI"><title>Design System — Field Guide</title><style>
+:root{--teal:#085057;--orange:#fa5903;--paper:#fff;--ink:#163b3e;--muted:#52696b;--line:#d7e3e2;--wash:#f0f5f4;--desk:#e5ecea;font-family:"Trebuchet MS",Arial,sans-serif;color:var(--ink);background:var(--desk);font-size:16px}*{box-sizing:border-box}body{margin:0}button,a{font:inherit}a{color:var(--teal);text-underline-offset:3px}button{cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--orange);outline-offset:3px}header.toolbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:16px;padding:12px 24px;background:var(--teal);color:white;min-height:64px;box-shadow:0 4px 18px #08505722}.wordmark{font-weight:700;letter-spacing:.03em;white-space:nowrap}.wordmark i{display:inline-block;width:10px;height:10px;background:var(--orange);margin-right:8px}.toolbar button,.toolbar select{font-size:13px;border:1px solid #ffffff55;color:white;background:transparent;border-radius:5px;padding:8px 12px}.toolbar select{max-width:270px;background:var(--teal)}.toolbar .right{margin-left:auto;display:flex;gap:8px;align-items:center}.toolbar button:disabled{opacity:.35;cursor:default}.progress{height:3px;background:#ffffff33;position:sticky;top:64px;z-index:9}.progress i{height:100%;display:block;background:var(--orange);width:0;transition:width .2s}.shell{display:grid;grid-template-columns:220px minmax(0,1fr);max-width:1500px;margin:auto;align-items:start;gap:28px;padding:26px}.toc{position:sticky;top:94px;max-height:calc(100vh - 120px);overflow:auto;padding:4px 0 18px}.toc h2{font-size:11px;letter-spacing:.17em;color:var(--muted);margin:0 0 12px 10px}.toc a{display:flex;gap:10px;align-items:center;font-size:13px;padding:8px 9px;border-radius:4px;text-decoration:none;line-height:1.3;color:var(--muted)}.toc a span{font-size:11px;font-variant-numeric:tabular-nums;opacity:.75}.toc a.active{background:var(--teal);color:white}.toc a:hover:not(.active){background:#d7e5e2;color:var(--teal)}main{min-width:0;max-width:960px;width:100%;margin:0 auto}.page{background:var(--paper);min-height:1030px;padding:46px 58px 32px;border-left:5px solid #d4e0de;box-shadow:0 10px 34px #173c3b16;display:flex;flex-direction:column;position:relative;margin-bottom:24px;overflow-wrap:anywhere}.page::before{content:"";height:7px;background:var(--orange);position:absolute;top:0;left:0;right:0}.page[hidden]{display:none}.eyebrow{font-size:11px;font-weight:bold;letter-spacing:.16em;color:var(--teal);text-transform:uppercase;margin:0 0 14px}.page h1,.page h2{font-size:clamp(30px,4.2vw,50px);line-height:1.04;margin:0 0 14px;letter-spacing:-.04em;color:var(--teal)}.lead{font-size:19px;line-height:1.48;color:var(--muted);margin:0 0 28px;max-width:720px}.page h3{font-size:17px;color:var(--teal);margin:22px 0 10px;line-height:1.25}.page p{line-height:1.52;margin:0 0 12px}.page-body{flex:1}.folio{display:flex;justify-content:space-between;border-top:1px solid var(--line);margin-top:26px;padding-top:13px;font-size:11px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}.folio b{color:var(--teal)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tile{padding:16px 18px;border:1px solid var(--line);border-top:3px solid var(--teal);background:#fbfdfc}.tile h3{margin:0 0 8px}.tile p{font-size:14px;margin:0}.note{padding:13px 16px;border-left:4px solid var(--orange);background:var(--wash);font-size:13px;line-height:1.55;margin:19px 0 0;color:var(--ink)}.muted,small{color:var(--muted)}small{display:block;line-height:1.4;font-size:12px}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.35;margin:8px 0 16px}th{text-align:left;background:var(--teal);color:white;font-size:12px;letter-spacing:.02em;padding:9px 10px}td{border-bottom:1px solid var(--line);padding:9px 10px;vertical-align:top}tbody tr:nth-child(even){background:#f5f8f7}code,pre{font-family:Consolas,"Liberation Mono",monospace}code{font-size:.88em}pre{background:#f1f5f4;border:1px solid var(--line);padding:16px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;line-height:1.5;color:#123c40;margin:8px 0 14px}pre code{font-size:inherit}.flow{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:12px 0 16px}.flow span{border:1px solid var(--line);padding:10px 13px;color:var(--teal);font-size:13px;font-weight:bold;background:var(--wash)}.flow b{color:var(--orange)}.swatches{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.swatch{height:130px;display:flex;align-items:flex-end;padding:14px;border:1px solid var(--line);font-weight:bold;font-size:21px;margin-bottom:8px}.swatches strong,.formats strong{display:block;margin-bottom:3px}.typehero{display:flex;align-items:center;gap:26px;padding:18px 22px;background:var(--teal);color:white;margin-bottom:16px}.typehero>span{font-size:100px;line-height:1;color:white}.typehero strong{font-size:24px}.typehero small{color:#e0eeee}.typehero p{margin:6px 0}.formats{display:flex;justify-content:space-around;align-items:flex-end;text-align:center;gap:20px;padding:16px;background:var(--wash)}.formats>div{min-width:0}.portrait,.landscape{display:grid;place-items:center;background:var(--teal);color:white;margin:0 auto 10px;font-size:24px}.portrait{width:104px;aspect-ratio:4/5}.landscape{width:min(225px,100%);aspect-ratio:16/9}.bars{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px}.bars>div{display:flex;align-items:center;gap:8px}.bars span{min-width:44px;font-size:12px}.bars i{max-width:calc(100% - 52px);height:13px;background:var(--teal)}.opacity{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.opacity i{display:block;height:70px;background:var(--teal);margin-bottom:6px}.layouts{display:grid;gap:12px;margin:16px 0 24px}.layouts.four{grid-template-columns:repeat(4,1fr)}.layouts.five{grid-template-columns:repeat(5,1fr)}figure{margin:0}svg{display:block;width:100%;height:auto}.layout svg,.anatomy svg{border:1px solid var(--line);background:white}.layout figcaption{margin-top:9px;font-size:13px;line-height:1.35}.layout small{margin-top:5px}.anatomy{display:grid;grid-template-columns:1fr 1.6fr;gap:22px;align-items:start}.anatomy h3{margin-top:0}.anatomy figcaption{font-size:12px;margin-top:8px;color:var(--muted)}.story{display:grid;gap:10px}.story>div{display:flex;align-items:center;gap:18px;padding:12px 15px;background:var(--wash);border-left:4px solid var(--teal)}.story>div:last-child{border-left-color:var(--orange)}.story b{font-size:28px;color:var(--teal)}.story h3{margin:0 0 4px}.story p{font-size:14px;margin:0}.codegrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.codegrid pre{font-size:11px}.actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:14px 0}.actions button{background:var(--teal);color:white;border:0;border-radius:4px;padding:10px 14px;font-size:14px}.actions button:hover{background:#12656c}summary{cursor:pointer;color:var(--teal);font-weight:bold}.json-preview{max-height:260px;overflow:auto}.cover{background:var(--teal);color:white;border-left-color:#063e44}.cover .eyebrow,.cover .lead,.cover h1,.cover .muted,.cover small,.cover .folio,.cover .folio b{color:white}.cover h1{font-size:clamp(76px,10vw,132px);letter-spacing:-.075em;line-height:.86;margin-top:54px}.cover .dot{color:var(--orange)}.cover .lead{font-size:24px;max-width:530px;color:#e6f2f1;margin-top:26px}.cover-art{height:240px;display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:5px;margin:38px 0 34px}.cover-art .a{grid-row:1/3;background:var(--orange)}.cover-art .b{grid-column:2/4;background:white}.cover-art .c{background:#0b636b;border:1px solid #fff6}.cover-art .d{display:grid;place-items:center;background:white;color:var(--teal);font-size:62px;font-weight:bold}.cover-meta{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:14px;margin:20px 0}.cover-meta small{font-size:10px;letter-spacing:.15em;opacity:.8}.cover-meta strong{display:block;margin-top:7px;font-size:17px}.cover .folio{border-color:#ffffff55}.cover .muted{opacity:.85;font-size:13px}.bottomnav{display:flex;justify-content:space-between;gap:12px;margin:0 0 30px}.bottomnav button{border:1px solid var(--teal);background:white;color:var(--teal);border-radius:5px;padding:10px 16px;font-size:14px}.bottomnav button:disabled{opacity:.35;cursor:default}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+@media(max-width:900px){.shell{grid-template-columns:1fr;gap:12px;padding:14px}.toc{display:none}.page{padding:35px 30px 24px;min-height:900px}.toolbar{gap:8px!important;padding:10px 12px!important}.toolbar .wordmark{font-size:13px}.toolbar select{max-width:160px}.toolbar .right{gap:4px}.toolbar button{padding:7px!important}.toolbar .print{display:none}.progress{top:64px}}@media(max-width:560px){.page{padding:26px 18px 20px;min-height:0}.lead{font-size:16px}.grid,.codegrid,.anatomy{grid-template-columns:1fr}.layouts.four,.layouts.five{grid-template-columns:repeat(2,1fr)}.anatomy figure{max-width:180px;margin:auto}.typehero{gap:12px;padding:12px}.typehero>span{font-size:62px}.typehero strong{font-size:19px}.typehero small{font-size:10px}.swatch{height:90px;font-size:16px}td,th{padding:7px 5px;font-size:11px}table{table-layout:auto}.bars{grid-template-columns:1fr}.cover h1{font-size:78px;margin-top:30px}.cover-art{height:160px;margin:24px 0}.cover-meta{grid-template-columns:1fr 1fr}.toolbar .wordmark{display:none}.toolbar select{max-width:145px}.toolbar .right{margin-left:auto}.toolbar .mode{font-size:11px}.lead{margin-bottom:18px}}
+@page{size:A4 portrait;margin:0} @media print{html,body{background:white}.toolbar,.progress,.toc,.bottomnav,.actions{display:none!important}.shell,main{display:block;max-width:none;margin:0;padding:0;width:auto}.page,.page[hidden]{display:flex!important;min-height:297mm;width:210mm;margin:0;box-shadow:none;border:0;padding:14mm 15mm 10mm;break-after:page;page-break-after:always;print-color-adjust:exact;-webkit-print-color-adjust:exact}.page:last-of-type{break-after:auto;page-break-after:auto}.page h1,.page h2{font-size:35px}.page.cover h1{font-size:100px}.page .lead{font-size:16px;margin-bottom:16px}.page h3{margin:16px 0 8px}.page table{font-size:12px}.page td,.page th{padding:6px 8px}.page .note{font-size:12px;margin-top:12px}.page .codegrid pre{font-size:9px}.page .tile{padding:12px}.page .cover-art{height:200px}.page details{display:none}.folio{margin-top:auto;padding-top:12px}.page-body{flex:1}.layouts{gap:10px}.page pre{font-size:11px}.page .typehero{padding:10px}.page .typehero>span{font-size:74px}}
+
+/* Continuous reading edition: all chapters remain visible, without navigation chrome. */
+@media screen {
+  .shell{display:block;max-width:1040px;margin:0 auto;padding:32px 24px 40px}
+  main{max-width:960px;margin:0 auto}
+  .page{min-height:0;margin-bottom:24px;scroll-margin-top:24px}
+  .page.cover{min-height:840px}
+  .page:last-of-type{margin-bottom:0}
+}
+@media screen and (max-width:900px){.shell{padding:20px 14px}.page.cover{min-height:720px}}
+@media screen and (max-width:560px){.shell{padding:10px 8px 20px}.page{margin-bottom:12px;border-left-width:0}.page.cover{min-height:0}}
+</style><style>header.toolbar,.toc,.progress,.bottomnav{display:none!important}.shell{display:block!important;max-width:1030px;margin:auto;padding:26px}.page[hidden]{display:flex!important}main{margin:auto}.page{scroll-margin-top:0}@media(max-width:560px){.shell{padding:10px}}</style></head><body><div class="shell"><main><article id="cover" class="page cover" aria-labelledby="heading-cover"><div class="eyebrow">DESIGN SYSTEM / FIELD GUIDE</div><h1 id="heading-cover">Design<br>System<span class="dot">.</span></h1><p class="lead">Panduan visual & editorial untuk konten ekonomi dan pasar.</p><div class="page-body"><div class="cover-art" aria-hidden="true"><div class="a"></div><div class="b"></div><div class="c"></div><div class="d">Aa</div></div><div class="cover-meta"><div><small>EDISI</small><strong>v1.0 · Draft</strong></div><div><small>OUTPUT</small><strong>Instagram / PowerPoint</strong></div><div><small>EDITOR</small><strong>Canva</strong></div></div><p class="muted">Dokumentasi untuk manusia dan AI · Ringkasan spesifikasi, bukan generator desain.</p></div><footer class="folio"><span>Design system · v1.0 draft</span><b>01 / 17</b></footer></article><article id="overview" class="page " aria-labelledby="heading-overview"><div class="eyebrow">01 / ORIENTATION</div><h2 id="heading-overview">Cara membaca panduan</h2><p class="lead">Satu sumber referensi untuk konsistensi visual, editorial, dan implementasi Canva.</p><div class="page-body"><div class="grid"><div class="tile"><h3>Confirmed</h3><p>Palet tiga warna, Trebuchet MS sebagai font resmi, kanvas Instagram 1080 × 1350, kebutuhan output editable.</p></div><div class="tile"><h3>Observed</h3><p>Layout dan properti elemen dari pemeriksaan Canva: kerangka awal dan contoh carousel lima slide.</p></div><div class="tile"><h3>Proposed</h3><p>Spacing scale, aturan editorial, batas konten, schemas, PowerPoint 16:9, serta proses validasi.</p></div><div class="tile"><h3>Pending</h3><p>Logo resmi, nama font Canva, master permanen, mapping slot, dan uji duplikasi / pengisian.</p></div></div><h3>Hierarki referensi</h3><div class="flow"><span>Tokens</span><b>→</b><span>Components</span><b>→</b><span>Layouts</span><b>→</b><span>Canva</span></div><p>Patterns menyusun narasi; rules mengarahkan keputusan; schemas menentukan kontrak data. Jika terdapat konflik, jangan mengubah standar yang sudah dikonfirmasi tanpa persetujuan. Laporkan perbedaan dengan desain aktual.</p><aside class="note">Basis dokumen: diskusi design system dan pembacaan elemen <a href="https://www.canva.com/design/DAHcB7uLF8Y/bCa51JsNkP64Lg9WGxtiCQ/edit">Canva Template</a> sebelumnya. Ini snapshot dari diskusi, bukan sinkronisasi langsung dengan Canva.</aside></div><footer class="folio"><span>Design system · v1.0 draft</span><b>02 / 17</b></footer></article><article id="colors" class="page " aria-labelledby="heading-colors"><div class="eyebrow">02 / VISUAL TOKENS</div><h2 id="heading-colors">Color system</h2><p class="lead">Tiga warna brand. Satu warna fungsional yang ditemukan pada contoh aktual.</p><div class="page-body"><div class="swatches"><div><div class="swatch" style="background:#085057;color:#FFFFFF">#085057</div><strong>Primary</strong><small>Brand · confirmed</small></div><div><div class="swatch" style="background:#FA5903;color:#FFFFFF">#FA5903</div><strong>Accent</strong><small>Brand · confirmed</small></div><div><div class="swatch" style="background:#FFFFFF;color:#085057">#FFFFFF</div><strong>Neutral</strong><small>Brand · confirmed</small></div><div><div class="swatch" style="background:#000000;color:#FFFFFF">#000000</div><strong>Body text</strong><small>Functional · observed</small></div></div><h3>Semantic usage</h3><div class="grid"><div class="tile"><h3>Dark panel</h3><p>Teal sebagai panel; headline dan isi berwarna putih.</p></div><div class="tile"><h3>Light panel</h3><p>Putih sebagai permukaan; isi hitam, aksen oranye.</p></div><div class="tile"><h3>Highlight</h3><p>Oranye untuk label, kata kunci, angka, atau panel penekanan.</p></div><div class="tile"><h3>Media</h3><p>Warna foto eksternal tidak dibatasi oleh palet brand.</p></div></div><aside class="note">Gunakan kontras yang cukup. Oranye dan putih bukan pasangan ideal untuk teks kecil; jika tidak terbaca, utamakan keterbacaan. Functional black belum menjadi warna brand resmi.</aside></div><footer class="folio"><span>Design system · v1.0 draft</span><b>03 / 17</b></footer></article><article id="typography" class="page " aria-labelledby="heading-typography"><div class="eyebrow">03 / VISUAL TOKENS</div><h2 id="heading-typography">Typography</h2><p class="lead">Trebuchet MS adalah font resmi. Ukuran di bawah berasal dari properti elemen contoh Canva, dibulatkan dua desimal.</p><div class="page-body"><div class="typehero"><span>Aa</span><div><strong>Trebuchet MS</strong><p>Regular · Bold · Italic · Bold Italic</p><small>ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz · 0123456789</small></div></div><table><thead><tr><th scope="col">Token</th><th scope="col">Size Canva</th><th scope="col">Weight / style</th><th scope="col">Line height</th></tr></thead><tbody><tr><td>breakingNews</td><td>68.61</td><td>bold italic</td><td>1.4</td></tr><tr><td>coverHeadline</td><td>66.67</td><td>bold</td><td>1.01</td></tr><tr><td>coverSubheadline</td><td>38.15</td><td>bold</td><td>1.01</td></tr><tr><td>sectionHeadline</td><td>41.33</td><td>bold</td><td>1.01</td></tr><tr><td>bodyText</td><td>30.64</td><td>regular</td><td>1.4</td></tr><tr><td>bodyTextAlt</td><td>32.23</td><td>regular</td><td>1.4</td></tr><tr><td>textHighlight</td><td>32.23</td><td>bold</td><td>1.4</td></tr><tr><td>callout</td><td>29.31</td><td>regular</td><td>1.4</td></tr><tr><td>closingHeadline</td><td>56.96</td><td>regular</td><td>1.01</td></tr><tr><td>source</td><td>26.67</td><td>regular</td><td>1.4</td></tr><tr><td>logoPlaceholder</td><td>48.81</td><td>bold</td><td>1.4</td></tr></tbody></table><aside class="note">Tiga fontRef Canva ditemukan: YAFcfrglpVA,0; YAFdJt8dAY0,0; YACgEcnJpjs,0. Nama aktual belum terverifikasi. Angka size adalah nilai properti Canva, tidak diasumsikan sama dengan point PowerPoint. Preview memakai fallback jika Trebuchet MS tidak terpasang.</aside></div><footer class="folio"><span>Design system · v1.0 draft</span><b>04 / 17</b></footer></article><article id="geometry" class="page " aria-labelledby="heading-geometry"><div class="eyebrow">04 / VISUAL TOKENS</div><h2 id="heading-geometry">Canvas, spacing & opacity</h2><p class="lead">Sistem ukuran memisahkan format output dan ritme visual.</p><div class="page-body"><div class="formats"><div><div class="portrait">4:5</div><strong>Instagram</strong><small>1080 × 1350 px · confirmed</small></div><div><div class="landscape">16:9</div><strong>PowerPoint</strong><small>1920 × 1080 acuan · proposed</small></div></div><h3>Spacing scale · usulan</h3><div class="bars"><div><span>8 px</span><i style="width:20.0px"></i></div><div><span>16 px</span><i style="width:40.0px"></i></div><div><span>24 px</span><i style="width:60.0px"></i></div><div><span>32 px</span><i style="width:80.0px"></i></div><div><span>48 px</span><i style="width:120.0px"></i></div><div><span>64 px</span><i style="width:160.0px"></i></div><div><span>80 px</span><i style="width:200.0px"></i></div><div><span>108 px</span><i style="width:270.0px"></i></div></div><h3>Opacity</h3><div class="opacity"><div><i style="opacity:1.0"></i><small>100% · observed</small></div><div><i style="opacity:0.75"></i><small>75% · proposed</small></div><div><i style="opacity:0.5"></i><small>50% · proposed</small></div><div><i style="opacity:0.37"></i><small>37% · observed</small></div></div><aside class="note">Koordinat layout aktual diutamakan atas skala spacing usulan. Variasi opacity diperbolehkan pada dekorasi; 37% ditemukan pada contoh carousel.</aside></div><footer class="folio"><span>Design system · v1.0 draft</span><b>05 / 17</b></footer></article><article id="voice" class="page " aria-labelledby="heading-voice"><div class="eyebrow">05 / BRAND & VOICE</div><h2 id="heading-voice">Tone & language</h2><p class="lead">Brand berbicara seperti market analyst yang menjelaskan kondisi pasar kepada trader.</p><div class="page-body"><div class="grid"><div class="tile"><h3>Informative</h3><p>Berikan fakta, konteks, dan informasi yang relevan.</p></div><div class="tile"><h3>Conversational</h3><p>Gunakan bahasa Indonesia yang alami: “Nah…”, “Kalau…”, “Sebaliknya…”.</p></div><div class="tile"><h3>Analytical</h3><p>Jelaskan hubungan sebab-akibat secara bersyarat.</p></div><div class="tile"><h3>Direct</h3><p>Gunakan headline jelas, pertanyaan retoris dan tanda seru secara proporsional.</p></div></div><h3>Voice patterns</h3><table><thead><tr><th scope="col">Pola</th><th scope="col">Contoh penulisan</th></tr></thead><tbody><tr><td>Hook</td><td>Sinyal hijau atau merah untuk Gold?</td></tr><tr><td>Conditional</td><td>Kalau The Fed memberi sinyal hawkish…</td></tr><tr><td>Contrast</td><td>Sebaliknya, jika tekanan suku bunga mereda…</td></tr><tr><td>Implication</td><td>Efeknya, Gold berpotensi tertekan.</td></tr><tr><td>Takeaway</td><td>Perhatikan reaksi pasar sebelum mengambil keputusan.</td></tr></tbody></table><h3>Language rules</h3><p>Bahasa Indonesia sebagai default; istilah trading Inggris diperbolehkan: Gold, market, DXY, yield, entry, rebound, price action. Jaga ejaan dan istilah konsisten; hindari clickbait berlebihan dan kepastian hasil pasar.</p><aside class="note">Pola diambil dari contoh carousel; pilihan gaya dan aturan editorial tetap usulan, belum persetujuan formal. Contoh kalimat bukan informasi pasar terkini.</aside></div><footer class="folio"><span>Design system · v1.0 draft</span><b>06 / 17</b></footer></article><article id="numbers" class="page " aria-labelledby="heading-numbers"><div class="eyebrow">06 / BRAND & VOICE</div><h2 id="heading-numbers">Numbers & currency</h2><p class="lead">Format data ekonomi konsisten, jelas, dan tidak mengubah makna sumber.</p><div class="page-body"><table><thead><tr><th scope="col">Jenis</th><th scope="col">Contoh output</th><th scope="col">Aturan</th></tr></thead><tbody><tr><td>Desimal</td><td>5,02</td><td>Koma desimal</td></tr><tr><td>Ribuan</td><td>16.250</td><td>Titik ribuan</td></tr><tr><td>Persentase</td><td>5,02%</td><td>Tanpa spasi sebelum %</td></tr><tr><td>Rupiah</td><td>Rp16.250</td><td>Simbol tanpa spasi</td></tr><tr><td>USD</td><td>US$4,5 juta</td><td>Simbol mata uang jelas</td></tr><tr><td>Angka besar</td><td>Rp2,5 miliar</td><td>Juta, miliar, triliun</td></tr><tr><td>Perbandingan</td><td>5,02% (YoY)</td><td>Nyatakan periode pembanding</td></tr><tr><td>Suku bunga</td><td>25 bps</td><td>Bedakan bps dan poin persentase</td></tr><tr><td>Tanggal</td><td>29 Oktober 2026</td><td>Tanggal lengkap bila relevan</td></tr><tr><td>Waktu</td><td>01.00 WIB</td><td>Cantumkan zona waktu</td></tr></tbody></table><h3>Data integrity</h3><p>Pertahankan presisi sumber yang material; jangan membulatkan tanpa alasan. Bedakan actual, forecast, previous, dan probabilitas. Cantumkan periode serta sumber data; jangan mengarang angka.</p><aside class="note">Format di atas adalah usulan standar. Angka hanya ilustrasi, bukan data ekonomi yang telah diverifikasi.</aside></div><footer class="folio"><span>Design system · v1.0 draft</span><b>07 / 17</b></footer></article><article id="covers" class="page " aria-labelledby="heading-covers"><div class="eyebrow">07 / LAYOUT SYSTEM</div><h2 id="heading-covers">Cover library</h2><p class="lead">Empat kerangka cover awal dari halaman 2–5 pada pemeriksaan pertama.</p><div class="page-body"><div class="layouts four"><figure class="layout"><svg viewBox="0 0 1080 1350" role="img" aria-label="Skema Split Editorial"><rect width="1080" height="1350" fill="white"/><rect x="0" y="0" width="1080" height="132" fill="#fff"/><rect x="0" y="132" width="598" height="1088" fill="#085057"/><rect x="598" y="132" width="482" height="1088" fill="#d6dedf"/><g fill="none" stroke="#899e9f" stroke-width="8"><rect x="776.34" y="632.138" width="125.32000000000001" height="87.724" rx="8"/><path d="M776.34 707.33 l43.862 -43.862 l28.197000000000003 21.931 l25.064000000000004 -25.064000000000004 l28.197000000000003 46.995000000000005"/></g><rect x="0" y="1220" width="1080" height="130" fill="#FA5903"/></svg><figcaption><strong>Split Editorial</strong><small>Foto portrait, headline relatif panjang</small></figcaption></figure><figure class="layout"><svg viewBox="0 0 1080 1350" role="img" aria-label="Skema Framed Editorial"><rect width="1080" height="1350" fill="white"/><rect x="0" y="0" width="1080" height="132" fill="#fff"/><rect x="0" y="132" width="1080" height="1218" fill="#FA5903"/><rect x="80" y="825" width="920" height="379" fill="#085057"/><rect x="80" y="197" width="920" height="640" fill="#d6dedf"/><g fill="none" stroke="#899e9f" stroke-width="8"><rect x="456.8" y="458.76" width="166.4" height="116.47999999999999" rx="8"/><path d="M456.8 558.6 l58.239999999999995 -58.239999999999995 l37.440000000000005 29.119999999999997 l33.28 -33.28 l37.440000000000005 62.400000000000006"/></g></svg><figcaption><strong>Framed Editorial</strong><small>Foto landscape, berita umum</small></figcaption></figure><figure class="layout"><svg viewBox="0 0 1080 1350" role="img" aria-label="Skema Floating Panel"><rect width="1080" height="1350" fill="white"/><rect x="108" y="863" width="864" height="379" fill="#FA5903"/><rect x="108" y="760" width="231" height="103" fill="#085057"/></svg><figcaption><strong>Floating Panel</strong><small>Fotografi dominan</small></figcaption></figure><figure class="layout"><svg viewBox="0 0 1080 1350" role="img" aria-label="Skema Breaking News · awal"><rect width="1080" height="1350" fill="white"/><rect x="0" y="818" width="1080" height="532" fill="#085057"/><rect x="82" y="748" width="585" height="139" fill="#FA5903"/></svg><figcaption><strong>Breaking News · awal</strong><small>Kerangka breaking news awal</small></figcaption></figure></div><h3>Layout selection</h3><table><thead><tr><th scope="col">Layout</th><th scope="col">Kapan digunakan</th></tr></thead><tbody><tr><td>Split Editorial</td><td>Foto portrait, headline relatif panjang</td></tr><tr><td>Framed Editorial</td><td>Foto landscape, berita umum</td></tr><tr><td>Floating Panel</td><td>Fotografi dominan</td></tr><tr><td>Breaking News · awal</td><td>Kerangka breaking news awal</td></tr></tbody></table><aside class="note">Skema menggunakan koordinat area terlihat, dibulatkan. Empat page ID awal sudah tidak cocok dengan dokumen terbaru; jangan gunakan sebagai master aktif. Perlu memisahkan / memulihkan template permanen.</aside></div><footer class="folio"><span>Design system · v1.0 draft</span><b>08 / 17</b></footer></article><article id="carousel" class="page " aria-labelledby="heading-carousel"><div class="eyebrow">08 / LAYOUT SYSTEM</div><h2 id="heading-carousel">Carousel terbaru</h2><p class="lead">Lima halaman contoh aktual: The Fed, keputusan suku bunga, dan dampak potensial terhadap Gold.</p><div class="page-body"><div class="layouts five"><figure class="layout"><svg viewBox="0 0 1080 1350" role="img" aria-label="Skema Breaking News"><rect width="1080" height="1350" fill="white"/><rect x="0" y="866" width="1080" height="484" fill="#085057"/><rect x="0" y="-30" width="1080" height="896" fill="#d6dedf"/><g fill="none" stroke="#899e9f" stroke-width="8"><rect x="423.52" y="336.464" width="232.96" height="163.072" rx="8"/><path d="M423.52 476.24 l81.536 -81.536 l52.416000000000004 40.768 l46.592000000000006 -46.592000000000006 l52.416000000000004 87.36"/></g><rect x="82" y="798" width="585" height="97" fill="#FA5903"/><rect x="108" y="817.48" width="494.44" height="13.12" rx="4" fill="#fff"/><rect x="108" y="858.48" width="341.90" height="13.12" rx="4" fill="#fff"/><rect x="82" y="957.72" width="758.58" height="15.68" rx="4" fill="#fff"/><rect x="82" y="1006.72" width="758.58" height="15.68" rx="4" fill="#fff"/><rect x="82" y="1055.72" width="524.55" height="15.68" rx="4" fill="#fff"/><rect x="82" y="1120.88" width="624.16" height="14.72" rx="4" fill="#fff"/><rect x="82" y="1262.96" width="581.86" height="10.24" rx="4" fill="#fff"/></svg><figcaption><strong>Breaking News</strong><small>Peristiwa penting dan aktual</small></figcaption></figure><figure class="layout"><svg viewBox="0 0 1080 1350" role="img" aria-label="Skema Editorial Content"><rect width="1080" height="1350" fill="white"/><rect x="43" y="143" width="993" height="1099" fill="#fff" stroke="#dbe4e3" stroke-width="5"/><rect x="108" y="206.72" width="834.72" height="15.68" rx="4" fill="#FA5903"/><rect x="108" y="274.80" width="812.16" height="19.20" rx="4" fill="#465658"/><rect x="108" y="334.80" width="561.60" height="19.20" rx="4" fill="#465658"/><rect x="120" y="404" width="864" height="292" fill="#d6dedf"/><g fill="none" stroke="#899e9f" stroke-width="8"><rect x="514.04" y="523.428" width="75.92" height="53.144" rx="8"/><path d="M514.04 568.98 l26.572 -26.572 l17.082 13.286 l15.184000000000001 -15.184000000000001 l17.082 28.47"/></g><rect x="108" y="738.80" width="812.16" height="19.20" rx="4" fill="#465658"/><rect x="108" y="798.80" width="561.60" height="19.20" rx="4" fill="#465658"/><rect x="108" y="875" width="864" height="292" fill="#d6dedf"/><g fill="none" stroke="#899e9f" stroke-width="8"><rect x="502.04" y="994.428" width="75.92" height="53.144" rx="8"/><path d="M502.04 1039.98 l26.572 -26.572 l17.082 13.286 l15.184000000000001 -15.184000000000001 l17.082 28.47"/></g><rect x="43" y="43.24" width="109.04" height="18.56" rx="4" fill="#085057"/></svg><figcaption><strong>Editorial Content</strong><small>Konteks dan data pendukung</small></figcaption></figure><figure class="layout"><svg viewBox="0 0 1080 1350" role="img" aria-label="Skema Image Overlay"><rect width="1080" height="1350" fill="white"/><rect x="0" y="358" width="1080" height="1023" fill="#d6dedf"/><g fill="none" stroke="#899e9f" stroke-width="8"><rect x="407.01" y="776.407" width="265.98" height="186.186" rx="8"/><path d="M407.01 935.995 l93.093 -93.093 l59.84550000000001 46.5465 l53.196000000000005 -53.196000000000005 l59.84550000000001 99.7425"/></g><rect x="36" y="197" width="1010" height="296" fill="#fff" stroke="#dbe4e3" stroke-width="5"/><rect x="93" y="473" width="909" height="56" fill="#FA5903"/><rect x="62" y="248.26" width="907.10" height="14.02" rx="4" fill="#465658"/><rect x="62" y="292.06" width="907.10" height="14.02" rx="4" fill="#465658"/><rect x="62" y="335.86" width="907.10" height="14.02" rx="4" fill="#465658"/><rect x="62" y="379.66" width="907.10" height="14.02" rx="4" fill="#465658"/><rect x="62" y="423.46" width="627.25" height="14.02" rx="4" fill="#465658"/><rect x="116" y="493.80" width="812.16" height="11.20" rx="4" fill="#fff"/><rect x="43" y="43.24" width="109.04" height="18.56" rx="4" fill="#085057"/></svg><figcaption><strong>Image Overlay</strong><small>Market driver dan visual dominan</small></figcaption></figure><figure class="layout"><svg viewBox="0 0 1080 1350" role="img" aria-label="Skema Scenario Comparison"><rect width="1080" height="1350" fill="white"/><rect x="43" y="143" width="993" height="1099" fill="#fff" stroke="#dbe4e3" stroke-width="5"/><rect x="92" y="195" width="462" height="464" fill="#d6dedf"/><g fill="none" stroke="#899e9f" stroke-width="8"><rect x="262.94" y="384.95799999999997" width="120.12" height="84.084" rx="8"/><path d="M262.94 457.03 l42.042 -42.042 l27.027 21.021 l24.024 -24.024 l27.027 45.045"/></g><rect x="92" y="722" width="462" height="464" fill="#d6dedf"/><g fill="none" stroke="#899e9f" stroke-width="8"><rect x="262.94" y="911.958" width="120.12" height="84.084" rx="8"/><path d="M262.94 984.03 l42.042 -42.042 l27.027 21.021 l24.024 -24.024 l27.027 45.045"/></g><rect x="576" y="222.42" width="405.14" height="16.48" rx="4" fill="#465658"/><rect x="576" y="273.92" width="405.14" height="16.48" rx="4" fill="#465658"/><rect x="576" y="325.42" width="405.14" height="16.48" rx="4" fill="#465658"/><rect x="576" y="376.92" width="405.14" height="16.48" rx="4" fill="#465658"/><rect x="576" y="428.42" width="405.14" height="16.48" rx="4" fill="#465658"/><rect x="576" y="479.92" width="280.15" height="16.48" rx="4" fill="#465658"/><rect x="576" y="736.16" width="405.14" height="16.18" rx="4" fill="#465658"/><rect x="576" y="786.73" width="405.14" height="16.18" rx="4" fill="#465658"/><rect x="576" y="837.30" width="405.14" height="16.18" rx="4" fill="#465658"/><rect x="576" y="887.87" width="405.14" height="16.18" rx="4" fill="#465658"/><rect x="576" y="938.45" width="405.14" height="16.18" rx="4" fill="#465658"/><rect x="576" y="989.02" width="405.14" height="16.18" rx="4" fill="#465658"/><rect x="576" y="1039.59" width="280.15" height="16.18" rx="4" fill="#465658"/><rect x="576" y="542" width="290" height="6" fill="#085057"/><rect x="576" y="1101" width="290" height="6" fill="#085057"/><rect x="43" y="43.24" width="109.04" height="18.56" rx="4" fill="#085057"/></svg><figcaption><strong>Scenario Comparison</strong><small>Dua skenario pasar</small></figcaption></figure><figure class="layout"><svg viewBox="0 0 1080 1350" role="img" aria-label="Skema Closing Warning"><rect width="1080" height="1350" fill="white"/><rect x="-11" y="0" width="1102" height="1008" fill="#d6dedf"/><g fill="none" stroke="#899e9f" stroke-width="8"><rect x="408.96000000000004" y="412.272" width="262.08" height="183.456" rx="8"/><path d="M408.96000000000004 569.52 l91.728 -91.728 l58.967999999999996 45.864 l52.416 -52.416 l58.967999999999996 98.28"/></g><rect x="39" y="789" width="1010" height="453" fill="#fff" stroke="#dbe4e3" stroke-width="5"/><rect x="92" y="1191" width="909" height="102" fill="#FA5903"/><rect x="25" y="828.57" width="968.20" height="13.23" rx="4" fill="#FA5903"/><rect x="25" y="869.91" width="968.20" height="13.23" rx="4" fill="#FA5903"/><rect x="25" y="911.24" width="669.50" height="13.23" rx="4" fill="#FA5903"/><rect x="61" y="957" width="965" height="2" fill="#085057"/><rect x="61" y="993.18" width="907.10" height="13.92" rx="4" fill="#465658"/><rect x="61" y="1036.68" width="907.10" height="13.92" rx="4" fill="#465658"/><rect x="61" y="1080.18" width="907.10" height="13.92" rx="4" fill="#465658"/><rect x="61" y="1123.68" width="627.25" height="13.92" rx="4" fill="#465658"/><rect x="43" y="43.24" width="109.04" height="18.56" rx="4" fill="#085057"/></svg><figcaption><strong>Closing Warning</strong><small>Takeaway atau peringatan risiko</small></figcaption></figure></div><h3>Fungsi setiap halaman</h3><table><thead><tr><th scope="col">Slide</th><th scope="col">Layout</th><th scope="col">Peran narasi</th></tr></thead><tbody><tr><td>1</td><td>Breaking News</td><td>Hook</td></tr><tr><td>2</td><td>Editorial Content</td><td>Context</td></tr><tr><td>3</td><td>Image Overlay</td><td>Market driver</td></tr><tr><td>4</td><td>Scenario Comparison</td><td>Scenarios</td></tr><tr><td>5</td><td>Closing Warning</td><td>Action & takeaway</td></tr></tbody></table><aside class="note">Diagram merupakan rekonstruksi skematis, bukan screenshot. Foto, dekorasi, dan teks disederhanakan. Sebagian frame foto masih kosong dan logo berupa teks placeholder.</aside></div><footer class="folio"><span>Design system · v1.0 draft</span><b>09 / 17</b></footer></article><article id="layout-spec" class="page " aria-labelledby="heading-layout-spec"><div class="eyebrow">09 / LAYOUT SYSTEM</div><h2 id="heading-layout-spec">Layout anatomy</h2><p class="lead">Contoh cara membaca sebuah layout melalui region, ukuran, dan slot yang dapat diisi.</p><div class="page-body"><div class="anatomy"><figure><svg viewBox="0 0 1080 1350" role="img" aria-label="Skema Scenario Comparison"><rect width="1080" height="1350" fill="white"/><rect x="43" y="143" width="993" height="1099" fill="#fff" stroke="#dbe4e3" stroke-width="5"/><rect x="92" y="195" width="462" height="464" fill="#d6dedf"/><g fill="none" stroke="#899e9f" stroke-width="8"><rect x="262.94" y="384.95799999999997" width="120.12" height="84.084" rx="8"/><path d="M262.94 457.03 l42.042 -42.042 l27.027 21.021 l24.024 -24.024 l27.027 45.045"/></g><rect x="92" y="722" width="462" height="464" fill="#d6dedf"/><g fill="none" stroke="#899e9f" stroke-width="8"><rect x="262.94" y="911.958" width="120.12" height="84.084" rx="8"/><path d="M262.94 984.03 l42.042 -42.042 l27.027 21.021 l24.024 -24.024 l27.027 45.045"/></g><rect x="576" y="222.42" width="405.14" height="16.48" rx="4" fill="#465658"/><rect x="576" y="273.92" width="405.14" height="16.48" rx="4" fill="#465658"/><rect x="576" y="325.42" width="405.14" height="16.48" rx="4" fill="#465658"/><rect x="576" y="376.92" width="405.14" height="16.48" rx="4" fill="#465658"/><rect x="576" y="428.42" width="405.14" height="16.48" rx="4" fill="#465658"/><rect x="576" y="479.92" width="280.15" height="16.48" rx="4" fill="#465658"/><rect x="576" y="736.16" width="405.14" height="16.18" rx="4" fill="#465658"/><rect x="576" y="786.73" width="405.14" height="16.18" rx="4" fill="#465658"/><rect x="576" y="837.30" width="405.14" height="16.18" rx="4" fill="#465658"/><rect x="576" y="887.87" width="405.14" height="16.18" rx="4" fill="#465658"/><rect x="576" y="938.45" width="405.14" height="16.18" rx="4" fill="#465658"/><rect x="576" y="989.02" width="405.14" height="16.18" rx="4" fill="#465658"/><rect x="576" y="1039.59" width="280.15" height="16.18" rx="4" fill="#465658"/><rect x="576" y="542" width="290" height="6" fill="#085057"/><rect x="576" y="1101" width="290" height="6" fill="#085057"/><rect x="43" y="43.24" width="109.04" height="18.56" rx="4" fill="#085057"/></svg><figcaption>Scenario Comparison · slide 4</figcaption></figure><div><h3>Region geometry</h3><table><thead><tr><th scope="col">Slot / region</th><th scope="col">X, Y</th><th scope="col">W × H</th></tr></thead><tbody><tr><td>image_1</td><td>92, 195</td><td>462 × 464</td></tr><tr><td>image_2</td><td>92, 722</td><td>462 × 464</td></tr><tr><td>body_1</td><td>576, 208</td><td>431 × 309</td></tr><tr><td>body_2</td><td>576, 722</td><td>431 × 354</td></tr><tr><td>divider_1</td><td>576, 542</td><td>290 × 6</td></tr><tr><td>divider_2</td><td>576, 1101</td><td>290 × 6</td></tr><tr><td>logo</td><td>43, 27</td><td>116 × 58</td></tr></tbody></table><p class="muted">Unit koordinat: px, titik asal kiri atas. Nilai dibulatkan dari Canva.</p></div></div><h3>Prinsip komposisi</h3><p>Layout menentukan posisi dan ukuran; component menentukan gaya; slot menentukan isi. Pertahankan rasio foto, hindari overflow, dan ringkas teks sebelum mengubah layout atau ukuran font.</p><aside class="note">Posisi aktual setiap region utama dari sembilan skema disertakan dalam JSON machine-readable. Slot semantik merupakan pemetaan usulan, bukan autofill yang sudah dikonfigurasi.</aside></div><footer class="folio"><span>Design system · v1.0 draft</span><b>10 / 17</b></footer></article><article id="components" class="page " aria-labelledby="heading-components"><div class="eyebrow">10 / COMPONENTS & ASSETS</div><h2 id="heading-components">Reusable components</h2><p class="lead">Elemen berulang menggunakan token yang sama agar perubahan standar tidak tersebar.</p><div class="page-body"><table><thead><tr><th scope="col">Component</th><th scope="col">Peran / implementasi</th></tr></thead><tbody><tr><td>Logo</td><td>Aset resmi; saat ini masih teks Logo</td></tr><tr><td>Headline / subheadline</td><td>Native editable text, hierarchy sesuai layout</td></tr><tr><td>Body text</td><td>Teks regular, line height 1,4</td></tr><tr><td>Category</td><td>Shape berwarna + text label</td></tr><tr><td>Text highlight</td><td>Rich text: bold dan/atau accent</td></tr><tr><td>Image frame</td><td>Media replaceable; crop, jangan distorsi</td></tr><tr><td>Chart</td><td>Grafik berbasis data; editable jika didukung</td></tr><tr><td>Callout / divider</td><td>Panel penekanan / garis pembatas</td></tr><tr><td>Source</td><td>Teks referensi yang dapat diedit</td></tr></tbody></table><h3>Asset policy</h3><p>Logo dan dekorasi permanen berasal dari aset brand atau master Canva. Foto berita dari sumber yang relevan dan berlisensi; simpan atribusi. Grafik dibuat dari data terverifikasi. Jangan mengambil atau mengganti aset brand secara sembarangan.</p><aside class="note">Logo resmi, ikon, dan manifest aset belum lengkap. Chart adalah komponen usulan, belum ditemukan pada contoh lima slide.</aside></div><footer class="folio"><span>Design system · v1.0 draft</span><b>11 / 17</b></footer></article><article id="patterns" class="page " aria-labelledby="heading-patterns"><div class="eyebrow">11 / STORYTELLING</div><h2 id="heading-patterns">Narrative patterns</h2><p class="lead">Pola narasi menentukan urutan informasi, bukan posisi visual.</p><div class="page-body"><div class="story"><div><b>01</b><section><h3>Hook</h3><p>Peristiwa apa yang terjadi dan mengapa penting?</p></section></div><div><b>02</b><section><h3>Context</h3><p>Jadwal rilis, data sebelumnya, dan ekspektasi pasar.</p></section></div><div><b>03</b><section><h3>Market driver</h3><p>Faktor yang dapat memengaruhi arah pasar.</p></section></div><div><b>04</b><section><h3>Scenarios</h3><p>Kemungkinan A dan B, beserta implikasi bersyarat.</p></section></div><div><b>05</b><section><h3>Action & takeaway</h3><p>Poin yang perlu dipantau; hindari klaim pasti.</p></section></div></div><h3>Variasi konten</h3><div class="grid"><div class="tile"><h3>Economic news</h3><p>Event → Key data → Context → Implications → Conclusion</p></div><div class="tile"><h3>Market analysis</h3><p>Event → Expectations → Drivers → Bullish / bearish → Points to monitor</p></div></div><aside class="note">Lima tahap berasal dari contoh carousel. Jumlah slide fleksibel mengikuti kebutuhan narasi, tidak harus lima.</aside></div><footer class="folio"><span>Design system · v1.0 draft</span><b>12 / 17</b></footer></article><article id="rules" class="page " aria-labelledby="heading-rules"><div class="eyebrow">12 / RULES</div><h2 id="heading-rules">Decision & validation</h2><p class="lead">Rules mengarahkan keputusan AI. Konfigurasi ini adalah usulan kebijakan, bukan rule engine yang sudah berjalan.</p><div class="page-body"><div class="grid"><div class="tile"><h3>Layout selection</h3><p>Pilih layout terdaftar sesuai peran slide, orientasi foto, dan panjang konten. Prioritaskan breaking news hanya bila benar-benar aktual.</p></div><div class="tile"><h3>Content rules</h3><p>Sumber jelas, periode data, satu ide utama per slide, pisahkan fakta dan prediksi. Jangan menjanjikan hasil trading.</p></div><div class="tile"><h3>Visual validation</h3><p>Periksa kanvas, warna, font, alignment, spacing, kontras, overflow, dan distorsi foto.</p></div><div class="tile"><h3>Canva validation</h3><p>Salin master, pastikan teks dan layer terpisah, frame dapat diganti, tautan edit tersedia. Jangan flatten slide.</p></div></div><h3>Jika pemeriksaan gagal</h3><div class="flow"><span>Deteksi</span><b>→</b><span>Perbaiki</span><b>→</b><span>Validasi ulang</span></div><p>Usulan: maksimal dua percobaan koreksi; laporkan masalah yang belum terselesaikan. Jangan menyatakan validasi berhasil apabila inspeksi tidak tersedia. Jangan serahkan sebagai final tanpa penjelasan status.</p><aside class="note">JSON tidak otomatis memeriksa ejaan, fakta, overflow, atau Canva. Agent atau validator harus menjalankan pemeriksaan tersebut.</aside></div><footer class="folio"><span>Design system · v1.0 draft</span><b>13 / 17</b></footer></article><article id="schemas" class="page " aria-labelledby="heading-schemas"><div class="eyebrow">13 / SCHEMAS</div><h2 id="heading-schemas">Content & design contracts</h2><p class="lead">Schemas menentukan bentuk data yang dihasilkan AI, bukan keputusan editorial atau properti visual.</p><div class="page-body"><h3>Content schema</h3><p>Wajib: topic, category, contentType, headline, sections, sources, language. Opsional: subheadline, keyData. Data angka berisi metric, value, unit, period, sourceId; status actual / forecast / previous.</p><h3>Design schema</h3><p>Wajib: platform, canvas, designSystemVersion, slides. Setiap slide: id, role, layout, slots. Tipe slot: text, rich-text, image, chart. Referensi asset opsional.</p><div class="codegrid"><div><h3>Contoh content payload</h3><pre><code>{
+  &quot;topic&quot;: &quot;Federal Reserve Interest Rate&quot;,
+  &quot;category&quot;: &quot;BREAKING NEWS&quot;,
+  &quot;contentType&quot;: &quot;market_analysis&quot;,
+  &quot;language&quot;: &quot;id-ID&quot;,
+  &quot;headline&quot;: &quot;The Fed Umumkan Suku Bunga&quot;,
+  &quot;sections&quot;: [
+    {
+      &quot;role&quot;: &quot;market_driver&quot;,
+      &quot;body&quot;: &quot;Pernyataan The Fed dapat memengaruhi arah USD dan Gold.&quot;
+    }
+  ],
+  &quot;sources&quot;: [
+    {
+      &quot;id&quot;: &quot;source-01&quot;,
+      &quot;publisher&quot;: &quot;Detik.com&quot;
+    }
+  ]
+}</code></pre></div><div><h3>Contoh design payload</h3><pre><code>{
+  &quot;platform&quot;: &quot;instagram&quot;,
+  &quot;canvas&quot;: &quot;instagram.portrait&quot;,
+  &quot;designSystemVersion&quot;: &quot;1.0.0&quot;,
+  &quot;slides&quot;: [
+    {
+      &quot;id&quot;: &quot;slide-01&quot;,
+      &quot;role&quot;: &quot;cover&quot;,
+      &quot;layout&quot;: &quot;breaking-news&quot;,
+      &quot;slots&quot;: {
+        &quot;headline&quot;: {
+          &quot;type&quot;: &quot;text&quot;,
+          &quot;value&quot;: &quot;The Fed Umumkan Suku Bunga&quot;
+        },
+        &quot;hero_image&quot;: {
+          &quot;type&quot;: &quot;image&quot;,
+          &quot;value&quot;: &quot;asset-001&quot;
+        }
+      }
+    }
+  ]
+}</code></pre></div></div><aside class="note">Payload disederhanakan untuk menjelaskan konsep; bukan desain siap produksi. JSON Schema penuh direncanakan pada repository. Validasi registrasi layout, slot wajib, sumber, dan kecocokan visual memerlukan aturan tambahan.</aside></div><footer class="folio"><span>Design system · v1.0 draft</span><b>14 / 17</b></footer></article><article id="canva" class="page " aria-labelledby="heading-canva"><div class="eyebrow">14 / INTEGRATION</div><h2 id="heading-canva">Canva implementation</h2><p class="lead">Gunakan master Canva sebagai implementasi visual. Source code mengarahkan AI, Canva tetap menjadi editor akhir.</p><div class="page-body"><div class="flow"><span>Plan</span><b>→</b><span>Copy</span><b>→</b><span>Populate</span><b>→</b><span>Inspect</span></div><h3>Registry · contoh carousel terbaru</h3><p><code>designId: DAHcB7uLF8Y</code> · <a href="https://www.canva.com/design/DAHcB7uLF8Y/bCa51JsNkP64Lg9WGxtiCQ/edit">Buka Canva</a></p><table><thead><tr><th scope="col">Layout ID</th><th scope="col">Page</th><th scope="col">Page ID</th></tr></thead><tbody><tr><td>breaking-news</td><td>1</td><td><code>PBst5XxHb568nGK3</code></td></tr><tr><td>editorial-content</td><td>2</td><td><code>PBDlgSQkGScPH5jl</code></td></tr><tr><td>image-overlay</td><td>3</td><td><code>PBCh0Yvjmr11PMnC</code></td></tr><tr><td>scenario-comparison</td><td>4</td><td><code>PBDMz1z7CzB004c2</code></td></tr><tr><td>closing-warning</td><td>5</td><td><code>PBTS9lwv0Z9ZjmGK</code></td></tr></tbody></table><h3>Implementasi slot</h3><p>Headline → native text; category → shape + text; image → replaceable media; logo → aset brand. Baca ulang ID elemen pada salinan sebelum mengisi. Autofill hanya jika field tersedia; jika tidak, gunakan pengeditan elemen yang didukung.</p><aside class="note">Registry ini adalah snapshot contoh, bukan master permanen. Uji copy, pemetaan slot, penggantian foto, rich text, dan validasi final masih diperlukan.</aside></div><footer class="folio"><span>Design system · v1.0 draft</span><b>15 / 17</b></footer></article><article id="repository" class="page " aria-labelledby="heading-repository"><div class="eyebrow">15 / REPOSITORY</div><h2 id="heading-repository">Source structure</h2><p class="lead">Ringkasan repository modular berbasis JSON dan Markdown, tanpa framework desain tambahan.</p><div class="page-body"><pre><code>design-system/
+├── tokens/
+│   ├── visual/       colors, typography, spacing, opacity, canvas
+│   └── brand-voice/  tone, voice-patterns, language-rules, numbers-currency
+├── layouts/
+│   ├── instagram/cover/      4 cover layouts
+│   ├── instagram/content/    4 content layouts
+│   └── powerpoint/           pending
+├── components/       logo, headline, body-text, image-frame, etc.
+├── patterns/         storytelling, economic-news, market-analysis
+├── assets/           logos, icons, decorations, manifest, image-rules
+├── integrations/     canva.json, asset-mapping.json
+├── schemas/          content.schema.json, design.schema.json
+├── rules/            layout-selection, content-rules, validation
+├── AGENTS.md
+├── DESIGN_SYSTEM.md
+├── README.md
+└── design-system.html</code></pre><table><thead><tr><th scope="col">File</th><th scope="col">Fungsi</th></tr></thead><tbody><tr><td>AGENTS.md</td><td>Instruksi utama agent dan prioritas aturan</td></tr><tr><td>DESIGN_SYSTEM.md</td><td>Dokumentasi teknis standar</td></tr><tr><td>README.md</td><td>Panduan penggunaan</td></tr><tr><td>design-system.html</td><td>Buku panduan manusia + ringkasan data AI</td></tr></tbody></table><aside class="note">Struktur merupakan rancangan repository, belum seluruh file fisik dibuat. HTML ini adalah ringkasan, bukan pengganti semua file konfigurasi.</aside></div><footer class="folio"><span>Design system · v1.0 draft</span><b>16 / 17</b></footer></article><article id="ai-reference" class="page " aria-labelledby="heading-ai-reference"><div class="eyebrow">16 / HANDOFF</div><h2 id="heading-ai-reference">AI reading guide</h2><p class="lead">Seluruh bab tersedia sebagai HTML semantik. Ringkasan JSON tertanam agar bisa diekstrak tanpa rendering.</p><div class="page-body"><h3>Workflow agent</h3><div class="flow"><span>Input</span><b>→</b><span>Content</span><b>→</b><span>Design plan</span><b>→</b><span>Canva</span></div><p>1. Baca tokens, voice, patterns, dan rules. 2. Verifikasi sumber dan bentuk content payload. 3. Pilih layout dan susun design payload. 4. Salin template Canva dan isi slot. 5. Periksa hasil dan berikan tautan edit.</p><h3>Machine-readable summary</h3><p>Ambil JSON dari elemen <code>script#design-system-data</code> (type application/json). Data memuat status spesifikasi, typography, warna, region, registry, rules, serta contoh payload.</p><div class="actions"><button id="copy-json" type="button">Salin JSON</button><button id="download-json" type="button">Unduh JSON</button><span id="copy-status" role="status"></span></div><details><summary>Lihat ringkasan JSON</summary><pre id="json-preview" class="json-preview"></pre></details><h3>Outstanding decisions</h3><p>Konfirmasi warna fungsional dan typography; siapkan master Canva permanen serta logo; lengkapi slot dan uji integrasi; finalisasi aturan editorial, schemas, dan layout PowerPoint.</p><aside class="note">AI harus membedakan confirmed, observed, historical, proposed, dan pending. Jangan menganggap data contoh sebagai fakta pasar terbaru. HTML ini tidak memanggil Canva atau melakukan rendering desain otomatis.</aside></div><footer class="folio"><span>Design system · v1.0 draft</span><b>17 / 17</b></footer></article><section class="page" id="revision-11"><p class="eyebrow">Revision 1.1 / current reference</p><h2>Referensi Canva terbaru</h2><p class="lead">Lima slide aktual sudah dipetakan hingga tingkat elemen. Bagian ini menggantikan catatan status mapping pada halaman sebelumnya.</p><table><thead><tr><th>Layout</th><th>Native layers</th><th>Content slots</th></tr></thead><tbody><tr><td>breaking-news</td><td>7</td><td>hero_image, category, headline, source, subheadline</td></tr><tr><td>editorial-content</td><td>9</td><td>image_1, section_headline, body_1, body_2, image_2, logo</td></tr><tr><td>image-overlay</td><td>8</td><td>image, body, callout, logo</td></tr><tr><td>scenario-comparison</td><td>10</td><td>image_1, image_2, body_1, body_2, logo</td></tr><tr><td>closing-warning</td><td>9</td><td>image, body, headline, logo, callout</td></tr></tbody></table><h3>Closing warning — tambahan aktual</h3><p>Jangan langsung mengejar candle pertama. Tunggu arah harga lebih jelas dan tetap gunakan stoploss sesuai trading plan.</p><h3>Standar implementasi</h3><p>Master referensi sudah dapat digunakan sebagai sumber. Salin terlebih dahulu, baca ulang locator pada salinan, isi elemen native dan inspeksi visual. ID historis bukan target aktif. Contoh JSON berisi lima slide, termasuk frame kosong yang ditandai draft.</p><h3>Masih perlu diuji atau dilengkapi</h3><ul><li>official logo and approved asset files</li><li>verify Canva font name references</li><li>copy/rebind/populate and visual QA end-to-end</li><li>media licenses and filled frames</li><li>PowerPoint layouts</li><li>editorial policy approval</li></ul><p class="note">Snapshot terbaru berasal dari struktur Canva, bukan hasil uji pembuatan carousel. Berita contoh tidak diverifikasi.</p><footer class="folio"><b>DESIGN SYSTEM / REVISION 1.1</b><span>18</span></footer></section></main></div><script type="application/json" id="design-system-data">{
+  "title": "Design System",
+  "version": "1.1-draft",
+  "language": "id-ID",
+  "scope": [
+    "instagram",
+    "powerpoint (pending)"
+  ],
+  "statusDefinitions": {
+    "confirmed": "ditentukan pengguna atau dimensi terkonfirmasi",
+    "observed": "terbaca dari Canva",
+    "historical": "snapshot lama, ID tidak aktif",
+    "proposed": "usulan belum disetujui",
+    "pending": "belum tersedia/diuji"
+  },
+  "sources": {
+    "canvaDesignId": "DAHcB7uLF8Y",
+    "canvaEditUrl": "https://www.canva.com/design/DAHcB7uLF8Y/bCa51JsNkP64Lg9WGxtiCQ/edit",
+    "basis": "Live Canva structured element read; historical cover geometry retained from earlier snapshots.",
+    "updatedAt": 1795974767
+  },
+  "tokens": {
+    "visual": {
+      "colors": {
+        "brand": {
+          "primary": "#085057",
+          "accent": "#FA5903",
+          "neutral": "#FFFFFF"
+        },
+        "functional": {
+          "bodyText": {
+            "value": "#000000",
+            "status": "observed",
+            "note": "Warna yang benar-benar terlihat di Canva, bukan warna brand utama; jangan diganti tanpa persetujuan."
+          }
+        },
+        "semantic": {
+          "headlineOnTeal": "brand.neutral",
+          "bodyOnWhite": "functional.bodyText",
+          "emphasis": "brand.accent"
+        }
+      },
+      "typography": {
+        "fontFamily": "Trebuchet MS",
+        "fontFamilyStatus": "confirmed",
+        "canvaFontRefs": [
+          "YAFcfrglpVA,0",
+          "YAFdJt8dAY0,0",
+          "YACgEcnJpjs,0"
+        ],
+        "canvaFontNameVerified": false,
+        "styles": {
+          "breakingNews": {
+            "size": 68.61,
+            "weight": "bold",
+            "style": "italic",
+            "lineHeight": 1.4,
+            "color": "#FFFFFF",
+            "status": "observed"
+          },
+          "coverHeadline": {
+            "size": 66.67,
+            "weight": "bold",
+            "style": "normal",
+            "lineHeight": 1.01,
+            "color": "#FFFFFF",
+            "status": "observed"
+          },
+          "coverSubheadline": {
+            "size": 38.15,
+            "weight": "bold",
+            "style": "normal",
+            "lineHeight": 1.01,
+            "color": "#FFFFFF",
+            "status": "observed"
+          },
+          "sectionHeadline": {
+            "size": 41.33,
+            "weight": "bold",
+            "style": "normal",
+            "lineHeight": 1.01,
+            "color": "#FA5903",
+            "status": "observed"
+          },
+          "bodyText": {
+            "size": 30.64,
+            "weight": "regular",
+            "style": "normal",
+            "lineHeight": 1.4,
+            "color": "#000000",
+            "status": "observed"
+          },
+          "bodyTextAlt": {
+            "size": 32.23,
+            "weight": "regular",
+            "style": "normal",
+            "lineHeight": 1.4,
+            "color": "#000000",
+            "status": "observed"
+          },
+          "textHighlight": {
+            "size": 32.23,
+            "weight": "bold",
+            "style": "normal",
+            "lineHeight": 1.4,
+            "color": "#FA5903",
+            "status": "observed"
+          },
+          "callout": {
+            "size": 29.31,
+            "weight": "regular",
+            "style": "normal",
+            "lineHeight": 1.4,
+            "color": "#FFFFFF",
+            "status": "observed"
+          },
+          "closingHeadline": {
+            "size": 56.96,
+            "weight": "regular",
+            "style": "normal",
+            "lineHeight": 1.01,
+            "color": "#FA5903",
+            "status": "observed"
+          },
+          "source": {
+            "size": 26.67,
+            "weight": "regular",
+            "style": "normal",
+            "lineHeight": 1.4,
+            "color": "#FFFFFF",
+            "status": "observed"
+          },
+          "logoPlaceholder": {
+            "size": 48.81,
+            "weight": "bold",
+            "style": "normal",
+            "lineHeight": 1.4,
+            "color": "#085057",
+            "status": "observed"
+          },
+          "closingCallout": {
+            "fontSize": 27.9364,
+            "fontWeight": "bold",
+            "fontStyle": "normal",
+            "color": "#ffffff",
+            "textAlign": "center",
+            "decoration": "none",
+            "strikethrough": "none",
+            "link": "",
+            "listMarker": "none",
+            "listLevel": 0,
+            "lineHeight": 1.4,
+            "letterSpacing": 0,
+            "fontRef": "YAFcfrglpVA,0",
+            "status": "observed"
+          }
+        },
+        "note": "Trebuchet MS adalah ketentuan pengguna. Pertahankan referensi font elemen saat menyalin; nama font Canva belum terverifikasi."
+      },
+      "spacing": {
+        "values": [
+          8,
+          16,
+          24,
+          32,
+          48,
+          64,
+          80,
+          108
+        ],
+        "unit": "px",
+        "status": "proposed",
+        "observed": {
+          "logoLeft": 43.385,
+          "logoTop": 26.546,
+          "bodyLeft": 108,
+          "comparisonImageLeft": 91.77,
+          "comparisonTextLeft": 576.265,
+          "comparisonColumnGap": 22.037
+        },
+        "note": "Jarak layout aktual lebih diutamakan daripada spacing scale usulan."
+      },
+      "opacity": {
+        "observed": [
+          1,
+          0.37
+        ],
+        "proposed": [
+          0.75,
+          0.5
+        ],
+        "rule": "Pertahankan opacity elemen asli (termasuk dekorasi 0,37). Nilai usulan bukan kewajiban."
+      },
+      "canvas": {
+        "instagram.portrait": {
+          "width": 1080,
+          "height": 1350,
+          "ratio": "4:5",
+          "status": "confirmed"
+        },
+        "powerpoint.landscape": {
+          "width": 1920,
+          "height": 1080,
+          "ratio": "16:9",
+          "status": "proposed"
+        }
+      }
+    },
+    "brandVoice": {
+      "tone": {
+        "status": "observed_style_proposed_policy",
+        "tone": [
+          "informative",
+          "conversational",
+          "analytical",
+          "educational",
+          "direct"
+        ],
+        "audience": [
+          "traders",
+          "investors",
+          "market participants"
+        ],
+        "principles": [
+          "Bicarakan konteks pasar dengan bahasa langsung dan mudah dimengerti.",
+          "Gunakan pertanyaan retoris dan tanda seru secara terbatas.",
+          "Pisahkan fakta, ekspektasi, dan kemungkinan; jangan menjamin arah pasar."
+        ],
+        "examples": [
+          "Sinyal Hijau atau Merah untuk Gold?",
+          "Gold berpotensi tertekan atau melanjutkan koreksi!"
+        ]
+      },
+      "voice-patterns": {
+        "status": "observed_style_proposed_policy",
+        "patterns": [
+          {
+            "role": "hook",
+            "structure": "event + relevant timing + reader question",
+            "example": "Sinyal Hijau atau Merah untuk Gold?"
+          },
+          {
+            "role": "context",
+            "structure": "waktu + keputusan sebelumnya + ekspektasi"
+          },
+          {
+            "role": "transition",
+            "structure": "Nah, dari sinilah + implikasi",
+            "example": "Nah, dari sinilah arah USD dan Gold bisa mulai berubah"
+          },
+          {
+            "role": "conditional",
+            "structure": "Kalau [kondisi], [dampak awal]. Efeknya, [implikasi bersyarat]."
+          },
+          {
+            "role": "contrast",
+            "structure": "Sebaliknya, kalau [kondisi alternatif], [dampak]."
+          },
+          {
+            "role": "takeaway",
+            "structure": "peringatan singkat + hal yang perlu diamati + pengelolaan risiko"
+          }
+        ],
+        "avoid": [
+          "clickbait menyesatkan",
+          "prediksi pasti",
+          "CTA menjanjikan profit"
+        ]
+      },
+      "language-rules": {
+        "status": "observed_style_proposed_policy",
+        "default": "id-ID",
+        "allowEnglishTradingTerms": true,
+        "terms": [
+          "Gold",
+          "market",
+          "DXY",
+          "yield",
+          "entry",
+          "rebound",
+          "price action"
+        ],
+        "checkSpelling": true,
+        "avoidExcessiveClickbait": true,
+        "register": "Indonesia conversational professional",
+        "capitalization": {
+          "headline": "title case Indonesia atau sentence case sesuai master",
+          "body": "sentence case",
+          "category": "uppercase",
+          "closingWarning": "uppercase allowed"
+        },
+        "termConsistency": {
+          "Gold": "Gold",
+          "market": "market",
+          "DXY": "DXY",
+          "yield": "yield",
+          "entry": "entry",
+          "rebound": "rebound",
+          "price action": "price action",
+          "stoploss": "stop loss"
+        },
+        "editing": [
+          "Perbaiki typo tanpa mengubah makna.",
+          "Gunakan huruf kapital untuk nama bulan.",
+          "Gunakan 'Sumber:' tanpa spasi sebelum titik dua.",
+          "Jangan paksa terjemahan istilah trading yang lazim."
+        ],
+        "observedTypos": [
+          "mengunmumkan",
+          "menaikan",
+          "kenaikkan",
+          "memantu"
+        ]
+      },
+      "numbers-currency": {
+        "status": "proposed_based_on_example",
+        "locale": "id-ID",
+        "decimalSeparator": ",",
+        "thousandsSeparator": ".",
+        "percentage": "{value}%",
+        "IDR": "Rp{value}",
+        "USD": "US${value}",
+        "largeNumbers": [
+          "juta",
+          "miliar",
+          "triliun"
+        ],
+        "comparison": [
+          "YoY",
+          "MoM",
+          "QoQ",
+          "YTD"
+        ],
+        "basisPoints": "bps",
+        "percentagePoints": "poin persentase",
+        "requirePeriodAndSource": true,
+        "preserveMaterialPrecision": true,
+        "examples": {
+          "percentage": "92,8%",
+          "rateRange": "3,75–4,00%",
+          "time": "01.30 WIB",
+          "currency": "Rp16.250",
+          "largeValue": "US$4,5 juta",
+          "basisPoints": "25 bps",
+          "percentagePoint": "0,25 poin persentase"
+        },
+        "rules": [
+          "Jangan membulatkan hingga makna berubah.",
+          "Cantumkan periode, satuan, sumber dan status actual/forecast.",
+          "Bedakan perubahan persen, poin persentase, dan bps.",
+          "Gunakan tanggal absolut untuk berita yang akan dipublikasikan; konfirmasi zona waktu."
+        ]
+      }
+    }
+  },
+  "layouts": [
+    {
+      "id": "split-editorial",
+      "type": "cover",
+      "name": "Split Editorial",
+      "status": "historical",
+      "page": 2,
+      "pageId": "PBZly51rNgw6vgNt",
+      "use": "Foto portrait, headline relatif panjang",
+      "regions": [
+        {
+          "id": "header",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 132,
+          "visual": "white"
+        },
+        {
+          "id": "content",
+          "x": 0,
+          "y": 132,
+          "width": 598,
+          "height": 1088,
+          "visual": "teal"
+        },
+        {
+          "id": "image",
+          "x": 598,
+          "y": 132,
+          "width": 482,
+          "height": 1088,
+          "visual": "photo"
+        },
+        {
+          "id": "footer",
+          "x": 0,
+          "y": 1220,
+          "width": 1080,
+          "height": 130,
+          "visual": "orange"
+        }
+      ],
+      "implementationStatus": "reference_only_not_live",
+      "platform": "instagram",
+      "canvas": "instagram.portrait"
+    },
+    {
+      "id": "framed-editorial",
+      "type": "cover",
+      "name": "Framed Editorial",
+      "status": "historical",
+      "page": 3,
+      "pageId": "PBn95Mm0vXBPm38F",
+      "use": "Foto landscape, berita umum",
+      "regions": [
+        {
+          "id": "header",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 132,
+          "visual": "white"
+        },
+        {
+          "id": "background",
+          "x": 0,
+          "y": 132,
+          "width": 1080,
+          "height": 1218,
+          "visual": "orange"
+        },
+        {
+          "id": "content",
+          "x": 80,
+          "y": 825,
+          "width": 920,
+          "height": 379,
+          "visual": "teal"
+        },
+        {
+          "id": "image",
+          "x": 80,
+          "y": 197,
+          "width": 920,
+          "height": 640,
+          "visual": "photo"
+        }
+      ],
+      "implementationStatus": "reference_only_not_live",
+      "platform": "instagram",
+      "canvas": "instagram.portrait"
+    },
+    {
+      "id": "floating-panel",
+      "type": "cover",
+      "name": "Floating Panel",
+      "status": "historical",
+      "page": 4,
+      "pageId": "PBh93KTM3PKflD1l",
+      "use": "Fotografi dominan",
+      "regions": [
+        {
+          "id": "content",
+          "x": 108,
+          "y": 863,
+          "width": 864,
+          "height": 379,
+          "visual": "orange"
+        },
+        {
+          "id": "category",
+          "x": 108,
+          "y": 760,
+          "width": 231,
+          "height": 103,
+          "visual": "teal"
+        }
+      ],
+      "implementationStatus": "reference_only_not_live",
+      "platform": "instagram",
+      "canvas": "instagram.portrait"
+    },
+    {
+      "id": "breaking-news-skeleton",
+      "type": "cover",
+      "name": "Breaking News · awal",
+      "status": "historical",
+      "page": 5,
+      "pageId": "PBsWRdCMZYNnzlpY",
+      "use": "Kerangka breaking news awal",
+      "regions": [
+        {
+          "id": "content",
+          "x": 0,
+          "y": 818,
+          "width": 1080,
+          "height": 532,
+          "visual": "teal"
+        },
+        {
+          "id": "category",
+          "x": 82,
+          "y": 748,
+          "width": 585,
+          "height": 139,
+          "visual": "orange"
+        }
+      ],
+      "implementationStatus": "reference_only_not_live",
+      "platform": "instagram",
+      "canvas": "instagram.portrait"
+    },
+    {
+      "id": "breaking-news",
+      "type": "cover",
+      "name": "Breaking News",
+      "status": "observed",
+      "page": 1,
+      "pageId": "PBst5XxHb568nGK3",
+      "use": "Peristiwa penting dan aktual",
+      "regions": [
+        {
+          "id": "content",
+          "x": 0,
+          "y": 865.615,
+          "width": 1080,
+          "height": 484.385,
+          "layer": 0,
+          "opacity": 1,
+          "type": "shape",
+          "visual": "teal",
+          "locatorId": "PBst5XxHb568nGK3-LBFdJ081JzC2d7Z5"
+        },
+        {
+          "id": "hero_image",
+          "x": 0,
+          "y": -29.946,
+          "width": 1080,
+          "height": 895.562,
+          "layer": 1,
+          "opacity": 1,
+          "type": "shape",
+          "visual": "photo",
+          "locatorId": "PBst5XxHb568nGK3-LB7R3J7L2NtCJdSb"
+        },
+        {
+          "id": "category_panel",
+          "x": 82.345,
+          "y": 798.308,
+          "width": 585.182,
+          "height": 97.254,
+          "layer": 2,
+          "opacity": 1,
+          "type": "shape",
+          "visual": "orange",
+          "locatorId": "PBst5XxHb568nGK3-LBj6gv3gQ6W1wc0d"
+        },
+        {
+          "id": "category",
+          "x": 108,
+          "y": 806.037,
+          "width": 526.026,
+          "height": 81.795,
+          "layer": 3,
+          "opacity": 1,
+          "type": "text",
+          "visual": "whiteText",
+          "locatorId": "PBst5XxHb568nGK3-LBgc97T0dDCQvnQv"
+        },
+        {
+          "id": "headline",
+          "x": 82.345,
+          "y": 943.958,
+          "width": 807.341,
+          "height": 146.667,
+          "layer": 4,
+          "opacity": 1,
+          "type": "text",
+          "visual": "whiteText",
+          "locatorId": "PBst5XxHb568nGK3-LBRjCPGcmS5Fc4yv"
+        },
+        {
+          "id": "source",
+          "x": 82.345,
+          "y": 1253.625,
+          "width": 618.639,
+          "height": 31.667,
+          "layer": 5,
+          "opacity": 1,
+          "type": "text",
+          "visual": "whiteText",
+          "locatorId": "PBst5XxHb568nGK3-LBgVg2nC58fVfP8h"
+        },
+        {
+          "id": "subheadline",
+          "x": 82.345,
+          "y": 1107.808,
+          "width": 663.77,
+          "height": 45.587,
+          "layer": 6,
+          "opacity": 1,
+          "type": "text",
+          "visual": "whiteText",
+          "locatorId": "PBst5XxHb568nGK3-LBKkVRZ0RfNLZgHk"
+        }
+      ],
+      "platform": "instagram",
+      "canvas": "instagram.portrait",
+      "slotDefinitions": {
+        "status": "observed_mapping_proposed_constraints",
+        "slots": {
+          "hero_image": {
+            "type": "image",
+            "required": true,
+            "geometry": {
+              "x": 0,
+              "y": -29.946,
+              "width": 1080,
+              "height": 895.562
+            },
+            "fit": "cover",
+            "preserveCrop": true
+          },
+          "category": {
+            "type": "text",
+            "required": true,
+            "geometry": {
+              "x": 108,
+              "y": 806.037,
+              "width": 526.026,
+              "height": 81.795
+            },
+            "observedCharacters": 13,
+            "fitPolicy": "rewrite then inspect; preserve font and frame",
+            "formatting": {
+              "fontSize": 68.60769255337013,
+              "fontWeight": "bold",
+              "fontStyle": "italic",
+              "color": "#ffffff",
+              "textAlign": "center",
+              "decoration": "none",
+              "strikethrough": "none",
+              "link": "",
+              "listMarker": "none",
+              "listLevel": 0,
+              "lineHeight": 1.4,
+              "letterSpacing": 0,
+              "fontRef": "YAFcfrglpVA,0"
+            }
+          },
+          "headline": {
+            "type": "text",
+            "required": true,
+            "geometry": {
+              "x": 82.345,
+              "y": 943.958,
+              "width": 807.341,
+              "height": 146.667
+            },
+            "observedCharacters": 43,
+            "fitPolicy": "rewrite then inspect; preserve font and frame",
+            "formatting": {
+              "fontSize": 66.6667,
+              "fontWeight": "bold",
+              "fontStyle": "normal",
+              "color": "#ffffff",
+              "textAlign": "start",
+              "decoration": "none",
+              "strikethrough": "none",
+              "link": "",
+              "listMarker": "none",
+              "listLevel": 0,
+              "lineHeight": 1.01,
+              "letterSpacing": 0,
+              "fontRef": "YAFcfrglpVA,0"
+            }
+          },
+          "source": {
+            "type": "text",
+            "required": true,
+            "geometry": {
+              "x": 82.345,
+              "y": 1253.625,
+              "width": 618.639,
+              "height": 31.667
+            },
+            "observedCharacters": 18,
+            "fitPolicy": "rewrite then inspect; preserve font and frame",
+            "formatting": {
+              "fontSize": 26.6667,
+              "fontWeight": "normal",
+              "fontStyle": "normal",
+              "color": "#ffffff",
+              "textAlign": "start",
+              "decoration": "none",
+              "strikethrough": "none",
+              "link": "",
+              "listMarker": "none",
+              "listLevel": 0,
+              "lineHeight": 1.4,
+              "letterSpacing": 0,
+              "fontRef": "YAFcfrglpVA,0"
+            }
+          },
+          "subheadline": {
+            "type": "text",
+            "required": true,
+            "geometry": {
+              "x": 82.345,
+              "y": 1107.808,
+              "width": 663.77,
+              "height": 45.587
+            },
+            "observedCharacters": 35,
+            "fitPolicy": "rewrite then inspect; preserve font and frame",
+            "formatting": {
+              "fontSize": 38.14789936237954,
+              "fontWeight": "bold",
+              "fontStyle": "normal",
+              "color": "#ffffff",
+              "textAlign": "start",
+              "decoration": "none",
+              "strikethrough": "none",
+              "link": "",
+              "listMarker": "none",
+              "listLevel": 0,
+              "lineHeight": 1.01,
+              "letterSpacing": 0,
+              "fontRef": "YAFcfrglpVA,0"
+            }
+          }
+        }
+      },
+      "implementationStatus": "reference_mapped_copy_rebind_required",
+      "role": "cover",
+      "referenceDesignId": "DAHcB7uLF8Y",
+      "preserveStaticLayers": true
+    },
+    {
+      "id": "editorial-content",
+      "type": "content",
+      "name": "Editorial Content",
+      "status": "observed",
+      "page": 2,
+      "pageId": "PBDlgSQkGScPH5jl",
+      "use": "Konteks dan data pendukung",
+      "regions": [
+        {
+          "id": "decoration",
+          "x": 0,
+          "y": -848.354,
+          "width": 1080,
+          "height": 1080,
+          "layer": 0,
+          "opacity": 0.37,
+          "type": "rect",
+          "visual": "decoration",
+          "locatorId": "PBDlgSQkGScPH5jl-LBKLPj8R8ld9lRRy"
+        },
+        {
+          "id": "card",
+          "x": 43.385,
+          "y": 143.443,
+          "width": 993.23,
+          "height": 1098.557,
+          "layer": 1,
+          "opacity": 1,
+          "type": "shape",
+          "visual": "card",
+          "locatorId": "PBDlgSQkGScPH5jl-LBF7Bpmr02xFGGbK"
+        },
+        {
+          "id": "divider",
+          "x": -5.085,
+          "y": 284.297,
+          "width": 187.534,
+          "height": 4,
+          "layer": 2,
+          "opacity": 1,
+          "type": "line",
+          "visual": "decoration",
+          "locatorId": "PBDlgSQkGScPH5jl-LBVnjplNCDxlfl2t"
+        },
+        {
+          "id": "image_1",
+          "x": 120.02,
+          "y": 403.58,
+          "width": 864,
+          "height": 292.303,
+          "layer": 3,
+          "opacity": 1,
+          "type": "shape",
+          "visual": "photo",
+          "locatorId": "PBDlgSQkGScPH5jl-LBMHMMC5jScrNxPF"
+        },
+        {
+          "id": "section_headline",
+          "x": 108,
+          "y": 192.53,
+          "width": 888.039,
+          "height": 48.853,
+          "layer": 4,
+          "opacity": 1,
+          "type": "text",
+          "visual": "orangeText",
+          "locatorId": "PBDlgSQkGScPH5jl-LB523C36vyWJb3Yt"
+        },
+        {
+          "id": "body_1",
+          "x": 108,
+          "y": 257.708,
+          "width": 864,
+          "height": 119.872,
+          "layer": 5,
+          "opacity": 1,
+          "type": "text",
+          "visual": "text",
+          "locatorId": "PBDlgSQkGScPH5jl-LB1y9n4X4Xz8ppzG"
+        },
+        {
+          "id": "body_2",
+          "x": 108,
+          "y": 721.883,
+          "width": 864,
+          "height": 119.872,
+          "layer": 6,
+          "opacity": 1,
+          "type": "text",
+          "visual": "text",
+          "locatorId": "PBDlgSQkGScPH5jl-LBwlPSY7kP2HWL07"
+        },
+        {
+          "id": "image_2",
+          "x": 108,
+          "y": 874.955,
+          "width": 864,
+          "height": 292.303,
+          "layer": 7,
+          "opacity": 1,
+          "type": "shape",
+          "visual": "photo",
+          "locatorId": "PBDlgSQkGScPH5jl-LBHXHFgQcqXdJsDL"
+        },
+        {
+          "id": "logo",
+          "x": 43.385,
+          "y": 26.546,
+          "width": 115.608,
+          "height": 58.465,
+          "layer": 8,
+          "opacity": 1,
+          "type": "text",
+          "visual": "tealText",
+          "locatorId": "PBDlgSQkGScPH5jl-LBR0WdmzlLdMKqf9"
+        }
+      ],
+      "platform": "instagram",
+      "canvas": "instagram.portrait",
+      "slotDefinitions": {
+        "status": "observed_mapping_proposed_constraints",
+        "slots": {
+          "image_1": {
+            "type": "image",
+            "required": true,
+            "geometry": {
+              "x": 120.02,
+              "y": 403.58,
+              "width": 864,
+              "height": 292.303
+            },
+            "fit": "cover",
+            "preserveCrop": true
+          },
+          "section_headline": {
+            "type": "text",
+            "required": true,
+            "geometry": {
+              "x": 108,
+              "y": 192.53,
+              "width": 888.039,
+              "height": 48.853
+            },
+            "observedCharacters": 44,
+            "fitPolicy": "rewrite then inspect; preserve font and frame",
+            "formatting": {
+              "fontSize": 41.3331,
+              "fontWeight": "bold",
+              "fontStyle": "normal",
+              "color": "#fa5903",
+              "textAlign": "start",
+              "decoration": "none",
+              "strikethrough": "none",
+              "link": "",
+              "listMarker": "none",
+              "listLevel": 0,
+              "lineHeight": 1.01,
+              "letterSpacing": 0,
+              "fontRef": "YAFcfrglpVA,0"
+            }
+          },
+          "body_1": {
+            "type": "rich-text",
+            "required": true,
+            "geometry": {
+              "x": 108,
+              "y": 257.708,
+              "width": 864,
+              "height": 119.872
+            },
+            "observedCharacters": 161,
+            "fitPolicy": "rewrite then inspect; preserve font and frame",
+            "formatting": {
+              "fontSize": 30.6413,
+              "fontWeight": "normal",
+              "fontStyle": "normal",
+              "color": "#000000",
+              "textAlign": "start",
+              "decoration": "none",
+              "strikethrough": "none",
+              "link": "",
+              "listMarker": "none",
+              "listLevel": 0,
+              "lineHeight": 1.4,
+              "letterSpacing": 0,
+              "fontRef": "YAFcfrglpVA,0"
+            }
+          },
+          "body_2": {
+            "type": "rich-text",
+            "required": true,
+            "geometry": {
+              "x": 108,
+              "y": 721.883,
+              "width": 864,
+              "height": 119.872
+            },
+            "observedCharacters": 117,
+            "fitPolicy": "rewrite then inspect; preserve font and frame",
+            "formatting": {
+              "fontSize": 30.6413,
+              "fontWeight": "normal",
+              "fontStyle": "normal",
+              "color": "#000000",
+              "textAlign": "start",
+              "decoration": "none",
+              "strikethrough": "none",
+              "link": "",
+              "listMarker": "none",
+              "listLevel": 0,
+              "lineHeight": 1.4,
+              "letterSpacing": 0,
+              "fontRef": "YAFcfrglpVA,0"
+            }
+          },
+          "image_2": {
+            "type": "image",
+            "required": true,
+            "geometry": {
+              "x": 108,
+              "y": 874.955,
+              "width": 864,
+              "height": 292.303
+            },
+            "fit": "cover",
+            "preserveCrop": true
+          },
+          "logo": {
+            "type": "text",
+            "required": false,
+            "preservePlaceholder": true,
+            "notes": "Logo resmi belum tersedia; jangan mengarang aset."
+          }
+        }
+      },
+      "implementationStatus": "reference_mapped_copy_rebind_required",
+      "role": "context",
+      "referenceDesignId": "DAHcB7uLF8Y",
+      "preserveStaticLayers": true
+    },
+    {
+      "id": "image-overlay",
+      "type": "content",
+      "name": "Image Overlay",
+      "status": "observed",
+      "page": 3,
+      "pageId": "PBCh0Yvjmr11PMnC",
+      "use": "Market driver dan visual dominan",
+      "regions": [
+        {
+          "id": "header",
+          "x": -55.545,
+          "y": -201.726,
+          "width": 1191.09,
+          "height": 333.433,
+          "layer": 0,
+          "opacity": 1,
+          "type": "shape",
+          "visual": "decoration",
+          "locatorId": "PBCh0Yvjmr11PMnC-LBx80l7qzGTdFr2K"
+        },
+        {
+          "id": "decoration",
+          "x": -11.07,
+          "y": -808.734,
+          "width": 1102.141,
+          "height": 1102.141,
+          "layer": 1,
+          "opacity": 0.37,
+          "type": "rect",
+          "visual": "decoration",
+          "locatorId": "PBCh0Yvjmr11PMnC-LBgBbrBCq96lDJz8"
+        },
+        {
+          "id": "image",
+          "x": 0,
+          "y": 358.483,
+          "width": 1080,
+          "height": 1023.247,
+          "layer": 2,
+          "opacity": 1,
+          "type": "shape",
+          "visual": "photo",
+          "locatorId": "PBCh0Yvjmr11PMnC-LBWrQ0FJ1WctTZjf"
+        },
+        {
+          "id": "card",
+          "x": 36.012,
+          "y": 197.047,
+          "width": 1009.82,
+          "height": 296.345,
+          "layer": 3,
+          "opacity": 1,
+          "type": "shape",
+          "visual": "card",
+          "locatorId": "PBCh0Yvjmr11PMnC-LBzrb73Tf8fxHcpm"
+        },
+        {
+          "id": "callout_panel",
+          "x": 93.253,
+          "y": 473.329,
+          "width": 908.85,
+          "height": 55.751,
+          "layer": 4,
+          "opacity": 1,
+          "type": "shape",
+          "visual": "orange",
+          "locatorId": "PBCh0Yvjmr11PMnC-LBmY7lSdv2Kz0LLv"
+        },
+        {
+          "id": "body",
+          "x": 61.725,
+          "y": 235.942,
+          "width": 965.267,
+          "height": 218.554,
+          "layer": 5,
+          "opacity": 1,
+          "type": "text",
+          "visual": "text",
+          "locatorId": "PBCh0Yvjmr11PMnC-LBjqpCbrWVvQrgYx"
+        },
+        {
+          "id": "callout",
+          "x": 115.678,
+          "y": 483.636,
+          "width": 864,
+          "height": 35.138,
+          "layer": 6,
+          "opacity": 1,
+          "type": "text",
+          "visual": "whiteText",
+          "locatorId": "PBCh0Yvjmr11PMnC-LB2m5nqqzQcy07CR"
+        },
+        {
+          "id": "logo",
+          "x": 43.385,
+          "y": 26.546,
+          "width": 115.608,
+          "height": 58.465,
+          "layer": 7,
+          "opacity": 1,
+          "type": "text",
+          "visual": "tealText",
+          "locatorId": "PBCh0Yvjmr11PMnC-LBsgdC8mR59zYYxX"
+        }
+      ],
+      "platform": "instagram",
+      "canvas": "instagram.portrait",
+      "slotDefinitions": {
+        "status": "observed_mapping_proposed_constraints",
+        "slots": {
+          "image": {
+            "type": "image",
+            "required": true,
+            "geometry": {
+              "x": 0,
+              "y": 358.483,
+              "width": 1080,
+              "height": 1023.247
+            },
+            "fit": "cover",
+            "preserveCrop": true
+          },
+          "body": {
+            "type": "rich-text",
+            "required": true,
+            "geometry": {
+              "x": 61.725,
+              "y": 235.942,
+              "width": 965.267,
+              "height": 218.554
+            },
+            "observedCharacters": 235,
+            "fitPolicy": "rewrite then inspect; preserve font and frame",
+            "formatting": {
+              "fontSize": 32.2319,
+              "fontWeight": "normal",
+              "fontStyle": "normal",
+              "color": "#000000",
+              "textAlign": "center",
+              "decoration": "none",
+              "strikethrough": "none",
+              "link": "",
+              "listMarker": "none",
+              "listLevel": 0,
+              "lineHeight": 1.4,
+              "letterSpacing": 0,
+              "fontRef": "YAFcfrglpVA,0"
+            }
+          },
+          "callout": {
+            "type": "text",
+            "required": true,
+            "geometry": {
+              "x": 115.678,
+              "y": 483.636,
+              "width": 864,
+              "height": 35.138
+            },
+            "observedCharacters": 54,
+            "fitPolicy": "rewrite then inspect; preserve font and frame",
+            "formatting": {
+              "fontSize": 29.308,
+              "fontWeight": "normal",
+              "fontStyle": "normal",
+              "color": "#ffffff",
+              "textAlign": "center",
+              "decoration": "none",
+              "strikethrough": "none",
+              "link": "",
+              "listMarker": "none",
+              "listLevel": 0,
+              "lineHeight": 1.4,
+              "letterSpacing": 0,
+              "fontRef": "YACgEcnJpjs,0"
+            }
+          },
+          "logo": {
+            "type": "text",
+            "required": false,
+            "preservePlaceholder": true,
+            "notes": "Logo resmi belum tersedia; jangan mengarang aset."
+          }
+        }
+      },
+      "implementationStatus": "reference_mapped_copy_rebind_required",
+      "role": "market_driver",
+      "referenceDesignId": "DAHcB7uLF8Y",
+      "preserveStaticLayers": true
+    },
+    {
+      "id": "scenario-comparison",
+      "type": "content",
+      "name": "Scenario Comparison",
+      "status": "observed",
+      "page": 4,
+      "pageId": "PBDMz1z7CzB004c2",
+      "use": "Dua skenario pasar",
+      "regions": [
+        {
+          "id": "header",
+          "x": -55.545,
+          "y": -201.726,
+          "width": 1191.09,
+          "height": 333.433,
+          "layer": 0,
+          "opacity": 1,
+          "type": "shape",
+          "visual": "decoration",
+          "locatorId": "PBDMz1z7CzB004c2-LBYVSfCk0Q7L9CSC"
+        },
+        {
+          "id": "decoration",
+          "x": 0,
+          "y": -848.354,
+          "width": 1080,
+          "height": 1080,
+          "layer": 1,
+          "opacity": 0.37,
+          "type": "rect",
+          "visual": "decoration",
+          "locatorId": "PBDMz1z7CzB004c2-LBKcdGWbdmHRNsRz"
+        },
+        {
+          "id": "card",
+          "x": 43.385,
+          "y": 143.443,
+          "width": 993.23,
+          "height": 1098.557,
+          "layer": 2,
+          "opacity": 1,
+          "type": "shape",
+          "visual": "card",
+          "locatorId": "PBDMz1z7CzB004c2-LBScmzwNXkRcNcty"
+        },
+        {
+          "id": "image_1",
+          "x": 91.77,
+          "y": 194.649,
+          "width": 462.458,
+          "height": 464.237,
+          "layer": 3,
+          "opacity": 1,
+          "type": "shape",
+          "visual": "photo",
+          "locatorId": "PBDMz1z7CzB004c2-LBTYvcDb3cZ0VzT6"
+        },
+        {
+          "id": "image_2",
+          "x": 91.77,
+          "y": 721.887,
+          "width": 462.458,
+          "height": 464.237,
+          "layer": 4,
+          "opacity": 1,
+          "type": "shape",
+          "visual": "photo",
+          "locatorId": "PBDMz1z7CzB004c2-LBV0RWkzBy1l4RVY"
+        },
+        {
+          "id": "body_1",
+          "x": 576.265,
+          "y": 207.693,
+          "width": 430.55,
+          "height": 308.554,
+          "layer": 5,
+          "opacity": 1,
+          "type": "text",
+          "visual": "text",
+          "locatorId": "PBDMz1z7CzB004c2-LBZvJxdPRtY1nWsg"
+        },
+        {
+          "id": "divider_1",
+          "x": 576.265,
+          "y": 542.39,
+          "width": 290.449,
+          "height": 6,
+          "layer": 6,
+          "opacity": 1,
+          "type": "line",
+          "visual": "teal",
+          "locatorId": "PBDMz1z7CzB004c2-LBNLnlYSpXtpXgtx"
+        },
+        {
+          "id": "body_2",
+          "x": 576.265,
+          "y": 721.887,
+          "width": 430.55,
+          "height": 353.554,
+          "layer": 7,
+          "opacity": 1,
+          "type": "text",
+          "visual": "text",
+          "locatorId": "PBDMz1z7CzB004c2-LBPsJgg5S0SSJLLQ"
+        },
+        {
+          "id": "divider_2",
+          "x": 576.265,
+          "y": 1101.44,
+          "width": 290.449,
+          "height": 6,
+          "layer": 8,
+          "opacity": 1,
+          "type": "line",
+          "visual": "teal",
+          "locatorId": "PBDMz1z7CzB004c2-LBscTNy4FHbPr3Vm"
+        },
+        {
+          "id": "logo",
+          "x": 43.385,
+          "y": 26.546,
+          "width": 115.608,
+          "height": 58.465,
+          "layer": 9,
+          "opacity": 1,
+          "type": "text",
+          "visual": "tealText",
+          "locatorId": "PBDMz1z7CzB004c2-LB7zBjwJ85YRfsYb"
+        }
+      ],
+      "platform": "instagram",
+      "canvas": "instagram.portrait",
+      "slotDefinitions": {
+        "status": "observed_mapping_proposed_constraints",
+        "slots": {
+          "image_1": {
+            "type": "image",
+            "required": true,
+            "geometry": {
+              "x": 91.77,
+              "y": 194.649,
+              "width": 462.458,
+              "height": 464.237
+            },
+            "fit": "cover",
+            "preserveCrop": true
+          },
+          "image_2": {
+            "type": "image",
+            "required": true,
+            "geometry": {
+              "x": 91.77,
+              "y": 721.887,
+              "width": 462.458,
+              "height": 464.237
+            },
+            "fit": "cover",
+            "preserveCrop": true
+          },
+          "body_1": {
+            "type": "rich-text",
+            "required": true,
+            "geometry": {
+              "x": 576.265,
+              "y": 207.693,
+              "width": 430.55,
+              "height": 308.554
+            },
+            "observedCharacters": 158,
+            "fitPolicy": "rewrite then inspect; preserve font and frame",
+            "formatting": {
+              "fontSize": 32.2319,
+              "fontWeight": "normal",
+              "fontStyle": "normal",
+              "color": "#000000",
+              "textAlign": "start",
+              "decoration": "none",
+              "strikethrough": "none",
+              "link": "",
+              "listMarker": "none",
+              "listLevel": 0,
+              "lineHeight": 1.4,
+              "letterSpacing": 0,
+              "fontRef": "YAFcfrglpVA,0"
+            }
+          },
+          "body_2": {
+            "type": "rich-text",
+            "required": true,
+            "geometry": {
+              "x": 576.265,
+              "y": 721.887,
+              "width": 430.55,
+              "height": 353.554
+            },
+            "observedCharacters": 178,
+            "fitPolicy": "rewrite then inspect; preserve font and frame",
+            "formatting": {
+              "fontSize": 32.2319,
+              "fontWeight": "normal",
+              "fontStyle": "normal",
+              "color": "#000000",
+              "textAlign": "start",
+              "decoration": "none",
+              "strikethrough": "none",
+              "link": "",
+              "listMarker": "none",
+              "listLevel": 0,
+              "lineHeight": 1.4,
+              "letterSpacing": 0,
+              "fontRef": "YAFcfrglpVA,0"
+            }
+          },
+          "logo": {
+            "type": "text",
+            "required": false,
+            "preservePlaceholder": true,
+            "notes": "Logo resmi belum tersedia; jangan mengarang aset."
+          }
+        }
+      },
+      "implementationStatus": "reference_mapped_copy_rebind_required",
+      "role": "comparison",
+      "referenceDesignId": "DAHcB7uLF8Y",
+      "preserveStaticLayers": true
+    },
+    {
+      "id": "closing-warning",
+      "type": "content",
+      "name": "Closing Warning",
+      "status": "observed",
+      "page": 5,
+      "pageId": "PBTS9lwv0Z9ZjmGK",
+      "use": "Takeaway atau peringatan risiko",
+      "regions": [
+        {
+          "id": "decoration",
+          "x": -11.07,
+          "y": 1122.301,
+          "width": 1102.141,
+          "height": 1102.141,
+          "layer": 0,
+          "opacity": 0.37,
+          "type": "rect",
+          "visual": "decoration",
+          "locatorId": "PBTS9lwv0Z9ZjmGK-LBsVT1skKskWgd1D"
+        },
+        {
+          "id": "image",
+          "x": -11.07,
+          "y": 0,
+          "width": 1102.141,
+          "height": 1007.693,
+          "layer": 1,
+          "opacity": 1,
+          "type": "shape",
+          "visual": "photo",
+          "locatorId": "PBTS9lwv0Z9ZjmGK-LBSHRNPf2SbRzTRc"
+        },
+        {
+          "id": "card",
+          "x": 38.527,
+          "y": 789.014,
+          "width": 1009.82,
+          "height": 452.986,
+          "layer": 2,
+          "opacity": 1,
+          "type": "shape",
+          "visual": "card",
+          "locatorId": "PBTS9lwv0Z9ZjmGK-LBfxNtML2516fWjx"
+        },
+        {
+          "id": "callout_panel",
+          "x": 92.45,
+          "y": 1191.106,
+          "width": 908.85,
+          "height": 101.787,
+          "layer": 3,
+          "opacity": 1,
+          "type": "shape",
+          "visual": "orange",
+          "locatorId": "PBTS9lwv0Z9ZjmGK-LBxbCPYNpF2P41W8"
+        },
+        {
+          "id": "body",
+          "x": 60.804,
+          "y": 981.262,
+          "width": 965.267,
+          "height": 173.554,
+          "layer": 4,
+          "opacity": 1,
+          "type": "text",
+          "visual": "text",
+          "locatorId": "PBTS9lwv0Z9ZjmGK-LBLyc3jG57NrqlLz"
+        },
+        {
+          "id": "divider",
+          "x": 60.804,
+          "y": 948.384,
+          "width": 965.267,
+          "height": 19.4,
+          "layer": 5,
+          "opacity": 1,
+          "type": "line",
+          "visual": "teal",
+          "locatorId": "PBTS9lwv0Z9ZjmGK-LBHzmRSVxWJK414k"
+        },
+        {
+          "id": "headline",
+          "x": 24.867,
+          "y": 817.029,
+          "width": 1030.267,
+          "height": 124.023,
+          "layer": 6,
+          "opacity": 1,
+          "type": "text",
+          "visual": "orangeText",
+          "locatorId": "PBTS9lwv0Z9ZjmGK-LBDXQ5ZN5BsdVsTg"
+        },
+        {
+          "id": "logo",
+          "x": 43.385,
+          "y": 26.546,
+          "width": 115.608,
+          "height": 58.465,
+          "layer": 7,
+          "opacity": 1,
+          "type": "text",
+          "visual": "tealText",
+          "locatorId": "PBTS9lwv0Z9ZjmGK-LBwklmnYBCJGxdkD"
+        },
+        {
+          "id": "callout",
+          "x": 121.686,
+          "y": 1205.791,
+          "width": 836.629,
+          "height": 72.413,
+          "layer": 8,
+          "opacity": 1,
+          "type": "text",
+          "visual": "text",
+          "locatorId": "PBTS9lwv0Z9ZjmGK-LBLf0Vr54mr3TNxk"
+        }
+      ],
+      "platform": "instagram",
+      "canvas": "instagram.portrait",
+      "slotDefinitions": {
+        "status": "observed_mapping_proposed_constraints",
+        "slots": {
+          "image": {
+            "type": "image",
+            "required": true,
+            "geometry": {
+              "x": -11.07,
+              "y": 0,
+              "width": 1102.141,
+              "height": 1007.693
+            },
+            "fit": "cover",
+            "preserveCrop": true
+          },
+          "body": {
+            "type": "rich-text",
+            "required": true,
+            "geometry": {
+              "x": 60.804,
+              "y": 981.262,
+              "width": 965.267,
+              "height": 173.554
+            },
+            "observedCharacters": 207,
+            "fitPolicy": "rewrite then inspect; preserve font and frame",
+            "formatting": {
+              "fontSize": 32.2319,
+              "fontWeight": "normal",
+              "fontStyle": "normal",
+              "color": "#000000",
+              "textAlign": "center",
+              "decoration": "none",
+              "strikethrough": "none",
+              "link": "",
+              "listMarker": "none",
+              "listLevel": 0,
+              "lineHeight": 1.4,
+              "letterSpacing": 0,
+              "fontRef": "YAFcfrglpVA,0"
+            }
+          },
+          "headline": {
+            "type": "text",
+            "required": true,
+            "geometry": {
+              "x": 24.867,
+              "y": 817.029,
+              "width": 1030.267,
+              "height": 124.023
+            },
+            "observedCharacters": 43,
+            "fitPolicy": "rewrite then inspect; preserve font and frame",
+            "formatting": {
+              "fontSize": 56.956834824576426,
+              "fontWeight": "normal",
+              "fontStyle": "normal",
+              "color": "#fa5903",
+              "textAlign": "center",
+              "decoration": "none",
+              "strikethrough": "none",
+              "link": "",
+              "listMarker": "none",
+              "listLevel": 0,
+              "lineHeight": 1.01,
+              "letterSpacing": 0,
+              "fontRef": "YACgEcnJpjs,0"
+            }
+          },
+          "logo": {
+            "type": "text",
+            "required": false,
+            "preservePlaceholder": true,
+            "notes": "Logo resmi belum tersedia; jangan mengarang aset."
+          },
+          "callout": {
+            "type": "text",
+            "required": true,
+            "geometry": {
+              "x": 121.686,
+              "y": 1205.791,
+              "width": 836.629,
+              "height": 72.413
+            },
+            "observedCharacters": 118,
+            "fitPolicy": "rewrite then inspect; preserve font and frame",
+            "formatting": {
+              "fontSize": 27.9364,
+              "fontWeight": "bold",
+              "fontStyle": "normal",
+              "color": "#ffffff",
+              "textAlign": "center",
+              "decoration": "none",
+              "strikethrough": "none",
+              "link": "",
+              "listMarker": "none",
+              "listLevel": 0,
+              "lineHeight": 1.4,
+              "letterSpacing": 0,
+              "fontRef": "YAFcfrglpVA,0"
+            }
+          }
+        }
+      },
+      "implementationStatus": "reference_mapped_copy_rebind_required",
+      "role": "closing",
+      "referenceDesignId": "DAHcB7uLF8Y",
+      "preserveStaticLayers": true
+    }
+  ],
+  "components": {
+    "logo": {
+      "status": "pending_official_asset",
+      "observed": "Logo text placeholder on slides 2–5",
+      "style": "logoPlaceholder",
+      "rule": "Preserve placeholder; don't invent logo. Cover has no logo in reference."
+    },
+    "headline": {
+      "styles": [
+        "coverHeadline",
+        "sectionHeadline",
+        "closingHeadline"
+      ],
+      "rule": "Use reference font and text box. Shorten before changing font; inspect overflow. Cover 2 lines observed, closing 2 lines observed."
+    },
+    "subheadline": {
+      "styles": [
+        "coverSubheadline"
+      ],
+      "rule": "One question or contextual line; avoid repeating headline."
+    },
+    "body-text": {
+      "styles": [
+        "bodyText",
+        "bodyTextAlt"
+      ],
+      "rule": "Respect alignment per slot; use short sentences and preserve line height; split only if needed."
+    },
+    "category": {
+      "styles": [
+        "breakingNews"
+      ],
+      "rule": "White bold italic uppercase on orange label; keep overlap. Do not mark routine news as breaking without justification."
+    },
+    "text-highlight": {
+      "styles": [
+        "textHighlight"
+      ],
+      "rule": "Use native rich text. Orange emphasis for implications; bold black for key numbers as on slide 2; preserve regular orange variant on slide 4. Never highlight entire body unnecessarily."
+    },
+    "image-frame": {
+      "rule": "Replace native media in same frame, preserve crop and proportions. Blank frames in reference need licensed content or explicit unresolved status."
+    },
+    "chart": {
+      "status": "proposed_no_chart_master",
+      "rule": "Use only verified data with units/period/source, prefer native editable chart when available. No chart layout is approved yet."
+    },
+    "callout": {
+      "styles": [
+        "callout",
+        "closingCallout"
+      ],
+      "rule": "White text on orange panel; use exact per-slot formatting (slide 3 vs slide 5)."
+    },
+    "divider": {
+      "rule": "Retain native line, position and styling from reference. No replacement with new shapes."
+    },
+    "source": {
+      "styles": [
+        "source"
+      ],
+      "rule": "White source label on cover; use 'Sumber: [publisher]' and retain full citation in content metadata."
+    }
+  },
+  "patterns": {
+    "storytelling": {
+      "status": "observed",
+      "steps": [
+        {
+          "role": "cover",
+          "layout": "breaking-news",
+          "purpose": "Hook dan pertanyaan"
+        },
+        {
+          "role": "context",
+          "layout": "editorial-content",
+          "purpose": "Konteks dan ekspektasi"
+        },
+        {
+          "role": "market_driver",
+          "layout": "image-overlay",
+          "purpose": "Faktor penggerak pasar"
+        },
+        {
+          "role": "comparison",
+          "layout": "scenario-comparison",
+          "purpose": "Dua skenario bersyarat"
+        },
+        {
+          "role": "closing",
+          "layout": "closing-warning",
+          "purpose": "Takeaway dan risiko"
+        }
+      ],
+      "flexibility": "Five-slide reference; adapt length to story, preserve cover/closing; no forced five slides for every topic."
+    },
+    "market-analysis": {
+      "status": "observed_reference",
+      "steps": [
+        "cover",
+        "context",
+        "market_driver",
+        "comparison",
+        "closing"
+      ],
+      "layoutSequence": [
+        "breaking-news",
+        "editorial-content",
+        "image-overlay",
+        "scenario-comparison",
+        "closing-warning"
+      ],
+      "rule": "Use conditional comparison; never promise price direction."
+    },
+    "economic-news": {
+      "status": "proposed",
+      "steps": [
+        "cover",
+        "context",
+        "key_data",
+        "market_driver",
+        "closing"
+      ],
+      "rule": "Omit comparison if not supported by news. Use editorial content for verified data; no fabricated scenario."
+    }
+  },
+  "assets": {
+    "logo": {
+      "status": "pending",
+      "reference": "native Logo text placeholder"
+    },
+    "referenceMedia": {
+      "breaking-news-hero_image": {
+        "kind": "canva-reference",
+        "mediaId": "MAHcN5T8dRo",
+        "sourceLocator": "PBst5XxHb568nGK3-LB7R3J7L2NtCJdSb",
+        "licenseStatus": "not_verified",
+        "publishable": false
+      },
+      "editorial-content-image_1": {
+        "kind": "empty-frame",
+        "mediaId": null,
+        "sourceLocator": "PBDlgSQkGScPH5jl-LBMHMMC5jScrNxPF",
+        "licenseStatus": "not_verified",
+        "publishable": false
+      },
+      "editorial-content-image_2": {
+        "kind": "empty-frame",
+        "mediaId": null,
+        "sourceLocator": "PBDlgSQkGScPH5jl-LBHXHFgQcqXdJsDL",
+        "licenseStatus": "not_verified",
+        "publishable": false
+      },
+      "image-overlay-image": {
+        "kind": "canva-reference",
+        "mediaId": "MAHcT0Qhdjs",
+        "sourceLocator": "PBCh0Yvjmr11PMnC-LBWrQ0FJ1WctTZjf",
+        "licenseStatus": "not_verified",
+        "publishable": false
+      },
+      "scenario-comparison-image_1": {
+        "kind": "empty-frame",
+        "mediaId": null,
+        "sourceLocator": "PBDMz1z7CzB004c2-LBTYvcDb3cZ0VzT6",
+        "licenseStatus": "not_verified",
+        "publishable": false
+      },
+      "scenario-comparison-image_2": {
+        "kind": "empty-frame",
+        "mediaId": null,
+        "sourceLocator": "PBDMz1z7CzB004c2-LBV0RWkzBy1l4RVY",
+        "licenseStatus": "not_verified",
+        "publishable": false
+      },
+      "closing-warning-image": {
+        "kind": "empty-frame",
+        "mediaId": null,
+        "sourceLocator": "PBTS9lwv0Z9ZjmGK-LBSHRNPf2SbRzTRc",
+        "licenseStatus": "not_verified",
+        "publishable": false
+      }
+    },
+    "permanentAssets": "Preserve source Canva elements",
+    "editorialPhoto": "License and source verification required"
+  },
+  "integrations": {
+    "canva": {
+      "designId": "DAHcB7uLF8Y",
+      "designTitle": "Template",
+      "referenceUpdatedAt": 1795974767,
+      "referenceType": "existing_user_carousel",
+      "registryStatus": "reference_mapped",
+      "duplicateBeforeEditing": true,
+      "preserveOriginal": true,
+      "keepTextEditable": true,
+      "flattenDesign": false,
+      "autofillVerified": false,
+      "pageIds": {
+        "breaking-news": "PBst5XxHb568nGK3",
+        "editorial-content": "PBDlgSQkGScPH5jl",
+        "image-overlay": "PBCh0Yvjmr11PMnC",
+        "scenario-comparison": "PBDMz1z7CzB004c2",
+        "closing-warning": "PBTS9lwv0Z9ZjmGK"
+      },
+      "workflow": [
+        "Read current source; ensure page and element signatures match.",
+        "Copy design; re-read copy and rebind by page order, type, geometry and layer; never assume IDs survive copy.",
+        "Replace content in native text/media elements; preserve static layers, rich-text and typography.",
+        "Inspect and verify all pages; return editable link only after actual success."
+      ],
+      "historicalLayouts": "reference-only; never edit stale page IDs"
+    },
+    "assetMapping": {
+      "breaking-news": {
+        "page": "PBst5XxHb568nGK3",
+        "slots": {
+          "content": {
+            "elementId": "LBFdJ081JzC2d7Z5",
+            "locatorId": "PBst5XxHb568nGK3-LBFdJ081JzC2d7Z5",
+            "elementType": "shape",
+            "layer": 0,
+            "geometry": {
+              "x": 0,
+              "y": 865.615,
+              "width": 1080,
+              "height": 484.385
+            },
+            "opacity": 1,
+            "editableContent": false
+          },
+          "hero_image": {
+            "elementId": "LB7R3J7L2NtCJdSb",
+            "locatorId": "PBst5XxHb568nGK3-LB7R3J7L2NtCJdSb",
+            "elementType": "shape",
+            "layer": 1,
+            "geometry": {
+              "x": 0,
+              "y": -29.946,
+              "width": 1080,
+              "height": 895.562
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "mediaId": "MAHcN5T8dRo",
+            "frameEmpty": false
+          },
+          "category_panel": {
+            "elementId": "LBj6gv3gQ6W1wc0d",
+            "locatorId": "PBst5XxHb568nGK3-LBj6gv3gQ6W1wc0d",
+            "elementType": "shape",
+            "layer": 2,
+            "geometry": {
+              "x": 82.345,
+              "y": 798.308,
+              "width": 585.182,
+              "height": 97.254
+            },
+            "opacity": 1,
+            "editableContent": false
+          },
+          "category": {
+            "elementId": "LBgc97T0dDCQvnQv",
+            "locatorId": "PBst5XxHb568nGK3-LBgc97T0dDCQvnQv",
+            "elementType": "text",
+            "layer": 3,
+            "geometry": {
+              "x": 108,
+              "y": 806.037,
+              "width": 526.026,
+              "height": 81.795
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "textFormatting": [
+              {
+                "fontSize": 68.60769255337013,
+                "fontWeight": "bold",
+                "fontStyle": "italic",
+                "color": "#ffffff",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            ]
+          },
+          "headline": {
+            "elementId": "LBRjCPGcmS5Fc4yv",
+            "locatorId": "PBst5XxHb568nGK3-LBRjCPGcmS5Fc4yv",
+            "elementType": "text",
+            "layer": 4,
+            "geometry": {
+              "x": 82.345,
+              "y": 943.958,
+              "width": 807.341,
+              "height": 146.667
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "textFormatting": [
+              {
+                "fontSize": 66.6667,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#ffffff",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.01,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            ]
+          },
+          "source": {
+            "elementId": "LBgVg2nC58fVfP8h",
+            "locatorId": "PBst5XxHb568nGK3-LBgVg2nC58fVfP8h",
+            "elementType": "text",
+            "layer": 5,
+            "geometry": {
+              "x": 82.345,
+              "y": 1253.625,
+              "width": 618.639,
+              "height": 31.667
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "textFormatting": [
+              {
+                "fontSize": 26.6667,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#ffffff",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            ]
+          },
+          "subheadline": {
+            "elementId": "LBKkVRZ0RfNLZgHk",
+            "locatorId": "PBst5XxHb568nGK3-LBKkVRZ0RfNLZgHk",
+            "elementType": "text",
+            "layer": 6,
+            "geometry": {
+              "x": 82.345,
+              "y": 1107.808,
+              "width": 663.77,
+              "height": 45.587
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "textFormatting": [
+              {
+                "fontSize": 38.14789936237954,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#ffffff",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.01,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            ]
+          }
+        }
+      },
+      "editorial-content": {
+        "page": "PBDlgSQkGScPH5jl",
+        "slots": {
+          "decoration": {
+            "elementId": "LBKLPj8R8ld9lRRy",
+            "locatorId": "PBDlgSQkGScPH5jl-LBKLPj8R8ld9lRRy",
+            "elementType": "rect",
+            "layer": 0,
+            "geometry": {
+              "x": 0,
+              "y": -848.354,
+              "width": 1080,
+              "height": 1080
+            },
+            "opacity": 0.37,
+            "editableContent": false
+          },
+          "card": {
+            "elementId": "LBF7Bpmr02xFGGbK",
+            "locatorId": "PBDlgSQkGScPH5jl-LBF7Bpmr02xFGGbK",
+            "elementType": "shape",
+            "layer": 1,
+            "geometry": {
+              "x": 43.385,
+              "y": 143.443,
+              "width": 993.23,
+              "height": 1098.557
+            },
+            "opacity": 1,
+            "editableContent": false
+          },
+          "divider": {
+            "elementId": "LBVnjplNCDxlfl2t",
+            "locatorId": "PBDlgSQkGScPH5jl-LBVnjplNCDxlfl2t",
+            "elementType": "line",
+            "layer": 2,
+            "geometry": {
+              "x": -5.085,
+              "y": 284.297,
+              "width": 187.534,
+              "height": 4
+            },
+            "opacity": 1,
+            "editableContent": false
+          },
+          "image_1": {
+            "elementId": "LBMHMMC5jScrNxPF",
+            "locatorId": "PBDlgSQkGScPH5jl-LBMHMMC5jScrNxPF",
+            "elementType": "shape",
+            "layer": 3,
+            "geometry": {
+              "x": 120.02,
+              "y": 403.58,
+              "width": 864,
+              "height": 292.303
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "mediaId": null,
+            "frameEmpty": true
+          },
+          "section_headline": {
+            "elementId": "LB523C36vyWJb3Yt",
+            "locatorId": "PBDlgSQkGScPH5jl-LB523C36vyWJb3Yt",
+            "elementType": "text",
+            "layer": 4,
+            "geometry": {
+              "x": 108,
+              "y": 192.53,
+              "width": 888.039,
+              "height": 48.853
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "textFormatting": [
+              {
+                "fontSize": 41.3331,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#fa5903",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.01,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            ]
+          },
+          "body_1": {
+            "elementId": "LB1y9n4X4Xz8ppzG",
+            "locatorId": "PBDlgSQkGScPH5jl-LB1y9n4X4Xz8ppzG",
+            "elementType": "text",
+            "layer": 5,
+            "geometry": {
+              "x": 108,
+              "y": 257.708,
+              "width": 864,
+              "height": 119.872
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "textFormatting": [
+              {
+                "fontSize": 30.6413,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              },
+              {
+                "fontSize": 30.6413,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              },
+              {
+                "fontSize": 30.6413,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            ]
+          },
+          "body_2": {
+            "elementId": "LBwlPSY7kP2HWL07",
+            "locatorId": "PBDlgSQkGScPH5jl-LBwlPSY7kP2HWL07",
+            "elementType": "text",
+            "layer": 6,
+            "geometry": {
+              "x": 108,
+              "y": 721.883,
+              "width": 864,
+              "height": 119.872
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "textFormatting": [
+              {
+                "fontSize": 30.6413,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            ]
+          },
+          "image_2": {
+            "elementId": "LBHXHFgQcqXdJsDL",
+            "locatorId": "PBDlgSQkGScPH5jl-LBHXHFgQcqXdJsDL",
+            "elementType": "shape",
+            "layer": 7,
+            "geometry": {
+              "x": 108,
+              "y": 874.955,
+              "width": 864,
+              "height": 292.303
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "mediaId": null,
+            "frameEmpty": true
+          },
+          "logo": {
+            "elementId": "LBR0WdmzlLdMKqf9",
+            "locatorId": "PBDlgSQkGScPH5jl-LBR0WdmzlLdMKqf9",
+            "elementType": "text",
+            "layer": 8,
+            "geometry": {
+              "x": 43.385,
+              "y": 26.546,
+              "width": 115.608,
+              "height": 58.465
+            },
+            "opacity": 1,
+            "editableContent": false,
+            "textFormatting": [
+              {
+                "fontSize": 48.81342199291694,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#085057",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFdJt8dAY0,0"
+              }
+            ]
+          }
+        }
+      },
+      "image-overlay": {
+        "page": "PBCh0Yvjmr11PMnC",
+        "slots": {
+          "header": {
+            "elementId": "LBx80l7qzGTdFr2K",
+            "locatorId": "PBCh0Yvjmr11PMnC-LBx80l7qzGTdFr2K",
+            "elementType": "shape",
+            "layer": 0,
+            "geometry": {
+              "x": -55.545,
+              "y": -201.726,
+              "width": 1191.09,
+              "height": 333.433
+            },
+            "opacity": 1,
+            "editableContent": false
+          },
+          "decoration": {
+            "elementId": "LBgBbrBCq96lDJz8",
+            "locatorId": "PBCh0Yvjmr11PMnC-LBgBbrBCq96lDJz8",
+            "elementType": "rect",
+            "layer": 1,
+            "geometry": {
+              "x": -11.07,
+              "y": -808.734,
+              "width": 1102.141,
+              "height": 1102.141
+            },
+            "opacity": 0.37,
+            "editableContent": false
+          },
+          "image": {
+            "elementId": "LBWrQ0FJ1WctTZjf",
+            "locatorId": "PBCh0Yvjmr11PMnC-LBWrQ0FJ1WctTZjf",
+            "elementType": "shape",
+            "layer": 2,
+            "geometry": {
+              "x": 0,
+              "y": 358.483,
+              "width": 1080,
+              "height": 1023.247
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "mediaId": "MAHcT0Qhdjs",
+            "frameEmpty": false
+          },
+          "card": {
+            "elementId": "LBzrb73Tf8fxHcpm",
+            "locatorId": "PBCh0Yvjmr11PMnC-LBzrb73Tf8fxHcpm",
+            "elementType": "shape",
+            "layer": 3,
+            "geometry": {
+              "x": 36.012,
+              "y": 197.047,
+              "width": 1009.82,
+              "height": 296.345
+            },
+            "opacity": 1,
+            "editableContent": false
+          },
+          "callout_panel": {
+            "elementId": "LBmY7lSdv2Kz0LLv",
+            "locatorId": "PBCh0Yvjmr11PMnC-LBmY7lSdv2Kz0LLv",
+            "elementType": "shape",
+            "layer": 4,
+            "geometry": {
+              "x": 93.253,
+              "y": 473.329,
+              "width": 908.85,
+              "height": 55.751
+            },
+            "opacity": 1,
+            "editableContent": false
+          },
+          "body": {
+            "elementId": "LBjqpCbrWVvQrgYx",
+            "locatorId": "PBCh0Yvjmr11PMnC-LBjqpCbrWVvQrgYx",
+            "elementType": "text",
+            "layer": 5,
+            "geometry": {
+              "x": 61.725,
+              "y": 235.942,
+              "width": 965.267,
+              "height": 218.554
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "textFormatting": [
+              {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              },
+              {
+                "fontSize": 32.2319,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#fa5903",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              },
+              {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              },
+              {
+                "fontSize": 32.2319,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#fa5903",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            ]
+          },
+          "callout": {
+            "elementId": "LB2m5nqqzQcy07CR",
+            "locatorId": "PBCh0Yvjmr11PMnC-LB2m5nqqzQcy07CR",
+            "elementType": "text",
+            "layer": 6,
+            "geometry": {
+              "x": 115.678,
+              "y": 483.636,
+              "width": 864,
+              "height": 35.138
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "textFormatting": [
+              {
+                "fontSize": 29.308,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#ffffff",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YACgEcnJpjs,0"
+              }
+            ]
+          },
+          "logo": {
+            "elementId": "LBsgdC8mR59zYYxX",
+            "locatorId": "PBCh0Yvjmr11PMnC-LBsgdC8mR59zYYxX",
+            "elementType": "text",
+            "layer": 7,
+            "geometry": {
+              "x": 43.385,
+              "y": 26.546,
+              "width": 115.608,
+              "height": 58.465
+            },
+            "opacity": 1,
+            "editableContent": false,
+            "textFormatting": [
+              {
+                "fontSize": 48.81342199291694,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#085057",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFdJt8dAY0,0"
+              }
+            ]
+          }
+        }
+      },
+      "scenario-comparison": {
+        "page": "PBDMz1z7CzB004c2",
+        "slots": {
+          "header": {
+            "elementId": "LBYVSfCk0Q7L9CSC",
+            "locatorId": "PBDMz1z7CzB004c2-LBYVSfCk0Q7L9CSC",
+            "elementType": "shape",
+            "layer": 0,
+            "geometry": {
+              "x": -55.545,
+              "y": -201.726,
+              "width": 1191.09,
+              "height": 333.433
+            },
+            "opacity": 1,
+            "editableContent": false
+          },
+          "decoration": {
+            "elementId": "LBKcdGWbdmHRNsRz",
+            "locatorId": "PBDMz1z7CzB004c2-LBKcdGWbdmHRNsRz",
+            "elementType": "rect",
+            "layer": 1,
+            "geometry": {
+              "x": 0,
+              "y": -848.354,
+              "width": 1080,
+              "height": 1080
+            },
+            "opacity": 0.37,
+            "editableContent": false
+          },
+          "card": {
+            "elementId": "LBScmzwNXkRcNcty",
+            "locatorId": "PBDMz1z7CzB004c2-LBScmzwNXkRcNcty",
+            "elementType": "shape",
+            "layer": 2,
+            "geometry": {
+              "x": 43.385,
+              "y": 143.443,
+              "width": 993.23,
+              "height": 1098.557
+            },
+            "opacity": 1,
+            "editableContent": false
+          },
+          "image_1": {
+            "elementId": "LBTYvcDb3cZ0VzT6",
+            "locatorId": "PBDMz1z7CzB004c2-LBTYvcDb3cZ0VzT6",
+            "elementType": "shape",
+            "layer": 3,
+            "geometry": {
+              "x": 91.77,
+              "y": 194.649,
+              "width": 462.458,
+              "height": 464.237
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "mediaId": null,
+            "frameEmpty": true
+          },
+          "image_2": {
+            "elementId": "LBV0RWkzBy1l4RVY",
+            "locatorId": "PBDMz1z7CzB004c2-LBV0RWkzBy1l4RVY",
+            "elementType": "shape",
+            "layer": 4,
+            "geometry": {
+              "x": 91.77,
+              "y": 721.887,
+              "width": 462.458,
+              "height": 464.237
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "mediaId": null,
+            "frameEmpty": true
+          },
+          "body_1": {
+            "elementId": "LBZvJxdPRtY1nWsg",
+            "locatorId": "PBDMz1z7CzB004c2-LBZvJxdPRtY1nWsg",
+            "elementType": "text",
+            "layer": 5,
+            "geometry": {
+              "x": 576.265,
+              "y": 207.693,
+              "width": 430.55,
+              "height": 308.554
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "textFormatting": [
+              {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              },
+              {
+                "fontSize": 32.2319,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#fa5903",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            ]
+          },
+          "divider_1": {
+            "elementId": "LBNLnlYSpXtpXgtx",
+            "locatorId": "PBDMz1z7CzB004c2-LBNLnlYSpXtpXgtx",
+            "elementType": "line",
+            "layer": 6,
+            "geometry": {
+              "x": 576.265,
+              "y": 542.39,
+              "width": 290.449,
+              "height": 6
+            },
+            "opacity": 1,
+            "editableContent": false
+          },
+          "body_2": {
+            "elementId": "LBPsJgg5S0SSJLLQ",
+            "locatorId": "PBDMz1z7CzB004c2-LBPsJgg5S0SSJLLQ",
+            "elementType": "text",
+            "layer": 7,
+            "geometry": {
+              "x": 576.265,
+              "y": 721.887,
+              "width": 430.55,
+              "height": 353.554
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "textFormatting": [
+              {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              },
+              {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#fa5903",
+                "textAlign": "start",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            ]
+          },
+          "divider_2": {
+            "elementId": "LBscTNy4FHbPr3Vm",
+            "locatorId": "PBDMz1z7CzB004c2-LBscTNy4FHbPr3Vm",
+            "elementType": "line",
+            "layer": 8,
+            "geometry": {
+              "x": 576.265,
+              "y": 1101.44,
+              "width": 290.449,
+              "height": 6
+            },
+            "opacity": 1,
+            "editableContent": false
+          },
+          "logo": {
+            "elementId": "LB7zBjwJ85YRfsYb",
+            "locatorId": "PBDMz1z7CzB004c2-LB7zBjwJ85YRfsYb",
+            "elementType": "text",
+            "layer": 9,
+            "geometry": {
+              "x": 43.385,
+              "y": 26.546,
+              "width": 115.608,
+              "height": 58.465
+            },
+            "opacity": 1,
+            "editableContent": false,
+            "textFormatting": [
+              {
+                "fontSize": 48.81342199291694,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#085057",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFdJt8dAY0,0"
+              }
+            ]
+          }
+        }
+      },
+      "closing-warning": {
+        "page": "PBTS9lwv0Z9ZjmGK",
+        "slots": {
+          "decoration": {
+            "elementId": "LBsVT1skKskWgd1D",
+            "locatorId": "PBTS9lwv0Z9ZjmGK-LBsVT1skKskWgd1D",
+            "elementType": "rect",
+            "layer": 0,
+            "geometry": {
+              "x": -11.07,
+              "y": 1122.301,
+              "width": 1102.141,
+              "height": 1102.141
+            },
+            "opacity": 0.37,
+            "editableContent": false
+          },
+          "image": {
+            "elementId": "LBSHRNPf2SbRzTRc",
+            "locatorId": "PBTS9lwv0Z9ZjmGK-LBSHRNPf2SbRzTRc",
+            "elementType": "shape",
+            "layer": 1,
+            "geometry": {
+              "x": -11.07,
+              "y": 0,
+              "width": 1102.141,
+              "height": 1007.693
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "mediaId": null,
+            "frameEmpty": true
+          },
+          "card": {
+            "elementId": "LBfxNtML2516fWjx",
+            "locatorId": "PBTS9lwv0Z9ZjmGK-LBfxNtML2516fWjx",
+            "elementType": "shape",
+            "layer": 2,
+            "geometry": {
+              "x": 38.527,
+              "y": 789.014,
+              "width": 1009.82,
+              "height": 452.986
+            },
+            "opacity": 1,
+            "editableContent": false
+          },
+          "callout_panel": {
+            "elementId": "LBxbCPYNpF2P41W8",
+            "locatorId": "PBTS9lwv0Z9ZjmGK-LBxbCPYNpF2P41W8",
+            "elementType": "shape",
+            "layer": 3,
+            "geometry": {
+              "x": 92.45,
+              "y": 1191.106,
+              "width": 908.85,
+              "height": 101.787
+            },
+            "opacity": 1,
+            "editableContent": false
+          },
+          "body": {
+            "elementId": "LBLyc3jG57NrqlLz",
+            "locatorId": "PBTS9lwv0Z9ZjmGK-LBLyc3jG57NrqlLz",
+            "elementType": "text",
+            "layer": 4,
+            "geometry": {
+              "x": 60.804,
+              "y": 981.262,
+              "width": 965.267,
+              "height": 173.554
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "textFormatting": [
+              {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              },
+              {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#fa5903",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              },
+              {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              },
+              {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#fa5903",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              },
+              {
+                "fontSize": 32.2319,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#000000",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            ]
+          },
+          "divider": {
+            "elementId": "LBHzmRSVxWJK414k",
+            "locatorId": "PBTS9lwv0Z9ZjmGK-LBHzmRSVxWJK414k",
+            "elementType": "line",
+            "layer": 5,
+            "geometry": {
+              "x": 60.804,
+              "y": 948.384,
+              "width": 965.267,
+              "height": 19.4
+            },
+            "opacity": 1,
+            "editableContent": false
+          },
+          "headline": {
+            "elementId": "LBDXQ5ZN5BsdVsTg",
+            "locatorId": "PBTS9lwv0Z9ZjmGK-LBDXQ5ZN5BsdVsTg",
+            "elementType": "text",
+            "layer": 6,
+            "geometry": {
+              "x": 24.867,
+              "y": 817.029,
+              "width": 1030.267,
+              "height": 124.023
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "textFormatting": [
+              {
+                "fontSize": 56.956834824576426,
+                "fontWeight": "normal",
+                "fontStyle": "normal",
+                "color": "#fa5903",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.01,
+                "letterSpacing": 0,
+                "fontRef": "YACgEcnJpjs,0"
+              }
+            ]
+          },
+          "logo": {
+            "elementId": "LBwklmnYBCJGxdkD",
+            "locatorId": "PBTS9lwv0Z9ZjmGK-LBwklmnYBCJGxdkD",
+            "elementType": "text",
+            "layer": 7,
+            "geometry": {
+              "x": 43.385,
+              "y": 26.546,
+              "width": 115.608,
+              "height": 58.465
+            },
+            "opacity": 1,
+            "editableContent": false,
+            "textFormatting": [
+              {
+                "fontSize": 48.81342199291694,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#085057",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFdJt8dAY0,0"
+              }
+            ]
+          },
+          "callout": {
+            "elementId": "LBLf0Vr54mr3TNxk",
+            "locatorId": "PBTS9lwv0Z9ZjmGK-LBLf0Vr54mr3TNxk",
+            "elementType": "text",
+            "layer": 8,
+            "geometry": {
+              "x": 121.686,
+              "y": 1205.791,
+              "width": 836.629,
+              "height": 72.413
+            },
+            "opacity": 1,
+            "editableContent": true,
+            "textFormatting": [
+              {
+                "fontSize": 27.9364,
+                "fontWeight": "bold",
+                "fontStyle": "normal",
+                "color": "#ffffff",
+                "textAlign": "center",
+                "decoration": "none",
+                "strikethrough": "none",
+                "link": "",
+                "listMarker": "none",
+                "listLevel": 0,
+                "lineHeight": 1.4,
+                "letterSpacing": 0,
+                "fontRef": "YAFcfrglpVA,0"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "schemas": {
+    "status": "proposed_executable_contract",
+    "content": "schemas/content.schema.json",
+    "design": "schemas/design.schema.json",
+    "examples": {
+      "content": {
+        "topic": "Federal Reserve Interest Rate",
+        "category": "BREAKING NEWS",
+        "contentType": "market_analysis",
+        "language": "id-ID",
+        "headline": "The Fed Umumkan Suku Bunga Dini Hari Nanti.",
+        "subheadline": "Sinyal Hijau atau Merah untuk Gold?",
+        "publicationStatus": "draft",
+        "sections": [
+          {
+            "role": "context",
+            "body": "Dini hari nanti, 29 Oktober pukul 01.00 WIB,\nThe Fed akan mengunmumkan keputusan suku bunga AS.\nSetelah bulan lalu menaikan bunga ke 3,75-4,00%. kali ini market memperkirakan The Fed akan mempertahankannya.\nBahkan peluang suku bunga tetap mencapai 92,8%.\nTapi, meskipun bunga tidak berubah, Gold belum tentu bergerak tenang."
+          },
+          {
+            "role": "market_driver",
+            "body": "Karena market bukan cuma menunggu keputusan suku bunganya, tapi juga mencari petunjuk apakah The Fed masih akan menaikkan bunga pada desember nanti. Petunjuk ini bisa muncul dari pernyataan The Fed dan konferensi pers pukul \n01.30 WIB!"
+          },
+          {
+            "role": "scenario",
+            "body": "Kalau The Fed memberi sinyal suku bunga masih berpeluang naik lagi, DXY dan Yield AS bisa menguat. Efeknya, Gold berpotensi tertekan atau melanjutkan koreksi!"
+          },
+          {
+            "role": "scenario",
+            "body": "Sebaliknya, kalau The Fed memberi sinyal kenaikan suku bunga berikutnya belum diperlukan, DXY dan yield bisa melemah.\nEfeknya, Gold berpeluang rebound atau melanjutkan kenaikkan!"
+          },
+          {
+            "role": "warning",
+            "body": "JANGAN BURU-BURU \nENTRY SAAT THE FED RILIS!\nPukul 01.00 WIB, cek dulu keputusan suku bunganya dan bandingkan dengan perkiraan market. Lalu pukul 01.30 WIB, perhatikan pernyataan Ketua The Fed sambil memantu reaksi DXY, Yield AS, dan price action Gold!\nJangan langsung mengejar candle pertama. Tunggu arah harga lebih jelas dan tetap gunakan stoploss sesuai trading plan."
+          }
+        ],
+        "sources": [
+          {
+            "id": "source-01",
+            "publisher": "Detik.com",
+            "verificationStatus": "unverified_reference"
+          }
+        ]
+      },
+      "design": {
+        "platform": "instagram",
+        "canvas": "instagram.portrait",
+        "designSystemVersion": "1.1-draft",
+        "publicationStatus": "draft",
+        "slides": [
+          {
+            "id": "slide-01",
+            "role": "cover",
+            "layout": "breaking-news",
+            "slots": {
+              "hero_image": {
+                "type": "image",
+                "value": "breaking-news-hero_image"
+              },
+              "category": {
+                "type": "text",
+                "value": "BREAKING NEWS"
+              },
+              "headline": {
+                "type": "text",
+                "value": "The Fed Umumkan Suku Bunga Dini Hari Nanti."
+              },
+              "source": {
+                "type": "text",
+                "value": "Sumber : Detik.com"
+              },
+              "subheadline": {
+                "type": "text",
+                "value": "Sinyal Hijau atau Merah untuk Gold?"
+              }
+            }
+          },
+          {
+            "id": "slide-02",
+            "role": "context",
+            "layout": "editorial-content",
+            "slots": {
+              "image_1": {
+                "type": "image",
+                "value": "editorial-content-image_1"
+              },
+              "section_headline": {
+                "type": "text",
+                "value": "Dini hari nanti, 29 Oktober pukul 01.00 WIB,"
+              },
+              "body_1": {
+                "type": "rich-text",
+                "value": [
+                  {
+                    "text": "The Fed akan mengunmumkan keputusan suku bunga AS.\nSetelah bulan lalu menaikan bunga ke ",
+                    "style": {
+                      "color": "#000000",
+                      "weight": "normal",
+                      "style": "normal"
+                    }
+                  },
+                  {
+                    "text": "3,75-4,00%",
+                    "style": {
+                      "color": "#000000",
+                      "weight": "bold",
+                      "style": "normal"
+                    }
+                  },
+                  {
+                    "text": ". kali ini market memperkirakan The Fed akan mempertahankannya.",
+                    "style": {
+                      "color": "#000000",
+                      "weight": "normal",
+                      "style": "normal"
+                    }
+                  }
+                ]
+              },
+              "body_2": {
+                "type": "rich-text",
+                "value": [
+                  {
+                    "text": "Bahkan peluang suku bunga tetap mencapai 92,8%.\nTapi, meskipun bunga tidak berubah, Gold belum tentu bergerak tenang.",
+                    "style": {
+                      "color": "#000000",
+                      "weight": "normal",
+                      "style": "normal"
+                    }
+                  }
+                ]
+              },
+              "image_2": {
+                "type": "image",
+                "value": "editorial-content-image_2"
+              }
+            }
+          },
+          {
+            "id": "slide-03",
+            "role": "market_driver",
+            "layout": "image-overlay",
+            "slots": {
+              "image": {
+                "type": "image",
+                "value": "image-overlay-image"
+              },
+              "body": {
+                "type": "rich-text",
+                "value": [
+                  {
+                    "text": "Karena market bukan cuma menunggu keputusan suku bunganya, tapi juga mencari petunjuk ",
+                    "style": {
+                      "color": "#000000",
+                      "weight": "normal",
+                      "style": "normal"
+                    }
+                  },
+                  {
+                    "text": "apakah The Fed masih akan menaikkan bunga pada desember nanti.",
+                    "style": {
+                      "color": "#fa5903",
+                      "weight": "bold",
+                      "style": "normal"
+                    }
+                  },
+                  {
+                    "text": " Petunjuk ini bisa muncul dari pernyataan The Fed dan konferensi pers pukul \n",
+                    "style": {
+                      "color": "#000000",
+                      "weight": "normal",
+                      "style": "normal"
+                    }
+                  },
+                  {
+                    "text": "01.30 WIB!",
+                    "style": {
+                      "color": "#fa5903",
+                      "weight": "bold",
+                      "style": "normal"
+                    }
+                  }
+                ]
+              },
+              "callout": {
+                "type": "text",
+                "value": "Nah, dari sinilah arah USD dan Gold bisa mulai berubah"
+              }
+            }
+          },
+          {
+            "id": "slide-04",
+            "role": "comparison",
+            "layout": "scenario-comparison",
+            "slots": {
+              "image_1": {
+                "type": "image",
+                "value": "scenario-comparison-image_1"
+              },
+              "image_2": {
+                "type": "image",
+                "value": "scenario-comparison-image_2"
+              },
+              "body_1": {
+                "type": "rich-text",
+                "value": [
+                  {
+                    "text": "Kalau The Fed memberi sinyal suku bunga masih berpeluang naik lagi, DXY dan Yield AS bisa menguat. Efeknya, ",
+                    "style": {
+                      "color": "#000000",
+                      "weight": "normal",
+                      "style": "normal"
+                    }
+                  },
+                  {
+                    "text": "Gold berpotensi tertekan atau melanjutkan koreksi!",
+                    "style": {
+                      "color": "#fa5903",
+                      "weight": "bold",
+                      "style": "normal"
+                    }
+                  }
+                ]
+              },
+              "body_2": {
+                "type": "rich-text",
+                "value": [
+                  {
+                    "text": "Sebaliknya, kalau The Fed memberi sinyal kenaikan suku bunga berikutnya belum diperlukan, DXY dan yield bisa melemah.\nEfeknya, ",
+                    "style": {
+                      "color": "#000000",
+                      "weight": "normal",
+                      "style": "normal"
+                    }
+                  },
+                  {
+                    "text": "Gold berpeluang rebound atau melanjutkan kenaikkan!",
+                    "style": {
+                      "color": "#fa5903",
+                      "weight": "normal",
+                      "style": "normal"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": "slide-05",
+            "role": "closing",
+            "layout": "closing-warning",
+            "slots": {
+              "image": {
+                "type": "image",
+                "value": "closing-warning-image"
+              },
+              "body": {
+                "type": "rich-text",
+                "value": [
+                  {
+                    "text": "Pukul ",
+                    "style": {
+                      "color": "#000000",
+                      "weight": "normal",
+                      "style": "normal"
+                    }
+                  },
+                  {
+                    "text": "01.00 WIB",
+                    "style": {
+                      "color": "#fa5903",
+                      "weight": "normal",
+                      "style": "normal"
+                    }
+                  },
+                  {
+                    "text": ", cek dulu keputusan suku bunganya dan bandingkan dengan perkiraan market. Lalu pukul ",
+                    "style": {
+                      "color": "#000000",
+                      "weight": "normal",
+                      "style": "normal"
+                    }
+                  },
+                  {
+                    "text": "01.30 WIB",
+                    "style": {
+                      "color": "#fa5903",
+                      "weight": "normal",
+                      "style": "normal"
+                    }
+                  },
+                  {
+                    "text": ", perhatikan pernyataan Ketua The Fed sambil memantu reaksi DXY, Yield AS, dan price action Gold!",
+                    "style": {
+                      "color": "#000000",
+                      "weight": "normal",
+                      "style": "normal"
+                    }
+                  }
+                ]
+              },
+              "headline": {
+                "type": "text",
+                "value": "JANGAN BURU-BURU \nENTRY SAAT THE FED RILIS!"
+              },
+              "callout": {
+                "type": "text",
+                "value": "Jangan langsung mengejar candle pertama. Tunggu arah harga lebih jelas dan tetap gunakan stoploss sesuai trading plan."
+              }
+            }
+          }
+        ],
+        "assets": {
+          "breaking-news-hero_image": {
+            "kind": "canva-reference",
+            "mediaId": "MAHcN5T8dRo",
+            "sourceLocator": "PBst5XxHb568nGK3-LB7R3J7L2NtCJdSb",
+            "licenseStatus": "not_verified",
+            "publishable": false
+          },
+          "editorial-content-image_1": {
+            "kind": "empty-frame",
+            "mediaId": null,
+            "sourceLocator": "PBDlgSQkGScPH5jl-LBMHMMC5jScrNxPF",
+            "licenseStatus": "not_verified",
+            "publishable": false
+          },
+          "editorial-content-image_2": {
+            "kind": "empty-frame",
+            "mediaId": null,
+            "sourceLocator": "PBDlgSQkGScPH5jl-LBHXHFgQcqXdJsDL",
+            "licenseStatus": "not_verified",
+            "publishable": false
+          },
+          "image-overlay-image": {
+            "kind": "canva-reference",
+            "mediaId": "MAHcT0Qhdjs",
+            "sourceLocator": "PBCh0Yvjmr11PMnC-LBWrQ0FJ1WctTZjf",
+            "licenseStatus": "not_verified",
+            "publishable": false
+          },
+          "scenario-comparison-image_1": {
+            "kind": "empty-frame",
+            "mediaId": null,
+            "sourceLocator": "PBDMz1z7CzB004c2-LBTYvcDb3cZ0VzT6",
+            "licenseStatus": "not_verified",
+            "publishable": false
+          },
+          "scenario-comparison-image_2": {
+            "kind": "empty-frame",
+            "mediaId": null,
+            "sourceLocator": "PBDMz1z7CzB004c2-LBV0RWkzBy1l4RVY",
+            "licenseStatus": "not_verified",
+            "publishable": false
+          },
+          "closing-warning-image": {
+            "kind": "empty-frame",
+            "mediaId": null,
+            "sourceLocator": "PBTS9lwv0Z9ZjmGK-LBSHRNPf2SbRzTRc",
+            "licenseStatus": "not_verified",
+            "publishable": false
+          }
+        }
+      }
+    }
+  },
+  "rules": {
+    "layout-selection": {
+      "status": "proposed",
+      "eligibleLayouts": [
+        "breaking-news",
+        "editorial-content",
+        "image-overlay",
+        "scenario-comparison",
+        "closing-warning"
+      ],
+      "referenceOnly": [
+        "split-editorial",
+        "framed-editorial",
+        "floating-panel",
+        "breaking-news-skeleton"
+      ],
+      "priority": [
+        "role match",
+        "content fit",
+        "available relevant media",
+        "visual continuity"
+      ],
+      "byRole": {
+        "cover": [
+          "breaking-news"
+        ],
+        "context": [
+          "editorial-content"
+        ],
+        "key_data": [
+          "editorial-content"
+        ],
+        "market_driver": [
+          "image-overlay",
+          "editorial-content"
+        ],
+        "comparison": [
+          "scenario-comparison"
+        ],
+        "closing": [
+          "closing-warning"
+        ]
+      },
+      "allowUnregisteredLayout": false,
+      "allowRepetition": true,
+      "rule": "Breaking News is only the mapped cover composition; use a truthful category label. Historical cover alternatives are not directly editable until recreated/registered. No PowerPoint production layout yet."
+    },
+    "content-rules": {
+      "status": "proposed",
+      "requireSource": true,
+      "allowUserInput": true,
+      "allowWebResearch": true,
+      "preferPrimarySource": true,
+      "verifyEventDate": true,
+      "allowFabricatedData": false,
+      "allowGuaranteedPredictions": false,
+      "distinguishActualAndForecast": true,
+      "requirePeriodAndUnits": true,
+      "oneMainIdeaPerSlide": true,
+      "requireCover": true,
+      "requireClosing": true,
+      "minimumSlides": 2,
+      "rule": "Reference wording is historical illustrative content, not current fact. Independently verify all news, data and time before publication; preserve conditional language."
+    },
+    "validation": {
+      "status": "proposed",
+      "checks": [
+        {
+          "id": "schema",
+          "method": "Validate payload schemas; unique slide IDs; registered layout and required slots."
+        },
+        {
+          "id": "sources",
+          "method": "Verify claims, data sourceIds and periods; confirm asset provenance."
+        },
+        {
+          "id": "layout",
+          "method": "Compare copy's geometry, layer order, and native element types; respect intentional overlaps and off-canvas decoration."
+        },
+        {
+          "id": "text",
+          "method": "Inspect rendered text; shorten before size changes; preserve rich text, contrast and intended alignment."
+        },
+        {
+          "id": "images",
+          "method": "Check crop, relevance, attribution and empty frames."
+        },
+        {
+          "id": "canva",
+          "method": "Check original unchanged, copy editable, correct page count and actual edit link."
+        }
+      ],
+      "onFailure": "Attempt text or content correction; if geometry, license, font or locator unresolved report blocker. Never call unverified output final.",
+      "maximumRetries": 2,
+      "automatedVisualValidation": false
+    }
+  },
+  "pending": [
+    "official logo and approved asset files",
+    "verify Canva font name references",
+    "copy/rebind/populate and visual QA end-to-end",
+    "media licenses and filled frames",
+    "PowerPoint layouts",
+    "editorial policy approval"
+  ]
+}</script><script>(()=>{const json=JSON.stringify(JSON.parse(document.querySelector('#design-system-data').textContent),null,2);document.querySelector('#json-preview').textContent=json;document.querySelector('#copy-json').addEventListener('click',async()=>{const status=document.querySelector('#copy-status');try{await navigator.clipboard.writeText(json);status.textContent='JSON tersalin.'}catch{status.textContent='Clipboard tidak tersedia; gunakan Unduh JSON.'}});document.querySelector('#download-json').addEventListener('click',()=>{const url=URL.createObjectURL(new Blob([json],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='design-system-summary.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});})();</script></body></html>

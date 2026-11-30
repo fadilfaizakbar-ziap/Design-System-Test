@@ -1,0 +1,46 @@
+{
+  "status": "proposed",
+  "eligibleLayouts": [
+    "breaking-news",
+    "editorial-content",
+    "image-overlay",
+    "scenario-comparison",
+    "closing-warning"
+  ],
+  "referenceOnly": [
+    "split-editorial",
+    "framed-editorial",
+    "floating-panel",
+    "breaking-news-skeleton"
+  ],
+  "priority": [
+    "role match",
+    "content fit",
+    "available relevant media",
+    "visual continuity"
+  ],
+  "byRole": {
+    "cover": [
+      "breaking-news"
+    ],
+    "context": [
+      "editorial-content"
+    ],
+    "key_data": [
+      "editorial-content"
+    ],
+    "market_driver": [
+      "image-overlay",
+      "editorial-content"
+    ],
+    "comparison": [
+      "scenario-comparison"
+    ],
+    "closing": [
+      "closing-warning"
+    ]
+  },
+  "allowUnregisteredLayout": false,
+  "allowRepetition": true,
+  "rule": "Breaking News is only the mapped cover composition; use a truthful category label. Historical cover alternatives are not directly editable until recreated/registered. No PowerPoint production layout yet."
+}

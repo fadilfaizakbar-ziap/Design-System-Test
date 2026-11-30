@@ -1,0 +1,9 @@
+{
+  "id": "body-text",
+  "status": "observed_reference_proposed_rules",
+  "styles": [
+    "bodyText",
+    "bodyTextAlt"
+  ],
+  "rule": "Respect alignment per slot; use short sentences and preserve line height; split only if needed."
+}

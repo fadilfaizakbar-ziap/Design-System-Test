@@ -1,0 +1,229 @@
+{
+  "id": "closing-warning",
+  "type": "content",
+  "name": "Closing Warning",
+  "status": "observed",
+  "page": 5,
+  "pageId": "PBTS9lwv0Z9ZjmGK",
+  "use": "Takeaway atau peringatan risiko",
+  "regions": [
+    {
+      "id": "decoration",
+      "x": -11.07,
+      "y": 1122.301,
+      "width": 1102.141,
+      "height": 1102.141,
+      "layer": 0,
+      "opacity": 0.37,
+      "type": "rect",
+      "visual": "decoration",
+      "locatorId": "PBTS9lwv0Z9ZjmGK-LBsVT1skKskWgd1D"
+    },
+    {
+      "id": "image",
+      "x": -11.07,
+      "y": 0,
+      "width": 1102.141,
+      "height": 1007.693,
+      "layer": 1,
+      "opacity": 1,
+      "type": "shape",
+      "visual": "photo",
+      "locatorId": "PBTS9lwv0Z9ZjmGK-LBSHRNPf2SbRzTRc"
+    },
+    {
+      "id": "card",
+      "x": 38.527,
+      "y": 789.014,
+      "width": 1009.82,
+      "height": 452.986,
+      "layer": 2,
+      "opacity": 1,
+      "type": "shape",
+      "visual": "card",
+      "locatorId": "PBTS9lwv0Z9ZjmGK-LBfxNtML2516fWjx"
+    },
+    {
+      "id": "callout_panel",
+      "x": 92.45,
+      "y": 1191.106,
+      "width": 908.85,
+      "height": 101.787,
+      "layer": 3,
+      "opacity": 1,
+      "type": "shape",
+      "visual": "orange",
+      "locatorId": "PBTS9lwv0Z9ZjmGK-LBxbCPYNpF2P41W8"
+    },
+    {
+      "id": "body",
+      "x": 60.804,
+      "y": 981.262,
+      "width": 965.267,
+      "height": 173.554,
+      "layer": 4,
+      "opacity": 1,
+      "type": "text",
+      "visual": "text",
+      "locatorId": "PBTS9lwv0Z9ZjmGK-LBLyc3jG57NrqlLz"
+    },
+    {
+      "id": "divider",
+      "x": 60.804,
+      "y": 948.384,
+      "width": 965.267,
+      "height": 19.4,
+      "layer": 5,
+      "opacity": 1,
+      "type": "line",
+      "visual": "teal",
+      "locatorId": "PBTS9lwv0Z9ZjmGK-LBHzmRSVxWJK414k"
+    },
+    {
+      "id": "headline",
+      "x": 24.867,
+      "y": 817.029,
+      "width": 1030.267,
+      "height": 124.023,
+      "layer": 6,
+      "opacity": 1,
+      "type": "text",
+      "visual": "orangeText",
+      "locatorId": "PBTS9lwv0Z9ZjmGK-LBDXQ5ZN5BsdVsTg"
+    },
+    {
+      "id": "logo",
+      "x": 43.385,
+      "y": 26.546,
+      "width": 115.608,
+      "height": 58.465,
+      "layer": 7,
+      "opacity": 1,
+      "type": "text",
+      "visual": "tealText",
+      "locatorId": "PBTS9lwv0Z9ZjmGK-LBwklmnYBCJGxdkD"
+    },
+    {
+      "id": "callout",
+      "x": 121.686,
+      "y": 1205.791,
+      "width": 836.629,
+      "height": 72.413,
+      "layer": 8,
+      "opacity": 1,
+      "type": "text",
+      "visual": "text",
+      "locatorId": "PBTS9lwv0Z9ZjmGK-LBLf0Vr54mr3TNxk"
+    }
+  ],
+  "platform": "instagram",
+  "canvas": "instagram.portrait",
+  "slotDefinitions": {
+    "status": "observed_mapping_proposed_constraints",
+    "slots": {
+      "image": {
+        "type": "image",
+        "required": true,
+        "geometry": {
+          "x": -11.07,
+          "y": 0,
+          "width": 1102.141,
+          "height": 1007.693
+        },
+        "fit": "cover",
+        "preserveCrop": true
+      },
+      "body": {
+        "type": "rich-text",
+        "required": true,
+        "geometry": {
+          "x": 60.804,
+          "y": 981.262,
+          "width": 965.267,
+          "height": 173.554
+        },
+        "observedCharacters": 207,
+        "fitPolicy": "rewrite then inspect; preserve font and frame",
+        "formatting": {
+          "fontSize": 32.2319,
+          "fontWeight": "normal",
+          "fontStyle": "normal",
+          "color": "#000000",
+          "textAlign": "center",
+          "decoration": "none",
+          "strikethrough": "none",
+          "link": "",
+          "listMarker": "none",
+          "listLevel": 0,
+          "lineHeight": 1.4,
+          "letterSpacing": 0,
+          "fontRef": "YAFcfrglpVA,0"
+        }
+      },
+      "headline": {
+        "type": "text",
+        "required": true,
+        "geometry": {
+          "x": 24.867,
+          "y": 817.029,
+          "width": 1030.267,
+          "height": 124.023
+        },
+        "observedCharacters": 43,
+        "fitPolicy": "rewrite then inspect; preserve font and frame",
+        "formatting": {
+          "fontSize": 56.956834824576426,
+          "fontWeight": "normal",
+          "fontStyle": "normal",
+          "color": "#fa5903",
+          "textAlign": "center",
+          "decoration": "none",
+          "strikethrough": "none",
+          "link": "",
+          "listMarker": "none",
+          "listLevel": 0,
+          "lineHeight": 1.01,
+          "letterSpacing": 0,
+          "fontRef": "YACgEcnJpjs,0"
+        }
+      },
+      "logo": {
+        "type": "text",
+        "required": false,
+        "preservePlaceholder": true,
+        "notes": "Logo resmi belum tersedia; jangan mengarang aset."
+      },
+      "callout": {
+        "type": "text",
+        "required": true,
+        "geometry": {
+          "x": 121.686,
+          "y": 1205.791,
+          "width": 836.629,
+          "height": 72.413
+        },
+        "observedCharacters": 118,
+        "fitPolicy": "rewrite then inspect; preserve font and frame",
+        "formatting": {
+          "fontSize": 27.9364,
+          "fontWeight": "bold",
+          "fontStyle": "normal",
+          "color": "#ffffff",
+          "textAlign": "center",
+          "decoration": "none",
+          "strikethrough": "none",
+          "link": "",
+          "listMarker": "none",
+          "listLevel": 0,
+          "lineHeight": 1.4,
+          "letterSpacing": 0,
+          "fontRef": "YAFcfrglpVA,0"
+        }
+      }
+    }
+  },
+  "implementationStatus": "reference_mapped_copy_rebind_required",
+  "role": "closing",
+  "referenceDesignId": "DAHcB7uLF8Y",
+  "preserveStaticLayers": true
+}

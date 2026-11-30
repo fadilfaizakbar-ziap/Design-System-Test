@@ -1,0 +1,30 @@
+{
+  "id": "breaking-news-skeleton",
+  "type": "cover",
+  "name": "Breaking News · awal",
+  "status": "historical",
+  "page": 5,
+  "pageId": "PBsWRdCMZYNnzlpY",
+  "use": "Kerangka breaking news awal",
+  "regions": [
+    {
+      "id": "content",
+      "x": 0,
+      "y": 818,
+      "width": 1080,
+      "height": 532,
+      "visual": "teal"
+    },
+    {
+      "id": "category",
+      "x": 82,
+      "y": 748,
+      "width": 585,
+      "height": 139,
+      "visual": "orange"
+    }
+  ],
+  "implementationStatus": "reference_only_not_live",
+  "platform": "instagram",
+  "canvas": "instagram.portrait"
+}

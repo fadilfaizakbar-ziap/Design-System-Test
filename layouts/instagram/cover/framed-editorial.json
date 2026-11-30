@@ -1,0 +1,46 @@
+{
+  "id": "framed-editorial",
+  "type": "cover",
+  "name": "Framed Editorial",
+  "status": "historical",
+  "page": 3,
+  "pageId": "PBn95Mm0vXBPm38F",
+  "use": "Foto landscape, berita umum",
+  "regions": [
+    {
+      "id": "header",
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 132,
+      "visual": "white"
+    },
+    {
+      "id": "background",
+      "x": 0,
+      "y": 132,
+      "width": 1080,
+      "height": 1218,
+      "visual": "orange"
+    },
+    {
+      "id": "content",
+      "x": 80,
+      "y": 825,
+      "width": 920,
+      "height": 379,
+      "visual": "teal"
+    },
+    {
+      "id": "image",
+      "x": 80,
+      "y": 197,
+      "width": 920,
+      "height": 640,
+      "visual": "photo"
+    }
+  ],
+  "implementationStatus": "reference_only_not_live",
+  "platform": "instagram",
+  "canvas": "instagram.portrait"
+}

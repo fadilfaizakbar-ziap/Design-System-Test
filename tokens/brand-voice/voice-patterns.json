@@ -1,0 +1,36 @@
+{
+  "status": "observed_style_proposed_policy",
+  "patterns": [
+    {
+      "role": "hook",
+      "structure": "event + relevant timing + reader question",
+      "example": "Sinyal Hijau atau Merah untuk Gold?"
+    },
+    {
+      "role": "context",
+      "structure": "waktu + keputusan sebelumnya + ekspektasi"
+    },
+    {
+      "role": "transition",
+      "structure": "Nah, dari sinilah + implikasi",
+      "example": "Nah, dari sinilah arah USD dan Gold bisa mulai berubah"
+    },
+    {
+      "role": "conditional",
+      "structure": "Kalau [kondisi], [dampak awal]. Efeknya, [implikasi bersyarat]."
+    },
+    {
+      "role": "contrast",
+      "structure": "Sebaliknya, kalau [kondisi alternatif], [dampak]."
+    },
+    {
+      "role": "takeaway",
+      "structure": "peringatan singkat + hal yang perlu diamati + pengelolaan risiko"
+    }
+  ],
+  "avoid": [
+    "clickbait menyesatkan",
+    "prediksi pasti",
+    "CTA menjanjikan profit"
+  ]
+}

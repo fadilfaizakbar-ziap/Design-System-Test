@@ -1,0 +1,5 @@
+{
+  "id": "chart",
+  "status": "proposed_no_chart_master",
+  "rule": "Use only verified data with units/period/source, prefer native editable chart when available. No chart layout is approved yet."
+}

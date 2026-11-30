@@ -1,0 +1,7 @@
+{
+  "id": "logo",
+  "status": "pending_official_asset",
+  "observed": "Logo text placeholder on slides 2–5",
+  "style": "logoPlaceholder",
+  "rule": "Preserve placeholder; don't invent logo. Cover has no logo in reference."
+}

@@ -1,0 +1,190 @@
+{
+  "id": "image-overlay",
+  "type": "content",
+  "name": "Image Overlay",
+  "status": "observed",
+  "page": 3,
+  "pageId": "PBCh0Yvjmr11PMnC",
+  "use": "Market driver dan visual dominan",
+  "regions": [
+    {
+      "id": "header",
+      "x": -55.545,
+      "y": -201.726,
+      "width": 1191.09,
+      "height": 333.433,
+      "layer": 0,
+      "opacity": 1,
+      "type": "shape",
+      "visual": "decoration",
+      "locatorId": "PBCh0Yvjmr11PMnC-LBx80l7qzGTdFr2K"
+    },
+    {
+      "id": "decoration",
+      "x": -11.07,
+      "y": -808.734,
+      "width": 1102.141,
+      "height": 1102.141,
+      "layer": 1,
+      "opacity": 0.37,
+      "type": "rect",
+      "visual": "decoration",
+      "locatorId": "PBCh0Yvjmr11PMnC-LBgBbrBCq96lDJz8"
+    },
+    {
+      "id": "image",
+      "x": 0,
+      "y": 358.483,
+      "width": 1080,
+      "height": 1023.247,
+      "layer": 2,
+      "opacity": 1,
+      "type": "shape",
+      "visual": "photo",
+      "locatorId": "PBCh0Yvjmr11PMnC-LBWrQ0FJ1WctTZjf"
+    },
+    {
+      "id": "card",
+      "x": 36.012,
+      "y": 197.047,
+      "width": 1009.82,
+      "height": 296.345,
+      "layer": 3,
+      "opacity": 1,
+      "type": "shape",
+      "visual": "card",
+      "locatorId": "PBCh0Yvjmr11PMnC-LBzrb73Tf8fxHcpm"
+    },
+    {
+      "id": "callout_panel",
+      "x": 93.253,
+      "y": 473.329,
+      "width": 908.85,
+      "height": 55.751,
+      "layer": 4,
+      "opacity": 1,
+      "type": "shape",
+      "visual": "orange",
+      "locatorId": "PBCh0Yvjmr11PMnC-LBmY7lSdv2Kz0LLv"
+    },
+    {
+      "id": "body",
+      "x": 61.725,
+      "y": 235.942,
+      "width": 965.267,
+      "height": 218.554,
+      "layer": 5,
+      "opacity": 1,
+      "type": "text",
+      "visual": "text",
+      "locatorId": "PBCh0Yvjmr11PMnC-LBjqpCbrWVvQrgYx"
+    },
+    {
+      "id": "callout",
+      "x": 115.678,
+      "y": 483.636,
+      "width": 864,
+      "height": 35.138,
+      "layer": 6,
+      "opacity": 1,
+      "type": "text",
+      "visual": "whiteText",
+      "locatorId": "PBCh0Yvjmr11PMnC-LB2m5nqqzQcy07CR"
+    },
+    {
+      "id": "logo",
+      "x": 43.385,
+      "y": 26.546,
+      "width": 115.608,
+      "height": 58.465,
+      "layer": 7,
+      "opacity": 1,
+      "type": "text",
+      "visual": "tealText",
+      "locatorId": "PBCh0Yvjmr11PMnC-LBsgdC8mR59zYYxX"
+    }
+  ],
+  "platform": "instagram",
+  "canvas": "instagram.portrait",
+  "slotDefinitions": {
+    "status": "observed_mapping_proposed_constraints",
+    "slots": {
+      "image": {
+        "type": "image",
+        "required": true,
+        "geometry": {
+          "x": 0,
+          "y": 358.483,
+          "width": 1080,
+          "height": 1023.247
+        },
+        "fit": "cover",
+        "preserveCrop": true
+      },
+      "body": {
+        "type": "rich-text",
+        "required": true,
+        "geometry": {
+          "x": 61.725,
+          "y": 235.942,
+          "width": 965.267,
+          "height": 218.554
+        },
+        "observedCharacters": 235,
+        "fitPolicy": "rewrite then inspect; preserve font and frame",
+        "formatting": {
+          "fontSize": 32.2319,
+          "fontWeight": "normal",
+          "fontStyle": "normal",
+          "color": "#000000",
+          "textAlign": "center",
+          "decoration": "none",
+          "strikethrough": "none",
+          "link": "",
+          "listMarker": "none",
+          "listLevel": 0,
+          "lineHeight": 1.4,
+          "letterSpacing": 0,
+          "fontRef": "YAFcfrglpVA,0"
+        }
+      },
+      "callout": {
+        "type": "text",
+        "required": true,
+        "geometry": {
+          "x": 115.678,
+          "y": 483.636,
+          "width": 864,
+          "height": 35.138
+        },
+        "observedCharacters": 54,
+        "fitPolicy": "rewrite then inspect; preserve font and frame",
+        "formatting": {
+          "fontSize": 29.308,
+          "fontWeight": "normal",
+          "fontStyle": "normal",
+          "color": "#ffffff",
+          "textAlign": "center",
+          "decoration": "none",
+          "strikethrough": "none",
+          "link": "",
+          "listMarker": "none",
+          "listLevel": 0,
+          "lineHeight": 1.4,
+          "letterSpacing": 0,
+          "fontRef": "YACgEcnJpjs,0"
+        }
+      },
+      "logo": {
+        "type": "text",
+        "required": false,
+        "preservePlaceholder": true,
+        "notes": "Logo resmi belum tersedia; jangan mengarang aset."
+      }
+    }
+  },
+  "implementationStatus": "reference_mapped_copy_rebind_required",
+  "role": "market_driver",
+  "referenceDesignId": "DAHcB7uLF8Y",
+  "preserveStaticLayers": true
+}

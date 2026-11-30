@@ -1,0 +1,226 @@
+{
+  "id": "breaking-news",
+  "type": "cover",
+  "name": "Breaking News",
+  "status": "observed",
+  "page": 1,
+  "pageId": "PBst5XxHb568nGK3",
+  "use": "Peristiwa penting dan aktual",
+  "regions": [
+    {
+      "id": "content",
+      "x": 0,
+      "y": 865.615,
+      "width": 1080,
+      "height": 484.385,
+      "layer": 0,
+      "opacity": 1,
+      "type": "shape",
+      "visual": "teal",
+      "locatorId": "PBst5XxHb568nGK3-LBFdJ081JzC2d7Z5"
+    },
+    {
+      "id": "hero_image",
+      "x": 0,
+      "y": -29.946,
+      "width": 1080,
+      "height": 895.562,
+      "layer": 1,
+      "opacity": 1,
+      "type": "shape",
+      "visual": "photo",
+      "locatorId": "PBst5XxHb568nGK3-LB7R3J7L2NtCJdSb"
+    },
+    {
+      "id": "category_panel",
+      "x": 82.345,
+      "y": 798.308,
+      "width": 585.182,
+      "height": 97.254,
+      "layer": 2,
+      "opacity": 1,
+      "type": "shape",
+      "visual": "orange",
+      "locatorId": "PBst5XxHb568nGK3-LBj6gv3gQ6W1wc0d"
+    },
+    {
+      "id": "category",
+      "x": 108,
+      "y": 806.037,
+      "width": 526.026,
+      "height": 81.795,
+      "layer": 3,
+      "opacity": 1,
+      "type": "text",
+      "visual": "whiteText",
+      "locatorId": "PBst5XxHb568nGK3-LBgc97T0dDCQvnQv"
+    },
+    {
+      "id": "headline",
+      "x": 82.345,
+      "y": 943.958,
+      "width": 807.341,
+      "height": 146.667,
+      "layer": 4,
+      "opacity": 1,
+      "type": "text",
+      "visual": "whiteText",
+      "locatorId": "PBst5XxHb568nGK3-LBRjCPGcmS5Fc4yv"
+    },
+    {
+      "id": "source",
+      "x": 82.345,
+      "y": 1253.625,
+      "width": 618.639,
+      "height": 31.667,
+      "layer": 5,
+      "opacity": 1,
+      "type": "text",
+      "visual": "whiteText",
+      "locatorId": "PBst5XxHb568nGK3-LBgVg2nC58fVfP8h"
+    },
+    {
+      "id": "subheadline",
+      "x": 82.345,
+      "y": 1107.808,
+      "width": 663.77,
+      "height": 45.587,
+      "layer": 6,
+      "opacity": 1,
+      "type": "text",
+      "visual": "whiteText",
+      "locatorId": "PBst5XxHb568nGK3-LBKkVRZ0RfNLZgHk"
+    }
+  ],
+  "platform": "instagram",
+  "canvas": "instagram.portrait",
+  "slotDefinitions": {
+    "status": "observed_mapping_proposed_constraints",
+    "slots": {
+      "hero_image": {
+        "type": "image",
+        "required": true,
+        "geometry": {
+          "x": 0,
+          "y": -29.946,
+          "width": 1080,
+          "height": 895.562
+        },
+        "fit": "cover",
+        "preserveCrop": true
+      },
+      "category": {
+        "type": "text",
+        "required": true,
+        "geometry": {
+          "x": 108,
+          "y": 806.037,
+          "width": 526.026,
+          "height": 81.795
+        },
+        "observedCharacters": 13,
+        "fitPolicy": "rewrite then inspect; preserve font and frame",
+        "formatting": {
+          "fontSize": 68.60769255337013,
+          "fontWeight": "bold",
+          "fontStyle": "italic",
+          "color": "#ffffff",
+          "textAlign": "center",
+          "decoration": "none",
+          "strikethrough": "none",
+          "link": "",
+          "listMarker": "none",
+          "listLevel": 0,
+          "lineHeight": 1.4,
+          "letterSpacing": 0,
+          "fontRef": "YAFcfrglpVA,0"
+        }
+      },
+      "headline": {
+        "type": "text",
+        "required": true,
+        "geometry": {
+          "x": 82.345,
+          "y": 943.958,
+          "width": 807.341,
+          "height": 146.667
+        },
+        "observedCharacters": 43,
+        "fitPolicy": "rewrite then inspect; preserve font and frame",
+        "formatting": {
+          "fontSize": 66.6667,
+          "fontWeight": "bold",
+          "fontStyle": "normal",
+          "color": "#ffffff",
+          "textAlign": "start",
+          "decoration": "none",
+          "strikethrough": "none",
+          "link": "",
+          "listMarker": "none",
+          "listLevel": 0,
+          "lineHeight": 1.01,
+          "letterSpacing": 0,
+          "fontRef": "YAFcfrglpVA,0"
+        }
+      },
+      "source": {
+        "type": "text",
+        "required": true,
+        "geometry": {
+          "x": 82.345,
+          "y": 1253.625,
+          "width": 618.639,
+          "height": 31.667
+        },
+        "observedCharacters": 18,
+        "fitPolicy": "rewrite then inspect; preserve font and frame",
+        "formatting": {
+          "fontSize": 26.6667,
+          "fontWeight": "normal",
+          "fontStyle": "normal",
+          "color": "#ffffff",
+          "textAlign": "start",
+          "decoration": "none",
+          "strikethrough": "none",
+          "link": "",
+          "listMarker": "none",
+          "listLevel": 0,
+          "lineHeight": 1.4,
+          "letterSpacing": 0,
+          "fontRef": "YAFcfrglpVA,0"
+        }
+      },
+      "subheadline": {
+        "type": "text",
+        "required": true,
+        "geometry": {
+          "x": 82.345,
+          "y": 1107.808,
+          "width": 663.77,
+          "height": 45.587
+        },
+        "observedCharacters": 35,
+        "fitPolicy": "rewrite then inspect; preserve font and frame",
+        "formatting": {
+          "fontSize": 38.14789936237954,
+          "fontWeight": "bold",
+          "fontStyle": "normal",
+          "color": "#ffffff",
+          "textAlign": "start",
+          "decoration": "none",
+          "strikethrough": "none",
+          "link": "",
+          "listMarker": "none",
+          "listLevel": 0,
+          "lineHeight": 1.01,
+          "letterSpacing": 0,
+          "fontRef": "YAFcfrglpVA,0"
+        }
+      }
+    }
+  },
+  "implementationStatus": "reference_mapped_copy_rebind_required",
+  "role": "cover",
+  "referenceDesignId": "DAHcB7uLF8Y",
+  "preserveStaticLayers": true
+}

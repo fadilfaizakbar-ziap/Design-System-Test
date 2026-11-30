@@ -1,0 +1,241 @@
+{
+  "id": "editorial-content",
+  "type": "content",
+  "name": "Editorial Content",
+  "status": "observed",
+  "page": 2,
+  "pageId": "PBDlgSQkGScPH5jl",
+  "use": "Konteks dan data pendukung",
+  "regions": [
+    {
+      "id": "decoration",
+      "x": 0,
+      "y": -848.354,
+      "width": 1080,
+      "height": 1080,
+      "layer": 0,
+      "opacity": 0.37,
+      "type": "rect",
+      "visual": "decoration",
+      "locatorId": "PBDlgSQkGScPH5jl-LBKLPj8R8ld9lRRy"
+    },
+    {
+      "id": "card",
+      "x": 43.385,
+      "y": 143.443,
+      "width": 993.23,
+      "height": 1098.557,
+      "layer": 1,
+      "opacity": 1,
+      "type": "shape",
+      "visual": "card",
+      "locatorId": "PBDlgSQkGScPH5jl-LBF7Bpmr02xFGGbK"
+    },
+    {
+      "id": "divider",
+      "x": -5.085,
+      "y": 284.297,
+      "width": 187.534,
+      "height": 4,
+      "layer": 2,
+      "opacity": 1,
+      "type": "line",
+      "visual": "decoration",
+      "locatorId": "PBDlgSQkGScPH5jl-LBVnjplNCDxlfl2t"
+    },
+    {
+      "id": "image_1",
+      "x": 120.02,
+      "y": 403.58,
+      "width": 864,
+      "height": 292.303,
+      "layer": 3,
+      "opacity": 1,
+      "type": "shape",
+      "visual": "photo",
+      "locatorId": "PBDlgSQkGScPH5jl-LBMHMMC5jScrNxPF"
+    },
+    {
+      "id": "section_headline",
+      "x": 108,
+      "y": 192.53,
+      "width": 888.039,
+      "height": 48.853,
+      "layer": 4,
+      "opacity": 1,
+      "type": "text",
+      "visual": "orangeText",
+      "locatorId": "PBDlgSQkGScPH5jl-LB523C36vyWJb3Yt"
+    },
+    {
+      "id": "body_1",
+      "x": 108,
+      "y": 257.708,
+      "width": 864,
+      "height": 119.872,
+      "layer": 5,
+      "opacity": 1,
+      "type": "text",
+      "visual": "text",
+      "locatorId": "PBDlgSQkGScPH5jl-LB1y9n4X4Xz8ppzG"
+    },
+    {
+      "id": "body_2",
+      "x": 108,
+      "y": 721.883,
+      "width": 864,
+      "height": 119.872,
+      "layer": 6,
+      "opacity": 1,
+      "type": "text",
+      "visual": "text",
+      "locatorId": "PBDlgSQkGScPH5jl-LBwlPSY7kP2HWL07"
+    },
+    {
+      "id": "image_2",
+      "x": 108,
+      "y": 874.955,
+      "width": 864,
+      "height": 292.303,
+      "layer": 7,
+      "opacity": 1,
+      "type": "shape",
+      "visual": "photo",
+      "locatorId": "PBDlgSQkGScPH5jl-LBHXHFgQcqXdJsDL"
+    },
+    {
+      "id": "logo",
+      "x": 43.385,
+      "y": 26.546,
+      "width": 115.608,
+      "height": 58.465,
+      "layer": 8,
+      "opacity": 1,
+      "type": "text",
+      "visual": "tealText",
+      "locatorId": "PBDlgSQkGScPH5jl-LBR0WdmzlLdMKqf9"
+    }
+  ],
+  "platform": "instagram",
+  "canvas": "instagram.portrait",
+  "slotDefinitions": {
+    "status": "observed_mapping_proposed_constraints",
+    "slots": {
+      "image_1": {
+        "type": "image",
+        "required": true,
+        "geometry": {
+          "x": 120.02,
+          "y": 403.58,
+          "width": 864,
+          "height": 292.303
+        },
+        "fit": "cover",
+        "preserveCrop": true
+      },
+      "section_headline": {
+        "type": "text",
+        "required": true,
+        "geometry": {
+          "x": 108,
+          "y": 192.53,
+          "width": 888.039,
+          "height": 48.853
+        },
+        "observedCharacters": 44,
+        "fitPolicy": "rewrite then inspect; preserve font and frame",
+        "formatting": {
+          "fontSize": 41.3331,
+          "fontWeight": "bold",
+          "fontStyle": "normal",
+          "color": "#fa5903",
+          "textAlign": "start",
+          "decoration": "none",
+          "strikethrough": "none",
+          "link": "",
+          "listMarker": "none",
+          "listLevel": 0,
+          "lineHeight": 1.01,
+          "letterSpacing": 0,
+          "fontRef": "YAFcfrglpVA,0"
+        }
+      },
+      "body_1": {
+        "type": "rich-text",
+        "required": true,
+        "geometry": {
+          "x": 108,
+          "y": 257.708,
+          "width": 864,
+          "height": 119.872
+        },
+        "observedCharacters": 161,
+        "fitPolicy": "rewrite then inspect; preserve font and frame",
+        "formatting": {
+          "fontSize": 30.6413,
+          "fontWeight": "normal",
+          "fontStyle": "normal",
+          "color": "#000000",
+          "textAlign": "start",
+          "decoration": "none",
+          "strikethrough": "none",
+          "link": "",
+          "listMarker": "none",
+          "listLevel": 0,
+          "lineHeight": 1.4,
+          "letterSpacing": 0,
+          "fontRef": "YAFcfrglpVA,0"
+        }
+      },
+      "body_2": {
+        "type": "rich-text",
+        "required": true,
+        "geometry": {
+          "x": 108,
+          "y": 721.883,
+          "width": 864,
+          "height": 119.872
+        },
+        "observedCharacters": 117,
+        "fitPolicy": "rewrite then inspect; preserve font and frame",
+        "formatting": {
+          "fontSize": 30.6413,
+          "fontWeight": "normal",
+          "fontStyle": "normal",
+          "color": "#000000",
+          "textAlign": "start",
+          "decoration": "none",
+          "strikethrough": "none",
+          "link": "",
+          "listMarker": "none",
+          "listLevel": 0,
+          "lineHeight": 1.4,
+          "letterSpacing": 0,
+          "fontRef": "YAFcfrglpVA,0"
+        }
+      },
+      "image_2": {
+        "type": "image",
+        "required": true,
+        "geometry": {
+          "x": 108,
+          "y": 874.955,
+          "width": 864,
+          "height": 292.303
+        },
+        "fit": "cover",
+        "preserveCrop": true
+      },
+      "logo": {
+        "type": "text",
+        "required": false,
+        "preservePlaceholder": true,
+        "notes": "Logo resmi belum tersedia; jangan mengarang aset."
+      }
+    }
+  },
+  "implementationStatus": "reference_mapped_copy_rebind_required",
+  "role": "context",
+  "referenceDesignId": "DAHcB7uLF8Y",
+  "preserveStaticLayers": true
+}

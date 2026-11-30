@@ -1,0 +1,9 @@
+{
+  "status": "proposed",
+  "rules": [
+    "Reuse reference photos only when relevant and licensed.",
+    "Empty frames must be explicitly flagged, not silently treated as complete.",
+    "Use relevant editorial visuals, preserve crop and aspect ratio, verify attribution.",
+    "Do not recreate or distort logo."
+  ]
+}

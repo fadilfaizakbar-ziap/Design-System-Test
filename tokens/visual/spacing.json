@@ -1,0 +1,23 @@
+{
+  "values": [
+    8,
+    16,
+    24,
+    32,
+    48,
+    64,
+    80,
+    108
+  ],
+  "unit": "px",
+  "status": "proposed",
+  "observed": {
+    "logoLeft": 43.385,
+    "logoTop": 26.546,
+    "bodyLeft": 108,
+    "comparisonImageLeft": 91.77,
+    "comparisonTextLeft": 576.265,
+    "comparisonColumnGap": 22.037
+  },
+  "note": "Jarak layout aktual lebih diutamakan daripada spacing scale usulan."
+}

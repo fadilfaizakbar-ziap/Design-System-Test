@@ -1,0 +1,24 @@
+{
+  "status": "observed_style_proposed_policy",
+  "tone": [
+    "informative",
+    "conversational",
+    "analytical",
+    "educational",
+    "direct"
+  ],
+  "audience": [
+    "traders",
+    "investors",
+    "market participants"
+  ],
+  "principles": [
+    "Bicarakan konteks pasar dengan bahasa langsung dan mudah dimengerti.",
+    "Gunakan pertanyaan retoris dan tanda seru secara terbatas.",
+    "Pisahkan fakta, ekspektasi, dan kemungkinan; jangan menjamin arah pasar."
+  ],
+  "examples": [
+    "Sinyal Hijau atau Merah untuk Gold?",
+    "Gold berpotensi tertekan atau melanjutkan koreksi!"
+  ]
+}

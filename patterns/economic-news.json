@@ -1,0 +1,11 @@
+{
+  "status": "proposed",
+  "steps": [
+    "cover",
+    "context",
+    "key_data",
+    "market_driver",
+    "closing"
+  ],
+  "rule": "Omit comparison if not supported by news. Use editorial content for verified data; no fabricated scenario."
+}

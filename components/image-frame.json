@@ -1,0 +1,5 @@
+{
+  "id": "image-frame",
+  "status": "observed_reference_proposed_rules",
+  "rule": "Replace native media in same frame, preserve crop and proportions. Blank frames in reference need licensed content or explicit unresolved status."
+}

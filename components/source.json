@@ -1,0 +1,8 @@
+{
+  "id": "source",
+  "status": "observed_reference_proposed_rules",
+  "styles": [
+    "source"
+  ],
+  "rule": "White source label on cover; use 'Sumber: [publisher]' and retain full citation in content metadata."
+}

@@ -1,0 +1,17 @@
+{
+  "status": "proposed",
+  "requireSource": true,
+  "allowUserInput": true,
+  "allowWebResearch": true,
+  "preferPrimarySource": true,
+  "verifyEventDate": true,
+  "allowFabricatedData": false,
+  "allowGuaranteedPredictions": false,
+  "distinguishActualAndForecast": true,
+  "requirePeriodAndUnits": true,
+  "oneMainIdeaPerSlide": true,
+  "requireCover": true,
+  "requireClosing": true,
+  "minimumSlides": 2,
+  "rule": "Reference wording is historical illustrative content, not current fact. Independently verify all news, data and time before publication; preserve conditional language."
+}

@@ -1,0 +1,45 @@
+{
+  "status": "observed_style_proposed_policy",
+  "default": "id-ID",
+  "allowEnglishTradingTerms": true,
+  "terms": [
+    "Gold",
+    "market",
+    "DXY",
+    "yield",
+    "entry",
+    "rebound",
+    "price action"
+  ],
+  "checkSpelling": true,
+  "avoidExcessiveClickbait": true,
+  "register": "Indonesia conversational professional",
+  "capitalization": {
+    "headline": "title case Indonesia atau sentence case sesuai master",
+    "body": "sentence case",
+    "category": "uppercase",
+    "closingWarning": "uppercase allowed"
+  },
+  "termConsistency": {
+    "Gold": "Gold",
+    "market": "market",
+    "DXY": "DXY",
+    "yield": "yield",
+    "entry": "entry",
+    "rebound": "rebound",
+    "price action": "price action",
+    "stoploss": "stop loss"
+  },
+  "editing": [
+    "Perbaiki typo tanpa mengubah makna.",
+    "Gunakan huruf kapital untuk nama bulan.",
+    "Gunakan 'Sumber:' tanpa spasi sebelum titik dua.",
+    "Jangan paksa terjemahan istilah trading yang lazim."
+  ],
+  "observedTypos": [
+    "mengunmumkan",
+    "menaikan",
+    "kenaikkan",
+    "memantu"
+  ]
+}
